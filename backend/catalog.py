@@ -11,17 +11,19 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REQUIRED_COLUMNS = {
-    "app_id", "name", "combined_features", "niche_score", "positive_ratio", "tags"
+    "steam_app_id", "name", "combined_features", "niche_score",
+    "positive_ratio", "review_count", "tags"
 }
 
 
 @dataclass(frozen=True)
 class Game:
-    app_id: int
+    steam_app_id: int
     name: str
     combined_features: str
     niche_score: float
     positive_ratio: float
+    review_count: int
     tags: str
 
 
@@ -52,6 +54,16 @@ def _unit_float(value: str, field: str, row: int) -> float:
     return number
 
 
+def _nonnegative_int(value: str, field: str, row: int) -> int:
+    try:
+        number = int(value)
+    except (TypeError, ValueError) as exc:
+        raise ValueError(f"Row {row}: invalid {field}") from exc
+    if number < 0:
+        raise ValueError(f"Row {row}: {field} must be nonnegative")
+    return number
+
+
 @lru_cache(maxsize=4)
 def _read_catalog(path: str) -> dict[int, Game]:
     games: dict[int, Game] = {}
@@ -62,20 +74,21 @@ def _read_catalog(path: str) -> dict[int, Game]:
             raise ValueError(f"Game CSV missing columns: {', '.join(sorted(missing))}")
         for number, record in enumerate(reader, start=2):
             try:
-                app_id = int(record["app_id"])
+                steam_app_id = int(record["steam_app_id"])
             except (TypeError, ValueError) as exc:
-                raise ValueError(f"Row {number}: invalid app_id") from exc
+                raise ValueError(f"Row {number}: invalid steam_app_id") from exc
             name = (record["name"] or "").strip()
-            if app_id < 1 or not name:
-                raise ValueError(f"Row {number}: app_id must be positive and name nonempty")
-            if app_id in games:
-                raise ValueError(f"Row {number}: duplicate app_id {app_id}")
-            games[app_id] = Game(
-                app_id=app_id,
+            if steam_app_id < 1 or not name:
+                raise ValueError(f"Row {number}: steam_app_id must be positive and name nonempty")
+            if steam_app_id in games:
+                raise ValueError(f"Row {number}: duplicate steam_app_id {steam_app_id}")
+            games[steam_app_id] = Game(
+                steam_app_id=steam_app_id,
                 name=name,
                 combined_features=(record["combined_features"] or "").strip(),
                 niche_score=_unit_float(record["niche_score"], "niche_score", number),
                 positive_ratio=_unit_float(record["positive_ratio"], "positive_ratio", number),
+                review_count=_nonnegative_int(record["review_count"], "review_count", number),
                 tags=(record["tags"] or "").strip(),
             )
     if not games:

@@ -36,12 +36,12 @@ app.add_middleware(
 class RecommendationRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
-    game_ids: list[int] = Field(min_length=1, max_length=20)
+    steam_app_ids: list[int] = Field(min_length=1, max_length=5)
     niche_preference: float = Field(ge=0, le=1, allow_inf_nan=False)
-    exclude_ids: list[int] = Field(default_factory=list, max_length=1000)
+    exclude_steam_app_ids: list[int] = Field(default_factory=list, max_length=1000)
     limit: int = Field(default=20, ge=1, le=20)
 
-    @field_validator("game_ids", "exclude_ids")
+    @field_validator("steam_app_ids", "exclude_steam_app_ids")
     @classmethod
     def positive_unique_ids(cls, values: list[int]) -> list[int]:
         if any(value <= 0 for value in values):
@@ -52,10 +52,11 @@ class RecommendationRequest(BaseModel):
 
 
 class GameSummary(BaseModel):
-    app_id: int
+    steam_app_id: int
     name: str
     niche_score: float
     positive_ratio: float
+    review_count: int
     tags: str
 
 
@@ -114,8 +115,8 @@ def search_games(
             continue
         seen_names.add(name)
         results.append(GameSummary(
-            app_id=game.app_id, name=game.name, niche_score=game.niche_score,
-            positive_ratio=game.positive_ratio, tags=game.tags,
+            steam_app_id=game.steam_app_id, name=game.name, niche_score=game.niche_score,
+            positive_ratio=game.positive_ratio, review_count=game.review_count, tags=game.tags,
         ))
         if len(results) >= limit:
             break
@@ -125,15 +126,15 @@ def search_games(
 @app.post("/recommendations", response_model=RecommendationResponse)
 def recommendations(request: RecommendationRequest) -> RecommendationResponse:
     catalog = catalog_or_503()
-    missing = sorted(set(request.game_ids) - catalog.keys())
+    missing = sorted(set(request.steam_app_ids) - catalog.keys())
     if missing:
-        raise HTTPException(status_code=422, detail={"unknown_game_ids": missing})
+        raise HTTPException(status_code=422, detail={"unknown_steam_app_ids": missing})
 
     try:
-        candidates = get_similar_games(request.game_ids, top_k=200)
+        candidates = get_similar_games(request.steam_app_ids, top_k=200)
         niche_weight = float(os.getenv("NICHE_WEIGHT", "0.35"))
         ranked = rerank(
-            catalog, candidates, request.game_ids, request.exclude_ids,
+            catalog, candidates, request.steam_app_ids, request.exclude_steam_app_ids,
             request.niche_preference, niche_weight=niche_weight, limit=request.limit,
         )
     except RecommenderUnavailable as exc:

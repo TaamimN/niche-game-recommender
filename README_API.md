@@ -29,16 +29,16 @@ IDs from the **same catalog used by the recommendations**.
 
 ```json
 {
-  "game_ids": [1, 20, 90, 134, 605],
+  "steam_app_ids": [367520, 504230],
   "niche_preference": 0.8,
-  "exclude_ids": [],
+  "exclude_steam_app_ids": [],
   "limit": 20
 }
 ```
 
-- `game_ids`: 1–20 **unique internal catalog IDs** (at least one required).
+- `steam_app_ids`: 1–5 unique Steam application IDs (at least one required).
 - `niche_preference`: number in `[0,1]`; 0 = mainstream, 1 = niche.
-- `exclude_ids`: previously shown IDs, to ask for another list without a session.
+- `exclude_steam_app_ids`: previously shown Steam IDs, to ask for another list without a session.
 - `limit`: 1–20, defaults to 20.
 
 An example response shape (illustrative IDs, not real recommendations):
@@ -47,11 +47,12 @@ An example response shape (illustrative IDs, not real recommendations):
 {
   "recommendations": [
     {
-      "app_id": 44,
+      "steam_app_id": 123456,
       "name": "Example Game",
       "tags": "RPG, Indie",
       "niche_score": 0.8,
       "positive_ratio": 0.91,
+      "review_count": 842,
       "similarity_score": 0.86,
       "niche_match": 1.0,
       "score": 0.909
@@ -62,8 +63,8 @@ An example response shape (illustrative IDs, not real recommendations):
 }
 ```
 
-For "more like these", append already displayed IDs to `exclude_ids` and submit
-again with unchanged `game_ids` and `niche_preference`. The server excludes
+For "more like these", append already displayed IDs to `exclude_steam_app_ids`
+and submit again with unchanged `steam_app_ids` and `niche_preference`. The server excludes
 previously shown games and their duplicate titles. If too few candidates remain,
 `count` may be less than `limit`.
 
@@ -79,26 +80,18 @@ using `GAMES_CSV=/absolute/or/relative/file.csv`.
 Required headers (exact):
 
 ```text
-app_id,name,combined_features,niche_score,positive_ratio,tags
+steam_app_id,name,combined_features,niche_score,positive_ratio,review_count,tags
 ```
 
-Both numeric scores must be in `[0,1]`; IDs must be unique positive integers.
+Both numeric scores must be in `[0,1]`; Steam IDs must be unique positive
+integers, and review counts must be nonnegative integers.
 Current `alex` branch outputs `cleaned_games.csv`, so it works **after that
 branch is merged**, without renaming the file. CSV is not duplicated in Sal's
 branch.
 
-**IMPORTANT:** Alex's current notebook generates `app_id` from row numbers;
-these IDs are **not real Steam IDs**. The frontend should use `GET /games`
-results to choose IDs. If Alex later changes the catalog, keep the ID mapping
-stable or regenerate any cached index and reevaluate the selected IDs. Some
-games have multiple rows for different search tags; this API hides duplicate
-titles in search and recommendations.
-
-Alex's current niche formula `niche_score=(9-boost_product_index)/9` measures
-*promotion* rather than a verified rarity/popularity statistic. It may work as
-a placeholder; team should label the slider accordingly until this is validated.
-Likewise `positive_ratio` is computed from `user_score/100`, not confirmed
-review counts.
+`steam_app_id` is the canonical identifier shared by the CSV, model, API, and
+Steam store links. The current niche score is a percentile rank derived from
+review velocity, where 0 is most popular and values near 1 are most obscure.
 
 ## Integrating Xavier's model
 
@@ -106,15 +99,15 @@ Add a top-level `recommender.py` (or configure `RECOMMENDER_MODULE` to the
 actual import path), exporting:
 
 ```python
-def get_similar_games(game_ids: list[int], top_k: int = 200):
+def get_similar_games(steam_app_ids: list[int], top_k: int = 200):
     # Return list of dicts or a pandas DataFrame with:
-    # app_id, similarity_score  (cosine similarities between 0 and 1)
+    # steam_app_id, similarity_score  (cosine similarities between 0 and 1)
     ...
 ```
 
-The model **must use the exact same catalog IDs** as Alex's CSV. API passes
-selected game IDs and `top_k=200`, then handles exclusions, scoring, and display.
-The model may optionally return pairs `(app_id, similarity_score)` instead.
+The model must use the same Steam IDs as the catalog. The API passes selected
+Steam IDs and `top_k=200`, then handles exclusions, scoring, and display. The
+model may optionally return pairs `(steam_app_id, similarity_score)` instead.
 
 While Xavier's branch is in progress, run with
 `RECOMMENDER_MODULE=backend.demo_recommender` to exercise the end-to-end API.

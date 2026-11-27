@@ -23,8 +23,8 @@ def is_model_available() -> bool:
         return False
 
 
-def get_similar_games(game_ids: list[int], top_k: int = 200) -> Iterable:
-    """Call get_similar_games(game_ids, top_k) and accept lists or DataFrames."""
+def get_similar_games(steam_app_ids: list[int], top_k: int = 200) -> Iterable:
+    """Call get_similar_games(steam_app_ids, top_k) and accept lists or DataFrames."""
     name = module_name()
     try:
         module = importlib.import_module(name)
@@ -37,10 +37,10 @@ def get_similar_games(game_ids: list[int], top_k: int = 200) -> Iterable:
     candidate_fn = getattr(module, "get_similar_games", None)
     if not callable(candidate_fn):
         raise RecommenderUnavailable(
-            f"'{name}' must define get_similar_games(game_ids, top_k=200)."
+            f"'{name}' must define get_similar_games(steam_app_ids, top_k=200)."
         )
 
-    candidates = candidate_fn(game_ids, top_k=top_k)
+    candidates = candidate_fn(steam_app_ids, top_k=top_k)
     # Xavier may choose pandas DataFrame; avoid requiring pandas in the API itself.
     if hasattr(candidates, "to_dict"):
         candidates = candidates.to_dict(orient="records")
