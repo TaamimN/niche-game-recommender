@@ -1,68 +1,86 @@
-"""Game DNA - TF-IDF + KNN candidate model (Xavier)
-get_similar_games(game_ids, top_k=200) -> [{"app_id": ..., "similarity_score": ...}], best first."""
+# KNN model: Game DNA recommender (Xavier)
+# - turns each game's tags into numbers (TF-IDF)
+# - finds the games closest to the player's picks (KNN, cosine similarity)
+# - Sal's API calls get_similar_games()
+
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 
-# Where Alex's CSV lives, relative to the repo folder. Change if needed.
+
+# ---------------------------------------------------------------
+# 1. load the games
+# ---------------------------------------------------------------
+# cleaned_games.csv comes from Alex's data_prep.ipynb (one row per game)
 CSV_PATH = Path(__file__).resolve().parent.parent / "cleaned_games.csv"
 
+games = pd.read_csv(CSV_PATH)
 
-def _split_on_commas(text):
-    """'Open World, Souls-like' -> ['open world', 'souls-like'] (keeps multi-word tags whole)."""
-    return [t.strip().lower() for t in str(text).split(",") if t.strip()]
-
-
-class GameKNN:
-    def __init__(self, csv_path=CSV_PATH):
-        raw = pd.read_csv(csv_path).dropna(subset=["app_id", "name", "combined_features"])
-        raw["app_id"] = raw["app_id"].astype(int)
-        # same game can be on several rows with different app_ids:
-        # keep one row per name, and point ALL of its app_ids at that row
-        g = raw.drop_duplicates(subset="name").reset_index(drop=True)
-        self.games = g
-        row_by_name = {n: i for i, n in enumerate(g["name"])}
-        self.row_of = {a: row_by_name[n] for a, n in zip(raw["app_id"], raw["name"])}
-
-        # comma list of tags -> one token per tag; plain sentences -> normal words
-        if g["combined_features"].astype(str).str.contains(",").mean() > 0.5:
-            self.vectorizer = TfidfVectorizer(tokenizer=_split_on_commas, token_pattern=None, lowercase=False)
-        else:
-            self.vectorizer = TfidfVectorizer(stop_words="english")
-
-        # one row per game; rows are scaled to length 1, so row @ row = cosine similarity
-        self.matrix = self.vectorizer.fit_transform(g["combined_features"].astype(str))
-        
-
-    def get_similar_games(self, game_ids, top_k=200):
-        liked = list(dict.fromkeys(self.row_of[a] for a in game_ids if a in self.row_of))
-        missing = [a for a in game_ids if a not in self.row_of]
-        if missing:
-            print(f"warning: not in catalog, skipped: {missing}")
-        if not liked:
-            return []
-        # average similarity to all liked games (0 to 1); close to several picks = higher
-        sims = (self.matrix[liked] @ self.matrix.T).toarray().mean(axis=0)
-        sims[liked] = -1                      # never return the player's own picks
-        top_k = min(top_k, len(sims) - len(liked))
-        best = np.argsort(-sims)[:top_k]
-        return [{"app_id": int(self.games.at[i, "app_id"]),
-                 "similarity_score": round(float(sims[i]), 4)} for i in best]
+# app_id -> row number, so we can find a game fast
+row_of = {app_id: row for row, app_id in enumerate(games["app_id"])}
 
 
-_model = None
+# ---------------------------------------------------------------
+# 2. turn tags into numbers (TF-IDF)
+# ---------------------------------------------------------------
+# ex: "Souls-like,Difficult,Indie" -> ["souls-like", "difficult", "indie"]
+# splitting on commas keeps "open world" as one tag (not "open" + "world")
+def split_tags(text):
+    return [tag.strip().lower() for tag in str(text).split(",") if tag.strip()]
+
+# TF-IDF = one column per tag, rare tags count more than common ones
+#   "souls-like" (rare) > "indie" (on half the games)
+tfidf = TfidfVectorizer(tokenizer=split_tags, token_pattern=None, lowercase=False)
+game_vectors = tfidf.fit_transform(games["combined_features"].astype(str))
+
+# each row is scaled to length 1, so:
+#   row A @ row B = cosine similarity (0 = nothing shared, 1 = same tags)
+
+
+# ---------------------------------------------------------------
+# 3. find similar games (KNN)
+# ---------------------------------------------------------------
 def get_similar_games(game_ids, top_k=200):
-    """What Sal's API calls. Loads the CSV once, then reuses it."""
-    global _model
-    if _model is None:
-        _model = GameKNN()
-    return _model.get_similar_games(game_ids, top_k)
+    """
+    game_ids: app_ids the player likes (their 5 picks)
+    top_k:    how many candidates to send to Sal's ranking step
+
+    returns:  [{"app_id": 12, "similarity_score": 0.41}, ...] best first
+    """
+    # find the player's picks in the table (skip ids we don't have)
+    picks = [row_of[g] for g in game_ids if g in row_of]
+    if not picks:
+        return []
+
+    # similarity of every game to each pick, then the average
+    #   a game close to several picks beats a game close to just one
+    sims = (game_vectors[picks] @ game_vectors.T).toarray()
+    avg_sim = sims.mean(axis=0)
+
+    # never recommend the games they already picked
+    avg_sim[picks] = -1
+
+    # the top_k closest games = the "nearest neighbors"
+    best_rows = np.argsort(-avg_sim)[:top_k]
+
+    return [{"app_id": int(games.at[row, "app_id"]),
+             "similarity_score": round(float(avg_sim[row]), 4)}
+            for row in best_rows]
 
 
+# ---------------------------------------------------------------
+# 4. quick test: python src/knn_model.py
+# ---------------------------------------------------------------
 if __name__ == "__main__":
-    m = GameKNN()
-    picks = m.games["app_id"].head(5).tolist()
-    print("liked:", m.games.set_index("app_id").loc[picks, "name"].tolist())
-    for r in m.get_similar_games(picks, top_k=10):
-        print(f'{r["similarity_score"]:.3f}  {m.games.at[m.row_of[r["app_id"]], "name"]}')
+    name_to_id = dict(zip(games["name"], games["app_id"]))
+
+    my_picks = ["DARK SOULS™ III", "ELDEN RING", "Hollow Knight",
+                "Sekiro™: Shadows Die Twice - GOTY Edition", "DARK SOULS™ II"]
+    print("picks:", my_picks, "\n")
+
+    results = get_similar_games([name_to_id[n] for n in my_picks], top_k=10)
+    for r in results:
+        name = games.at[row_of[r["app_id"]], "name"]
+        print(f'{r["similarity_score"]:.3f}  {name}')
