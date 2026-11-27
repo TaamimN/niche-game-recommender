@@ -1,0 +1,9 @@
+app_id,name,combined_features,niche_score,positive_ratio,tags
+1,Favorite Hero,rpg sword fantasy,0.6,0.9,rpg
+2,Hidden Dungeon,rpg dungeon fantasy,0.95,0.8,rpg
+3,Popular Fantasy,rpg fantasy magic,0.1,0.9,rpg
+4,Spaceship Builder,space crafting building,0.8,0.85,space
+5,Hidden Dungeon,rpg dungeon fantasy,0.95,0.8,rpg
+6,Quiet Quest,rpg sword fantasy,0.7,0.72,rpg
+7,Retro Run,platformer retro,0.98,0.65,platformer
+8,Favorite Hero,rpg sword fantasy,0.6,0.9,rpg
