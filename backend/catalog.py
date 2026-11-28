@@ -35,13 +35,13 @@ def catalog_path() -> Path:
         return path if path.is_absolute() else ROOT / path
 
     for name in (
-        "games_final.csv", "cleaned_games.csv",
         "data/games_final.csv", "data/cleaned_games.csv",
+        "games_final.csv", "cleaned_games.csv",
     ):
         path = ROOT / name
         if path.is_file():
             return path
-    return ROOT / "games_final.csv"
+    return ROOT / "data" / "games_final.csv"
 
 
 def _unit_float(value: str, field: str, row: int) -> float:

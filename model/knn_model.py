@@ -12,8 +12,8 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 # ---------------------------------------------------------------
 # 1. load the games
 # ---------------------------------------------------------------
-# cleaned_games.csv comes from Alex's data_prep.ipynb (one row per game)
-CSV_PATH = Path(__file__).resolve().parent.parent / "cleaned_games.csv"
+# cleaned_games.csv comes from notebooks/data_prep.ipynb (one row per game)
+CSV_PATH = Path(__file__).resolve().parent.parent / "data" / "cleaned_games.csv"
 
 # column names in the csv. if Alex renames one, change it here (head -1 cleaned_games.csv)
 ID_COL = "steam_app_id"
@@ -81,7 +81,7 @@ def steam_image(app_id):
     return f"https://cdn.akamai.steamstatic.com/steam/apps/{app_id}/header.jpg"
 
 # ---------------------------------------------------------------
-# 4. quick test: python src/knn_model.py
+# 4. quick test: python model/knn_model.py
 # ---------------------------------------------------------------
 if __name__ == "__main__":
     name_to_id = dict(zip(games[NAME_COL], games[ID_COL]))

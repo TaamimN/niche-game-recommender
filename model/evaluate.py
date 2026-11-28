@@ -2,7 +2,7 @@
 # file:     evaluate.py
 # owner:    Xavier
 # what:     checks if the KNN model is any good
-# run:      python src/evaluate.py   (from the repo folder)
+# run:      python model/evaluate.py   (from the repo folder)
 # status:   working (11/27)
 # Takes ~1 minute. Prints 3 short checks.
 # ===============================================================
@@ -36,7 +36,7 @@ SMALL_REVIEWS = None    # 🔧 None = bottom half. or a number, ex: 100
 GENRES = ["strategy", "rpg", "puzzle", "horror", "racing", "shooter", "sports", "visual novel"]  # 🔧
 
 rng = np.random.default_rng(SEED)
-# ----- to revert back: run `git restore src/evaluate.py` in the repo folder -----
+# ----- to revert back: run `git restore model/evaluate.py` in the repo folder -----
 
 
 id_of = dict(zip(g[NAME_COL], g[ID_COL]))
