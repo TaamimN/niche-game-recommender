@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: lodestone-api
+    runtime: python
+    plan: free
+    branch: frontend
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m uvicorn backend.app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: GAMES_CSV
+        value: cleaned_games.csv
+      - key: RECOMMENDER_MODULE
+        value: src.knn_model
+      - key: CORS_ORIGINS
+        sync: false
+
