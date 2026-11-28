@@ -1,6 +1,6 @@
 export const levels = [
-  { name: "Surface Level", value: .1, examples: "Hollow Knight · FTL" },
-  { name: "Between Rocks", value: .3, examples: "Psychonauts · Machinarium" },
+  { name: "Above Ground", value: .1, examples: "Hollow Knight · FTL" },
+  { name: "Surface", value: .3, examples: "Psychonauts · Machinarium" },
   { name: "Caverns", value: .5, examples: "Uplink · Gemini Rue" },
   { name: "Hidden Gems", value: .7, examples: "Darwinia · Nexus" },
   { name: "Buried Treasure", value: .9, examples: "qrth-phyl · Sliding Blocks" },

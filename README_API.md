@@ -11,9 +11,6 @@ Run commands from the **repository root** with Python 3.10+:
 
 ```bash
 python -m pip install -r requirements.txt
-# First, merge Alex's cleaned_games.csv or provide a games_final.csv.
-# For now, use the opt-in demonstration candidate generator:
-export RECOMMENDER_MODULE=backend.demo_recommender   # Windows PowerShell: $env:RECOMMENDER_MODULE="backend.demo_recommender"
 python -m uvicorn backend.app:app --reload
 ```
 
@@ -95,8 +92,8 @@ review velocity, where 0 is most popular and values near 1 are most obscure.
 
 ## Integrating Xavier's model
 
-Add a top-level `recommender.py` (or configure `RECOMMENDER_MODULE` to the
-actual import path), exporting:
+The bundled model lives at `src.knn_model` and is loaded by default. A custom
+model can be selected with `RECOMMENDER_MODULE`; it must export:
 
 ```python
 def get_similar_games(steam_app_ids: list[int], top_k: int = 200):
@@ -109,11 +106,8 @@ The model must use the same Steam IDs as the catalog. The API passes selected
 Steam IDs and `top_k=200`, then handles exclusions, scoring, and display. The
 model may optionally return pairs `(steam_app_id, similarity_score)` instead.
 
-While Xavier's branch is in progress, run with
-`RECOMMENDER_MODULE=backend.demo_recommender` to exercise the end-to-end API.
-This **demo is token-overlap Jaccard, not Xavier's TF-IDF/KNN model** and should
-not be described as the final candidate model. Without either module, the API
-returns HTTP 503 rather than fabricating recommendations.
+If the configured module cannot be loaded, the API returns HTTP 503 rather
+than fabricating recommendations.
 
 ## Ranking equation
 
@@ -133,7 +127,7 @@ not alter the ranking score.
 
 ## CORS / deployment
 
-Local browser origins default to `http://localhost:3000,http://localhost:5173`.
+Common local development and Vite preview origins are allowed by default.
 For deployed frontend, configure `CORS_ORIGINS` as a comma-separated list of
 **exact frontend origins**, such as `https://your-site.example`. Don't add paths
 or trailing slashes.

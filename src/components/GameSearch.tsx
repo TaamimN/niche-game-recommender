@@ -8,15 +8,20 @@ export function GameSearch({ selected, onSelect, onRequest }: Props) {
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<GameSummary[]>([]);
   const [loading, setLoading] = useState(false);
+  const [searchError, setSearchError] = useState(false);
   const [open, setOpen] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     let active = true;
+    if (query.trim().length >= 2) {
+      setLoading(true);
+      setSearchError(false);
+    }
     const timer = window.setTimeout(async () => {
       if (query.trim().length < 2) { setResults([]); setLoading(false); return; }
-      setLoading(true);
       try { const found = await searchGames(query); if (active) setResults(found); }
+      catch { if (active) { setResults([]); setSearchError(true); } }
       finally { if (active) setLoading(false); }
     }, 180);
     return () => { active = false; window.clearTimeout(timer); };
@@ -36,7 +41,7 @@ export function GameSearch({ selected, onSelect, onRequest }: Props) {
       <small>{selected.length}/5</small>
     </div>
     {open && query.trim().length >= 2 && <div className="search-menu" id="game-results" role="listbox">
-      {loading ? <p className="menu-message">Searching the catalog…</p> : available.length ? available.map((game) =>
+      {loading ? <p className="menu-message">Searching the catalog…</p> : searchError ? <div className="menu-message"><strong>Catalog unavailable.</strong><span>Check that the Lodestone API is running and try again.</span></div> : available.length ? available.map((game) =>
         <button type="button" role="option" key={game.steam_app_id} onClick={() => choose(game)}>
           <span>{game.name}</span><small>{game.tags.split(",").slice(0, 2).join(" · ")}</small>
         </button>

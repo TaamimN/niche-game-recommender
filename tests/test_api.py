@@ -31,6 +31,18 @@ def test_game_search_deduplicates_titles():
     assert response.json()[0]["review_count"] == 20
 
 
+def test_game_details_uses_validated_catalog_id(monkeypatch):
+    expected = api.GameDetails(
+        steam_app_id=1, description="A test game.", developers=["Small Studio"],
+        publishers=["Tiny Publisher"], genres=["Indie"], release_date="Jan 1, 2024",
+    )
+    monkeypatch.setattr(api, "fetch_steam_details", lambda steam_app_id: expected)
+    response = client.get("/games/1/details")
+    assert response.status_code == 200
+    assert response.json()["developers"] == ["Small Studio"]
+    assert client.get("/games/999/details").status_code == 404
+
+
 def test_recommendations_choose_niche_match_when_similarity_equal(monkeypatch):
     def stub(steam_app_ids, top_k):
         assert steam_app_ids == [1]

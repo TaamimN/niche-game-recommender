@@ -23,11 +23,18 @@ export interface RecommendationResponse {
   count: number;
   niche_preference: number;
 }
+export interface GameDetails {
+  steam_app_id: number;
+  description: string;
+  developers: string[];
+  publishers: string[];
+  genres: string[];
+  release_date: string;
+}
 export interface AdditionRequest {
   id: string;
   title: string;
   steamUrl: string;
-  rating: number;
   reviewCount: number;
   status: "pending" | "approved";
   submittedAt: string;

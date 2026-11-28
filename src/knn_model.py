@@ -46,15 +46,15 @@ game_vectors = tfidf.fit_transform(games[FEATURES_COL].astype(str))
 # ---------------------------------------------------------------
 # 3. find similar games (KNN)
 # ---------------------------------------------------------------
-def get_similar_games(game_ids, top_k=200):
+def get_similar_games(steam_app_ids, top_k=200):
     """
-    game_ids: app_ids the player likes (their 5 picks)
+    steam_app_ids: Steam app IDs the player likes (their 1-5 picks)
     top_k:    how many candidates to send to Sal's ranking step
 
-    returns:  [{"app_id": 12, "similarity_score": 0.41}, ...] best first
+    returns:  [{"steam_app_id": 12, "similarity_score": 0.41}, ...] best first
     """
     # find the player's picks in the table (skip ids we don't have)
-    picks = [row_of[g] for g in game_ids if g in row_of]
+    picks = [row_of[g] for g in steam_app_ids if g in row_of]
     if not picks:
         return []
 
@@ -69,7 +69,7 @@ def get_similar_games(game_ids, top_k=200):
     # the top_k closest games = the "nearest neighbors"
     best_rows = np.argsort(-avg_sim)[:top_k]
 
-    return [{"app_id": int(games.at[row, ID_COL]),
+    return [{"steam_app_id": int(games.at[row, ID_COL]),
              "similarity_score": round(float(avg_sim[row]), 4)}
             for row in best_rows]
 
@@ -94,5 +94,5 @@ if __name__ == "__main__":
     # EDIT: 🔧 how many to show
     results = get_similar_games([name_to_id[n] for n in my_picks], top_k=10)
     for r in results:
-        name = games.at[row_of[r["app_id"]], NAME_COL]
+        name = games.at[row_of[r["steam_app_id"]], NAME_COL]
         print(f'{r["similarity_score"]:.3f}  {name}')

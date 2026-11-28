@@ -13,7 +13,7 @@ class RecommenderUnavailable(RuntimeError):
 
 
 def module_name() -> str:
-    return os.getenv("RECOMMENDER_MODULE", "recommender")
+    return os.getenv("RECOMMENDER_MODULE", "src.knn_model")
 
 
 def is_model_available() -> bool:

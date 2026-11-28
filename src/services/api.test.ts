@@ -1,16 +1,38 @@
-import { describe, expect, it } from "vitest";
-import { getRecommendations, searchGames } from "./api";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { getGameDetails, getRecommendations, searchGames } from "./api";
 
-describe("mock API", () => {
-  it("searches games by title with Steam IDs", async () => {
-    const results = await searchGames("hollow");
-    expect(results[0]).toMatchObject({ steam_app_id: 367520, name: "Hollow Knight" });
+afterEach(() => vi.unstubAllGlobals());
+
+describe("API client", () => {
+  it("encodes catalog searches", async () => {
+    const fetchMock = vi.fn().mockResolvedValue(new Response(JSON.stringify([]), { status: 200 }));
+    vi.stubGlobal("fetch", fetchMock);
+    await searchGames("Hollow Knight");
+    expect(fetchMock).toHaveBeenCalledWith("http://localhost:8000/games?q=Hollow%20Knight&limit=8", undefined);
   });
 
-  it("returns twenty recommendations ranked for the selected niche level", async () => {
-    const result = await getRecommendations({ steam_app_ids: [367520], niche_preference: .9, limit: 20 });
-    expect(result.recommendations).toHaveLength(20);
-    expect(result.recommendations[0].score).toBeGreaterThanOrEqual(result.recommendations[1].score);
-    expect(result.recommendations.every((game) => game.steam_app_id > 0)).toBe(true);
+  it("posts the finalized recommendation contract", async () => {
+    const body = { recommendations: [], count: 0, niche_preference: .7 };
+    const fetchMock = vi.fn().mockResolvedValue(new Response(JSON.stringify(body), { status: 200 }));
+    vi.stubGlobal("fetch", fetchMock);
+    const payload = { steam_app_ids: [367520], niche_preference: .7, limit: 20 };
+    await getRecommendations(payload);
+    expect(fetchMock).toHaveBeenCalledWith("http://localhost:8000/recommendations", expect.objectContaining({
+      method: "POST",
+      body: JSON.stringify(payload),
+    }));
+  });
+
+  it("surfaces API errors", async () => {
+    vi.stubGlobal("fetch", vi.fn().mockResolvedValue(new Response(JSON.stringify({ detail: "Model unavailable" }), { status: 503 })));
+    await expect(searchGames("Celeste")).rejects.toThrow("Model unavailable");
+  });
+
+  it("loads server-side Steam metadata", async () => {
+    const body = { steam_app_id: 367520, description: "A game", developers: ["Studio"], publishers: [], genres: ["Indie"], release_date: "" };
+    const fetchMock = vi.fn().mockResolvedValue(new Response(JSON.stringify(body), { status: 200 }));
+    vi.stubGlobal("fetch", fetchMock);
+    await expect(getGameDetails(367520)).resolves.toEqual(body);
+    expect(fetchMock).toHaveBeenCalledWith("http://localhost:8000/games/367520/details", undefined);
   });
 });

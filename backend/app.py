@@ -4,6 +4,10 @@ from __future__ import annotations
 
 import logging
 import os
+import json
+from functools import lru_cache
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
 from typing import Annotated
 
 from fastapi import FastAPI, HTTPException, Query
@@ -22,7 +26,9 @@ from .recommender_adapter import (
 logger = logging.getLogger(__name__)
 app = FastAPI(title="Niche Game Recommender API", version="0.1.0")
 origins = [origin.strip() for origin in os.getenv(
-    "CORS_ORIGINS", "http://localhost:3000,http://localhost:5173"
+    "CORS_ORIGINS",
+    "http://localhost:3000,http://localhost:5173,http://localhost:4173,"
+    "http://127.0.0.1:5173,http://127.0.0.1:4173,http://127.0.0.1:4174",
 ).split(",") if origin.strip()]
 app.add_middleware(
     CORSMiddleware,
@@ -70,6 +76,38 @@ class RecommendationResponse(BaseModel):
     recommendations: list[Recommendation]
     count: int
     niche_preference: float
+
+
+class GameDetails(BaseModel):
+    steam_app_id: int
+    description: str = ""
+    developers: list[str] = Field(default_factory=list)
+    publishers: list[str] = Field(default_factory=list)
+    genres: list[str] = Field(default_factory=list)
+    release_date: str = ""
+
+
+@lru_cache(maxsize=512)
+def fetch_steam_details(steam_app_id: int) -> GameDetails:
+    url = f"https://store.steampowered.com/api/appdetails?appids={steam_app_id}&cc=us&l=en"
+    request = Request(url, headers={"User-Agent": "Lodestone/0.1 game-metadata"})
+    try:
+        with urlopen(request, timeout=6) as response:
+            payload = json.load(response)
+    except (HTTPError, URLError, TimeoutError, json.JSONDecodeError) as exc:
+        raise HTTPException(status_code=502, detail="Steam metadata is temporarily unavailable") from exc
+    record = payload.get(str(steam_app_id), {})
+    if not record.get("success") or not isinstance(record.get("data"), dict):
+        raise HTTPException(status_code=404, detail="Steam metadata was not found")
+    data = record["data"]
+    return GameDetails(
+        steam_app_id=steam_app_id,
+        description=str(data.get("short_description") or "").strip(),
+        developers=[str(value) for value in data.get("developers") or []][:10],
+        publishers=[str(value) for value in data.get("publishers") or []][:10],
+        genres=[str(item.get("description")) for item in data.get("genres") or [] if isinstance(item, dict) and item.get("description")][:12],
+        release_date=str((data.get("release_date") or {}).get("date") or "").strip(),
+    )
 
 
 def catalog_or_503() -> dict[int, Game]:
@@ -121,6 +159,13 @@ def search_games(
         if len(results) >= limit:
             break
     return results
+
+
+@app.get("/games/{steam_app_id}/details", response_model=GameDetails)
+def game_details(steam_app_id: int) -> GameDetails:
+    if steam_app_id not in catalog_or_503():
+        raise HTTPException(status_code=404, detail="Game is not in the Lodestone catalog")
+    return fetch_steam_details(steam_app_id)
 
 
 @app.post("/recommendations", response_model=RecommendationResponse)

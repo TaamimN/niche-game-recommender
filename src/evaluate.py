@@ -45,7 +45,7 @@ tagsets = g["tags"].apply(lambda s: set(split_tags(s)))
 
 
 def recs(names, k=10):
-    return [name_of[r["app_id"]] for r in get_similar_games([id_of[n] for n in names], k)]
+    return [name_of[r["steam_app_id"]] for r in get_similar_games([id_of[n] for n in names], k)]
 
 
 # ----------------------------------------------
@@ -86,7 +86,7 @@ for tag in GENRES:
     for _ in range(GENRE_PLAYERS):
         picks = rng.choice(pool, 5, replace=False)
         out = similar_without(tag, [int(g[ID_COL][i]) for i in picks], CHECK_TOP)
-        hits.append(np.mean([has[row_of[r["app_id"]]] for r in out]))
+        hits.append(np.mean([has[row_of[r["steam_app_id"]]] for r in out]))
     rows.append({"genre": tag, "random": f"{has.mean():.0%}", "model": f"{np.mean(hits):.0%}"})
 print(pd.DataFrame(rows).to_string(index=False))
 
@@ -100,7 +100,7 @@ for _ in range(NICHE_PLAYERS):
     pool = np.where([tag in s for s in tagsets])[0]
     picks = rng.choice(pool, 5, replace=False)
     for r in get_similar_games([int(g[ID_COL][i]) for i in picks], CHECK_TOP):
-        count[row_of[r["app_id"]]] += 1
+        count[row_of[r["steam_app_id"]]] += 1
 thin = (g["tags"].str.split(",").str.len() < FEW_TAGS).to_numpy()
 print(f"  games that got recommended at least once: {(count > 0).mean():.0%}")
 print(f"  never recommended: few tags (<{FEW_TAGS}) {(count[thin] == 0).mean():.0%}  vs  normal {(count[~thin] == 0).mean():.0%}")
