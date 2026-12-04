@@ -5,16 +5,25 @@ from __future__ import annotations
 import logging
 import os
 import json
+import re
+from datetime import datetime
 from functools import lru_cache
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
-from typing import Annotated
+from typing import Annotated, Literal
 
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from .catalog import Game, catalog_path, get_catalog
+from .addition_store import (
+    AdditionStoreUnavailable,
+    DuplicateAdditionRequest,
+    create_request,
+    is_configured as is_addition_store_configured,
+    list_approved_requests,
+)
 from .ranking import rerank
 from .recommender_adapter import (
     RecommenderUnavailable,
@@ -87,6 +96,51 @@ class GameDetails(BaseModel):
     release_date: str = ""
 
 
+STEAM_STORE_URL = re.compile(
+    r"^https://store\.steampowered\.com/app/(?P<app_id>[1-9]\d*)(?:/[^?#\s]*)?/?(?:\?[^#\s]*)?$",
+    re.IGNORECASE,
+)
+
+
+class AdditionRequestCreate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    title: str = Field(min_length=1, max_length=120)
+    steam_url: str = Field(min_length=1, max_length=300)
+    review_count: int = Field(ge=0, le=2_147_483_647)
+
+    @field_validator("title")
+    @classmethod
+    def clean_title(cls, value: str) -> str:
+        cleaned = " ".join(value.split())
+        if not cleaned:
+            raise ValueError("Game title is required")
+        return cleaned
+
+    @field_validator("steam_url")
+    @classmethod
+    def canonical_steam_url(cls, value: str) -> str:
+        match = STEAM_STORE_URL.fullmatch(value.strip())
+        if not match:
+            raise ValueError("Use a complete Steam store app URL")
+        return f"https://store.steampowered.com/app/{match.group('app_id')}/"
+
+    @property
+    def steam_app_id(self) -> int:
+        match = STEAM_STORE_URL.fullmatch(self.steam_url)
+        assert match is not None
+        return int(match.group("app_id"))
+
+
+class AdditionRequestResponse(BaseModel):
+    id: str
+    title: str
+    steam_url: str
+    review_count: int
+    status: Literal["pending", "approved"]
+    submitted_at: datetime
+
+
 @lru_cache(maxsize=512)
 def fetch_steam_details(steam_app_id: int) -> GameDetails:
     url = f"https://store.steampowered.com/api/appdetails?appids={steam_app_id}&cc=us&l=en"
@@ -135,6 +189,7 @@ def health() -> dict:
         "game_count": game_count,
         "catalog_path": str(catalog_path()),
         "recommender_module": module_name(),
+        "addition_store_configured": is_addition_store_configured(),
     }
 
 
@@ -166,6 +221,37 @@ def game_details(steam_app_id: int) -> GameDetails:
     if steam_app_id not in catalog_or_503():
         raise HTTPException(status_code=404, detail="Game is not in the Lodestone catalog")
     return fetch_steam_details(steam_app_id)
+
+
+@app.get("/addition-requests", response_model=list[AdditionRequestResponse])
+def approved_addition_requests(
+    limit: Annotated[int, Query(ge=1, le=50)] = 20,
+) -> list[AdditionRequestResponse]:
+    try:
+        return [AdditionRequestResponse(**row) for row in list_approved_requests(limit)]
+    except (AdditionStoreUnavailable, ValueError, TypeError) as exc:
+        logger.warning("Game request storage unavailable: %s", exc)
+        raise HTTPException(status_code=503, detail="Community suggestions are temporarily unavailable") from exc
+
+
+@app.post("/addition-requests", response_model=AdditionRequestResponse, status_code=201)
+def submit_addition_request(request: AdditionRequestCreate) -> AdditionRequestResponse:
+    if request.steam_app_id in catalog_or_503():
+        raise HTTPException(status_code=409, detail="This game is already in the Lodestone catalog")
+    try:
+        row = create_request({
+            "steam_app_id": request.steam_app_id,
+            "title": request.title,
+            "steam_url": request.steam_url,
+            "review_count": request.review_count,
+            "status": "pending",
+        })
+        return AdditionRequestResponse(**row)
+    except DuplicateAdditionRequest as exc:
+        raise HTTPException(status_code=409, detail=str(exc)) from exc
+    except (AdditionStoreUnavailable, ValueError, TypeError) as exc:
+        logger.warning("Could not submit game request: %s", exc)
+        raise HTTPException(status_code=503, detail="Game requests are temporarily unavailable") from exc
 
 
 @app.post("/recommendations", response_model=RecommendationResponse)

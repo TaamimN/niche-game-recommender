@@ -1,19 +1,18 @@
 import { useEffect, useRef, useState } from "react";
+import { getApprovedAdditionRequests, submitAdditionRequest } from "../services/api";
 import type { AdditionRequest } from "../types/game";
 
 const STORAGE_KEY = "lodestone.session-additions.v1";
 const steamPattern = /^https:\/\/store\.steampowered\.com\/app\/\d+(?:\/[^\s]*)?$/i;
-const publicSuggestions = [
-  { title: "Northern Journey", steamUrl: "https://store.steampowered.com/app/1639790/Northern_Journey/", reviewCount: 2500 },
-  { title: "Moonring", steamUrl: "https://store.steampowered.com/app/2373630/Moonring/", reviewCount: 3000 },
-  { title: "Void Stranger", steamUrl: "https://store.steampowered.com/app/2121980/Void_Stranger/", reviewCount: 1800 },
-];
 
 export function AdditionPanel({ initialTitle, onClose }: { initialTitle: string; onClose: () => void }) {
   const [title, setTitle] = useState(initialTitle);
   const [steamUrl, setSteamUrl] = useState("");
   const [reviewCount, setReviewCount] = useState("");
   const [message, setMessage] = useState("");
+  const [submitting, setSubmitting] = useState(false);
+  const [publicSuggestions, setPublicSuggestions] = useState<AdditionRequest[]>([]);
+  const [suggestionsMessage, setSuggestionsMessage] = useState("Loading community suggestions…");
   const titleRef = useRef<HTMLInputElement>(null);
   const [pending, setPending] = useState<AdditionRequest[]>(() => {
     try { return JSON.parse(sessionStorage.getItem(STORAGE_KEY) ?? "[]") as AdditionRequest[]; } catch { return []; }
@@ -21,21 +20,39 @@ export function AdditionPanel({ initialTitle, onClose }: { initialTitle: string;
 
   useEffect(() => { setTitle(initialTitle); titleRef.current?.focus(); }, [initialTitle]);
   useEffect(() => {
+    let active = true;
+    getApprovedAdditionRequests()
+      .then((items) => {
+        if (!active) return;
+        setPublicSuggestions(items);
+        setSuggestionsMessage(items.length ? "" : "No approved community suggestions yet.");
+      })
+      .catch(() => { if (active) setSuggestionsMessage("Community suggestions are unavailable right now."); });
+    return () => { active = false; };
+  }, []);
+  useEffect(() => {
     const closeOnEscape = (event: KeyboardEvent) => { if (event.key === "Escape") onClose(); };
     document.addEventListener("keydown", closeOnEscape);
     return () => document.removeEventListener("keydown", closeOnEscape);
   }, [onClose]);
 
-  const submit = (event: React.FormEvent) => {
+  const submit = async (event: React.FormEvent) => {
     event.preventDefault(); setMessage("");
     if (!steamPattern.test(steamUrl.trim())) { setMessage("Use a complete store.steampowered.com/app/… URL."); return; }
     const count = Number(reviewCount);
     if (!Number.isSafeInteger(count) || count < 0) { setMessage("Review count must be a whole number of zero or more."); return; }
     const appId = steamUrl.match(/\/app\/(\d+)/i)?.[1];
     if (pending.some((item) => item.steamUrl.includes(`/app/${appId}`))) { setMessage("You already submitted this game in this session."); return; }
-    const item: AdditionRequest = { id: crypto.randomUUID(), title: title.trim().slice(0, 120), steamUrl: steamUrl.trim(), reviewCount: count, status: "pending", submittedAt: new Date().toISOString() };
-    const next = [item, ...pending]; setPending(next); sessionStorage.setItem(STORAGE_KEY, JSON.stringify(next));
-    setTitle(""); setSteamUrl(""); setReviewCount(""); setMessage("Submitted for verification.");
+    setSubmitting(true);
+    try {
+      const item = await submitAdditionRequest({ title: title.trim(), steam_url: steamUrl.trim(), review_count: count });
+      const next = [item, ...pending]; setPending(next); sessionStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+      setTitle(""); setSteamUrl(""); setReviewCount(""); setMessage("Submitted for verification.");
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : "Could not submit this game right now.");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return <div className="drawer-layer">
@@ -46,12 +63,12 @@ export function AdditionPanel({ initialTitle, onClose }: { initialTitle: string;
       <form onSubmit={submit}>
         <label>Game title<input ref={titleRef} required maxLength={120} value={title} onChange={(event) => setTitle(event.target.value)} /></label>
         <label>Steam store URL<input required type="url" placeholder="https://store.steampowered.com/app/…" value={steamUrl} onChange={(event) => setSteamUrl(event.target.value)} /></label>
-        <label>Number of Steam reviews<input required min="0" step="1" inputMode="numeric" type="number" value={reviewCount} onChange={(event) => setReviewCount(event.target.value)} /></label>
-        <button className="primary" type="submit">Submit for verification</button>
+        <label>Number of Steam reviews<input required min="0" max="2147483647" step="1" inputMode="numeric" type="number" value={reviewCount} onChange={(event) => setReviewCount(event.target.value)} /></label>
+        <button className="primary" type="submit" disabled={submitting}>{submitting ? "Submitting…" : "Submit for verification"}</button>
       </form>
       {message && <p className="form-message" role="status">{message}</p>}
       {pending.length > 0 && <div className="pending-list session-list"><h3>Submissions this session</h3>{pending.map((item) => <div key={item.id}><span><strong>{item.title}</strong><small>{item.reviewCount.toLocaleString()} reviews</small></span><b>Pending</b></div>)}</div>}
-      <div className="pending-list public-suggestions"><h3>Suggested by the community</h3>{publicSuggestions.map((item) => <a key={item.steamUrl} href={item.steamUrl} target="_blank" rel="noopener noreferrer"><span><strong>{item.title}</strong><small>{item.reviewCount.toLocaleString()} Steam reviews</small></span><b>Awaiting review</b></a>)}</div>
+      <div className="pending-list public-suggestions"><h3>Suggested by the community</h3>{suggestionsMessage && <p className="form-message" role="status">{suggestionsMessage}</p>}{publicSuggestions.map((item) => <a key={item.id} href={item.steamUrl} target="_blank" rel="noopener noreferrer"><span><strong>{item.title}</strong><small>{item.reviewCount.toLocaleString()} Steam reviews</small></span><b>Approved</b></a>)}</div>
     </aside>
   </div>;
 }

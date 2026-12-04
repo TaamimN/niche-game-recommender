@@ -68,6 +68,16 @@ previously shown games and their duplicate titles. If too few candidates remain,
 Errors: 422 invalid/unknown game IDs or request; 503 missing CSV/model; 502
 bad or failed candidate model. Search errors also return 503 if CSV missing.
 
+## Community addition requests
+
+`POST /addition-requests` accepts a title, Steam store URL, and review count.
+The API validates and canonicalizes the URL, rejects catalog entries and active
+duplicates, and always stores a new request as `pending`.
+
+`GET /addition-requests?limit=20` returns only requests a maintainer has marked
+`approved`. Supabase is accessed server-side using `SUPABASE_URL` and
+`SUPABASE_SECRET_KEY`; see `SUPABASE.md` for database and moderation setup.
+
 ## Integrating Alex's CSV
 
 Look for, in order: `data/games_final.csv`, `data/cleaned_games.csv`,

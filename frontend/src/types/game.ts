@@ -39,3 +39,8 @@ export interface AdditionRequest {
   status: "pending" | "approved";
   submittedAt: string;
 }
+export interface AdditionRequestSubmission {
+  title: string;
+  steam_url: string;
+  review_count: number;
+}

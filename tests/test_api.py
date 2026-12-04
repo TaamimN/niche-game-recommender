@@ -113,3 +113,58 @@ def test_catalog_missing_is_503(monkeypatch, tmp_path):
     response = client.get("/games")
     assert response.status_code == 503
     assert client.get("/health").json()["catalog_ready"] is False
+
+
+def test_submit_addition_request_is_canonicalized_and_pending(monkeypatch):
+    stored = {
+        "id": "15e414c1-284d-41f2-886a-981e8022a4ca",
+        "title": "Small Game",
+        "steam_url": "https://store.steampowered.com/app/999/",
+        "review_count": 42,
+        "status": "pending",
+        "submitted_at": "2026-12-03T12:00:00Z",
+    }
+    def insert(payload):
+        assert payload == {
+            "steam_app_id": 999,
+            "title": "Small Game",
+            "steam_url": "https://store.steampowered.com/app/999/",
+            "review_count": 42,
+            "status": "pending",
+        }
+        return stored
+    monkeypatch.setattr(api, "create_request", insert)
+    response = client.post("/addition-requests", json={
+        "title": "  Small   Game ",
+        "steam_url": "https://store.steampowered.com/app/999/small_game/?utm_source=test",
+        "review_count": 42,
+    })
+    assert response.status_code == 201, response.text
+    assert response.json()["status"] == "pending"
+    assert response.json()["steam_url"] == "https://store.steampowered.com/app/999/"
+
+
+def test_addition_request_rejects_existing_or_invalid_games(monkeypatch):
+    monkeypatch.setattr(api, "create_request", lambda _payload: pytest.fail("must not insert"))
+    existing = client.post("/addition-requests", json={
+        "title": "Favorite Hero", "steam_url": "https://store.steampowered.com/app/1/", "review_count": 100,
+    })
+    invalid = client.post("/addition-requests", json={
+        "title": "Not Steam", "steam_url": "https://example.com/app/999/", "review_count": 1,
+    })
+    assert existing.status_code == 409
+    assert invalid.status_code == 422
+
+
+def test_only_approved_addition_requests_are_returned(monkeypatch):
+    monkeypatch.setattr(api, "list_approved_requests", lambda limit: [{
+        "id": "02d42bbf-137c-4c7b-b316-628e671159ef",
+        "title": "Approved Game",
+        "steam_url": "https://store.steampowered.com/app/999/",
+        "review_count": 12,
+        "status": "approved",
+        "submitted_at": "2026-12-03T12:00:00Z",
+    }] if limit == 20 else [])
+    response = client.get("/addition-requests")
+    assert response.status_code == 200
+    assert response.json()[0]["title"] == "Approved Game"

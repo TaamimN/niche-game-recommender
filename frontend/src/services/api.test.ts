@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { getGameDetails, getRecommendations, searchGames } from "./api";
+import { getApprovedAdditionRequests, getGameDetails, getRecommendations, searchGames, submitAdditionRequest } from "./api";
 
 afterEach(() => vi.unstubAllGlobals());
 
@@ -34,5 +34,24 @@ describe("API client", () => {
     vi.stubGlobal("fetch", fetchMock);
     await expect(getGameDetails(367520)).resolves.toEqual(body);
     expect(fetchMock).toHaveBeenCalledWith("http://localhost:8000/games/367520/details", undefined);
+  });
+
+  it("loads and maps approved community suggestions", async () => {
+    const body = [{ id: "request-1", title: "Small Game", steam_url: "https://store.steampowered.com/app/9/", review_count: 12, status: "approved", submitted_at: "2026-12-03T12:00:00Z" }];
+    vi.stubGlobal("fetch", vi.fn().mockResolvedValue(new Response(JSON.stringify(body), { status: 200 })));
+    await expect(getApprovedAdditionRequests()).resolves.toEqual([{
+      id: "request-1", title: "Small Game", steamUrl: "https://store.steampowered.com/app/9/", reviewCount: 12, status: "approved", submittedAt: "2026-12-03T12:00:00Z",
+    }]);
+  });
+
+  it("submits a catalog addition request", async () => {
+    const response = { id: "request-2", title: "Tiny Game", steam_url: "https://store.steampowered.com/app/10/", review_count: 3, status: "pending", submitted_at: "2026-12-03T12:00:00Z" };
+    const fetchMock = vi.fn().mockResolvedValue(new Response(JSON.stringify(response), { status: 201 }));
+    vi.stubGlobal("fetch", fetchMock);
+    const payload = { title: "Tiny Game", steam_url: "https://store.steampowered.com/app/10/", review_count: 3 };
+    await submitAdditionRequest(payload);
+    expect(fetchMock).toHaveBeenCalledWith("http://localhost:8000/addition-requests", expect.objectContaining({
+      method: "POST", body: JSON.stringify(payload),
+    }));
   });
 });

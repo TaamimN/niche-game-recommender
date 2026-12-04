@@ -39,6 +39,7 @@ npm run build
 ```
 
 See `docs/README_API.md` for the HTTP contract and deployment configuration.
+See `docs/SUPABASE.md` to enable persistent community game requests.
 
 ## Deployment
 
