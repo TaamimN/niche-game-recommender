@@ -1,0 +1,53 @@
+{
+  "catalog_sha256": "5bdb73de3e246b7b2b827241ca454ca3df9f95676e1c56d1ecf3250fe1123bb7",
+  "k": 5,
+  "seed": 42,
+  "profiles_per_triple": 30,
+  "triples": [
+    [
+      "shooter",
+      "farming",
+      "strategy"
+    ],
+    [
+      "metroidvania",
+      "farming",
+      "strategy"
+    ],
+    [
+      "shooter",
+      "crafting",
+      "puzzle"
+    ],
+    [
+      "strategy",
+      "platforming",
+      "survival"
+    ],
+    [
+      "shooter",
+      "metroidvania",
+      "farming"
+    ],
+    [
+      "puzzle",
+      "crafting",
+      "strategy"
+    ]
+  ],
+  "representations": [
+    "combined_original_tfidf",
+    "tags_uniform",
+    "tags_sqrt_idf"
+  ],
+  "methods": [
+    "mean",
+    "maximum",
+    "top_two_mean",
+    "round_robin",
+    "coverage_greedy"
+  ],
+  "coverage_weight": 0.5,
+  "masking": "All three target families masked globally before vector fitting. Known tags only used to sample synthetic profiles and score rankings.",
+  "limitations": "Synthetic OR-relevance, not observed preferences. Same catalog used for unsupervised IDF and gallery. Correlated labels remain. Profile games repeat, so trials are not independent. No niche rerank, dislikes or gameplay data. Round robin depends on favorite order; fixed seeded permutation shared across methods."
+}

@@ -1,0 +1,48 @@
+{
+  "game": "portal_2",
+  "encoder": "openai/clip-vit-base-patch32",
+  "schema_id": "a00b36842d731a310dd81eb9c8ee30b96f260d34bb63578f24fdda4b560fb1bb",
+  "matched_labels": [
+    "camera_first_person",
+    "camera_third_person_3d",
+    "camera_side_view",
+    "style_pixel_art",
+    "style_realistic_3d",
+    "combat_present",
+    "noncombat_traversal",
+    "resource_gathering_activity",
+    "dialogue_interaction",
+    "close_range_attack",
+    "ranged_projectile_attack",
+    "boss_or_elite_encounter",
+    "supernatural_visual_effects",
+    "environment_outdoor",
+    "environment_enclosed",
+    "large_map_interface",
+    "inventory_management_interface"
+  ],
+  "frames": 40,
+  "repeats": 100,
+  "seed": 42,
+  "block_seconds": 300,
+  "reviewed": 120,
+  "included": 111,
+  "excluded": 9,
+  "attempts": 100,
+  "training_games": [
+    "doom_eternal",
+    "hollow_knight",
+    "minecraft",
+    "nightreign",
+    "stardew_valley",
+    "terraria"
+  ],
+  "hashes": {
+    "features\\portal_2.npz": "bb2d89da7f29163defa52cecaec05c2cc37a2d1b128941c7c0e60c26b4cf5b0c",
+    "annotations\\portal_2.csv": "d452bcd759a847bbd2eb5add1365a07ebcc907c5b529cd45385f3063280ce791",
+    "artifacts\\iteration_03\\classifier.joblib": "f82632cc77e1476931e60c73bd4828c2fb6d4e4983fdfca1d73e76bd4ba9f80e",
+    "artifacts\\annotation_free_iteration_03\\reference_mean.npy": "fbfcdb892528b27c88f7cc4f4bb0a020095de0608adadcb6c7237ad90808299c",
+    "historical_workspace/experiments/compare_portal_screening.py": "02dee8522d3da20be1306f0c6d2a3fb709023ebe171ab17a1a5aea1a10f869f4"
+  },
+  "scope": "Equal-size paired within-recording test using only inspected frames. Reference and candidate pools use disjoint time blocks. Unscreened sample includes eligible and rejected frames; screened sample replaces rejected frames with closest-time unused included frames. Measures agreement with screened reference, not gameplay truth or recommendation relevance. Resampling quantiles are descriptive; repeats are dependent."
+}

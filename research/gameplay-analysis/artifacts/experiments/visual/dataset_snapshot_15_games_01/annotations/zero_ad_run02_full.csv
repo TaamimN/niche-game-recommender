@@ -1,0 +1,37 @@
+game_id,session_id,frame_id,timestamp_s,include,review_status,camera_first_person,camera_third_person_3d,camera_side_view,camera_overhead,style_pixel_art,style_realistic_3d,style_stylized_nonpixel,combat_present,noncombat_traversal,construction_activity,resource_gathering_activity,vehicle_operation,tactical_command_interface,dialogue_interaction,close_range_attack,ranged_projectile_attack,boss_or_elite_encounter,supernatural_visual_effects,environment_outdoor,environment_enclosed,large_map_interface,inventory_management_interface,party_or_teammate_evidence,notes
+zero_ad,run02,frame_00000.jpg,0,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+zero_ad,run02,frame_00009.jpg,9,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+zero_ad,run02,frame_00018.jpg,18,1,provisional,0,0,0,1,0,1,0,0,,0,,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00027.jpg,27,1,provisional,0,0,0,1,0,1,0,0,,0,,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00036.jpg,36,1,provisional,0,0,0,1,0,1,0,0,,1,,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00045.jpg,45,1,provisional,0,0,0,1,0,1,0,0,,1,,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00054.jpg,54,1,provisional,0,0,0,1,0,1,0,0,,1,,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00063.jpg,63,1,provisional,0,0,0,1,0,1,0,0,,1,,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00072.jpg,72,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00081.jpg,81,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00090.jpg,90,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00099.jpg,99,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00108.jpg,108,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00117.jpg,117,1,provisional,0,0,0,1,0,1,0,0,,0,,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00126.jpg,126,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00135.jpg,135,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00144.jpg,144,1,provisional,0,0,0,1,0,1,0,0,,1,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00153.jpg,153,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00162.jpg,162,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00171.jpg,171,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00180.jpg,180,1,provisional,0,0,0,1,0,1,0,0,,0,,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00189.jpg,189,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00198.jpg,198,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00207.jpg,207,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00216.jpg,216,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00225.jpg,225,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00234.jpg,234,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00243.jpg,243,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00252.jpg,252,1,provisional,0,0,0,1,0,1,0,0,,0,,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00261.jpg,261,1,provisional,0,0,0,1,0,1,0,0,,0,,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00270.jpg,270,1,provisional,0,0,0,1,0,1,0,0,,0,,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00279.jpg,279,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00288.jpg,288,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00297.jpg,297,1,provisional,0,0,0,1,0,1,0,0,,0,,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00306.jpg,306,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.
+zero_ad,run02,frame_00315.jpg,315,1,provisional,0,0,0,1,0,1,0,0,,0,1,0,1,0,0,0,0,0,1,0,0,0,,Peaceful RTS session; distant unit movement/gathering may be uncertain.

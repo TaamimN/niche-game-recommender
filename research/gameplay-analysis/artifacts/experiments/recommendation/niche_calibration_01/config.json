@@ -1,0 +1,60 @@
+{
+  "catalog_sha256": "5bdb73de3e246b7b2b827241ca454ca3df9f95676e1c56d1ecf3250fe1123bb7",
+  "updated_catalog_sha256": "bbe4dc5e19e217544b379f0abfcb996c0ed1c02fcf1ea8ec72801628148080a8",
+  "profiles_sha256": "e6e9271bd78690bced1669c10f1ca13e708f9a24470fa2423d9e56d0ac28abfd",
+  "n_games": 1621,
+  "n_profiles": 180,
+  "k": 5,
+  "targets": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "configs": [
+    [
+      "weighted",
+      0.0
+    ],
+    [
+      "weighted",
+      0.15
+    ],
+    [
+      "weighted",
+      0.35
+    ],
+    [
+      "weighted",
+      0.5
+    ],
+    [
+      "diversified",
+      0.0
+    ],
+    [
+      "diversified",
+      0.15
+    ],
+    [
+      "diversified",
+      0.35
+    ],
+    [
+      "diversified",
+      0.5
+    ]
+  ],
+  "representations": [
+    "combined_original_tfidf",
+    "tags_uniform",
+    "tags_sqrt_idf"
+  ],
+  "variants": [
+    "xavier_original",
+    "alex_rate_percentile",
+    "count_percentile",
+    "log_count_minmax"
+  ],
+  "candidate_pool": 200,
+  "limitations": "Synthetic hidden-tag relevance, not user ratings. Alex scores are read from updated catalog, not independently recomputed; release dates unavailable. Native errors are scale-specific; use common rate/count percentile target errors for comparisons. Review counts are imperfect popularity proxies; age-adjusted and total-count percentiles describe different concepts. Same profiles used for exploration; no untouched test profiles. No dislikes or visual data."
+}

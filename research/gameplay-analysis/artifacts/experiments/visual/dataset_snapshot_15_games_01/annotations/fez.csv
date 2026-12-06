@@ -1,0 +1,57 @@
+game_id,session_id,frame_id,timestamp_s,include,review_status,camera_first_person,camera_third_person_3d,camera_side_view,camera_overhead,style_pixel_art,style_realistic_3d,style_stylized_nonpixel,combat_present,noncombat_traversal,construction_activity,resource_gathering_activity,vehicle_operation,tactical_command_interface,dialogue_interaction,close_range_attack,ranged_projectile_attack,boss_or_elite_encounter,supernatural_visual_effects,environment_outdoor,environment_enclosed,large_map_interface,inventory_management_interface,party_or_teammate_evidence,notes
+fez,run01,frame_00000.jpg,0,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00007.jpg,7,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00014.jpg,14,1,provisional,0,0,,0,1,0,0,0,,0,0,0,0,0,0,0,0,,1,0,0,0,0,Visible pixel-art scene with possible transition/rotation; camera and motion uncertain. Glowing cube/guide or abstract effect; supernatural interpretation uncertain.
+fez,run01,frame_00021.jpg,21,1,provisional,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Glowing cube/guide or abstract effect; supernatural interpretation uncertain.
+fez,run01,frame_00028.jpg,28,1,provisional,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Visible guide conversation. Glowing cube/guide or abstract effect; supernatural interpretation uncertain.
+fez,run01,frame_00035.jpg,35,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00042.jpg,42,1,provisional,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Visible guide conversation. Glowing cube/guide or abstract effect; supernatural interpretation uncertain.
+fez,run01,frame_00049.jpg,49,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Glowing cube/guide or abstract effect; supernatural interpretation uncertain.
+fez,run01,frame_00056.jpg,56,1,provisional,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Visible guide conversation. Glowing cube/guide or abstract effect; supernatural interpretation uncertain.
+fez,run01,frame_00063.jpg,63,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat.
+fez,run01,frame_00070.jpg,70,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00077.jpg,77,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat.
+fez,run01,frame_00084.jpg,84,1,provisional,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Visible airborne/climbing pose. Glowing cube/guide or abstract effect; supernatural interpretation uncertain. Collectible effect not evidence of resource extraction.
+fez,run01,frame_00091.jpg,91,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00098.jpg,98,1,provisional,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Visible airborne/climbing pose. Glowing cube/guide or abstract effect; supernatural interpretation uncertain. Collectible effect not evidence of resource extraction.
+fez,run01,frame_00105.jpg,105,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat.
+fez,run01,frame_00112.jpg,112,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Dark fade/transition; gameplay not assessable
+fez,run01,frame_00119.jpg,119,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00126.jpg,126,1,provisional,0,0,,0,1,0,0,0,,0,0,0,0,0,0,0,0,,1,0,0,0,0,Visible pixel-art scene with possible transition/rotation; camera and motion uncertain. Glowing cube/guide or abstract effect; supernatural interpretation uncertain.
+fez,run01,frame_00133.jpg,133,1,provisional,0,0,,0,1,0,0,0,,0,0,0,0,0,0,0,0,,1,0,0,0,0,Visible pixel-art scene with possible transition/rotation; camera and motion uncertain. Glowing cube/guide or abstract effect; supernatural interpretation uncertain.
+fez,run01,frame_00140.jpg,140,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Camera transition/sky and treetop; controlled character not visible
+fez,run01,frame_00147.jpg,147,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00154.jpg,154,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00161.jpg,161,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Glowing cube/guide or abstract effect; supernatural interpretation uncertain.
+fez,run01,frame_00168.jpg,168,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Glowing cube/guide or abstract effect; supernatural interpretation uncertain.
+fez,run01,frame_00175.jpg,175,1,provisional,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Visible guide conversation.
+fez,run01,frame_00182.jpg,182,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Glowing cube/guide or abstract effect; supernatural interpretation uncertain.
+fez,run01,frame_00189.jpg,189,1,provisional,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Visible airborne/climbing pose.
+fez,run01,frame_00196.jpg,196,1,provisional,0,0,,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible pixel-art scene with possible transition/rotation; camera and motion uncertain.
+fez,run01,frame_00203.jpg,203,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00210.jpg,210,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00217.jpg,217,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat.
+fez,run01,frame_00224.jpg,224,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Distant scene transition; controlled character not assessable
+fez,run01,frame_00231.jpg,231,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00238.jpg,238,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat.
+fez,run01,frame_00245.jpg,245,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat.
+fez,run01,frame_00252.jpg,252,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Glowing cube/guide or abstract effect; supernatural interpretation uncertain.
+fez,run01,frame_00259.jpg,259,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00266.jpg,266,1,provisional,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Visible airborne/climbing pose.
+fez,run01,frame_00273.jpg,273,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Glowing cube/guide or abstract effect; supernatural interpretation uncertain.
+fez,run01,frame_00280.jpg,280,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00287.jpg,287,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Glowing cube/guide or abstract effect; supernatural interpretation uncertain.
+fez,run01,frame_00294.jpg,294,1,provisional,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Glowing cube/guide or abstract effect; supernatural interpretation uncertain. Collectible effect not evidence of resource extraction.
+fez,run01,frame_00301.jpg,301,1,provisional,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Visible airborne/climbing pose.
+fez,run01,frame_00308.jpg,308,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00315.jpg,315,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00322.jpg,322,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat.
+fez,run01,frame_00329.jpg,329,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible side-on pixel-art platforming; not evidence of combat.
+fez,run01,frame_00336.jpg,336,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Visible side-on pixel-art platforming; not evidence of combat.
+fez,run01,frame_00343.jpg,343,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+fez,run01,frame_00350.jpg,350,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Visible side-on pixel-art platforming; not evidence of combat.
+fez,run01,frame_00357.jpg,357,1,provisional,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,,0,1,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Visible airborne/climbing pose. Glowing cube/guide or abstract effect; supernatural interpretation uncertain.
+fez,run01,frame_00364.jpg,364,1,provisional,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Visible airborne/climbing pose.
+fez,run01,frame_00371.jpg,371,1,provisional,0,0,1,0,1,0,0,0,,0,0,0,0,0,0,0,0,,0,1,0,0,0,Visible side-on pixel-art platforming; not evidence of combat. Glowing cube/guide or abstract effect; supernatural interpretation uncertain. Collectible effect not evidence of resource extraction.
+fez,run01,frame_00378.jpg,378,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,FEZ title card
+fez,run01,frame_00385.jpg,385,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Publisher logo

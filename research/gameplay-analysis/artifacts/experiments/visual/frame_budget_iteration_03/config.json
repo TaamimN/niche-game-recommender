@@ -1,0 +1,52 @@
+{
+  "games": [
+    "nightreign",
+    "terraria",
+    "hollow_knight",
+    "stardew_valley",
+    "minecraft",
+    "doom_eternal"
+  ],
+  "budgets": [
+    10,
+    20,
+    30,
+    40,
+    80,
+    150
+  ],
+  "repeats": 50,
+  "seed": 42,
+  "classifier": "artifacts\\iteration_03\\classifier.joblib",
+  "classifier_sha256": "f82632cc77e1476931e60c73bd4828c2fb6d4e4983fdfca1d73e76bd4ba9f80e",
+  "reference_sha256": "fbfcdb892528b27c88f7cc4f4bb0a020095de0608adadcb6c7237ad90808299c",
+  "labels": [
+    "camera_first_person",
+    "camera_third_person_3d",
+    "camera_side_view",
+    "style_pixel_art",
+    "style_realistic_3d",
+    "combat_present",
+    "noncombat_traversal",
+    "resource_gathering_activity",
+    "dialogue_interaction",
+    "close_range_attack",
+    "ranged_projectile_attack",
+    "boss_or_elite_encounter",
+    "supernatural_visual_effects",
+    "environment_outdoor",
+    "environment_enclosed",
+    "large_map_interface",
+    "inventory_management_interface"
+  ],
+  "training_games": [
+    "doom_eternal",
+    "hollow_knight",
+    "minecraft",
+    "nightreign",
+    "stardew_valley",
+    "terraria"
+  ],
+  "design": "Random disjoint reference third and query pool per game per repeat; fixed reference gallery within repeat, compare same-game reference query versus sampled query against other reference profiles. Random vs stratified over sorted timestamps. Larger budgets may use fewer query games. No new training or annotations.",
+  "limitations": "Same recordings, potentially adjacent frames; not independent recordings or relevance validation. Fixed centering/classifier may have seen these games; reference gallery is finite and noisy. Trials not independent. Budget subsets not nested."
+}

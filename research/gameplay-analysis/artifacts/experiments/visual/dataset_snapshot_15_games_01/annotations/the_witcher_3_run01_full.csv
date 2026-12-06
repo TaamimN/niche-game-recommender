@@ -1,0 +1,41 @@
+game_id,session_id,frame_id,timestamp_s,include,review_status,camera_first_person,camera_third_person_3d,camera_side_view,camera_overhead,style_pixel_art,style_realistic_3d,style_stylized_nonpixel,combat_present,noncombat_traversal,construction_activity,resource_gathering_activity,vehicle_operation,tactical_command_interface,dialogue_interaction,close_range_attack,ranged_projectile_attack,boss_or_elite_encounter,supernatural_visual_effects,environment_outdoor,environment_enclosed,large_map_interface,inventory_management_interface,party_or_teammate_evidence,notes
+the_witcher_3,run01,frame_00000.jpg,0,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_00056.jpg,56,1,provisional,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_00112.jpg,112,1,provisional,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_00168.jpg,168,1,provisional,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_00224.jpg,224,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_00280.jpg,280,1,provisional,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_00336.jpg,336,1,provisional,0,1,0,0,0,1,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_00392.jpg,392,1,provisional,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_00448.jpg,448,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_00504.jpg,504,1,provisional,0,1,0,0,0,1,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_00560.jpg,560,1,provisional,0,1,0,0,0,1,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_00616.jpg,616,1,provisional,0,1,0,0,0,1,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_00672.jpg,672,1,provisional,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_00728.jpg,728,1,provisional,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_00784.jpg,784,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_00840.jpg,840,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_00896.jpg,896,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_00952.jpg,952,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_01008.jpg,1008,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_01064.jpg,1064,1,provisional,,,,,0,1,0,0,,0,0,0,0,1,,,0,0,0,1,0,0,0,Interactive dialogue choice; camera not gameplay perspective.
+the_witcher_3,run01,frame_01120.jpg,1120,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_01176.jpg,1176,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_01232.jpg,1232,1,provisional,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_01288.jpg,1288,1,provisional,0,1,0,0,0,1,0,1,0,0,0,0,0,0,1,,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_01344.jpg,1344,1,provisional,0,1,0,0,0,1,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_01400.jpg,1400,1,provisional,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_01456.jpg,1456,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_01512.jpg,1512,1,provisional,0,1,0,0,0,1,0,,,0,0,0,0,0,,,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_01568.jpg,1568,1,provisional,0,1,0,0,0,1,0,1,0,0,0,0,0,0,,,0,,1,0,0,0,0,Burning enemy; cause of flame unclear.
+the_witcher_3,run01,frame_01624.jpg,1624,1,provisional,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_01680.jpg,1680,1,provisional,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_01736.jpg,1736,1,provisional,0,1,0,0,0,1,0,0,,0,0,0,0,0,0,0,0,1,1,0,0,0,0,Pre-release gameplay; motion/attack labels unknown where not clear.
+the_witcher_3,run01,frame_01792.jpg,1792,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_01848.jpg,1848,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_01904.jpg,1904,1,provisional,0,,0,0,0,1,0,1,0,0,0,0,0,0,,,1,1,0,1,0,0,0,Tree heart encounter bar and luminous effects; character obscured; attack type uncertain.
+the_witcher_3,run01,frame_01960.jpg,1960,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_02016.jpg,2016,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_02072.jpg,2072,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_02128.jpg,2128,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."
+the_witcher_3,run01,frame_02184.jpg,2184,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Noninteractive title, loading/menu, cinematic, or obscured transition; excluded."

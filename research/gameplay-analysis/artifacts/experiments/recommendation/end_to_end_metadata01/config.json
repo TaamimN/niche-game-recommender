@@ -1,0 +1,42 @@
+{
+  "input_sha256": {
+    "original": "5bdb73de3e246b7b2b827241ca454ca3df9f95676e1c56d1ecf3250fe1123bb7",
+    "alex": "bbe4dc5e19e217544b379f0abfcb996c0ed1c02fcf1ea8ec72801628148080a8",
+    "development_profiles": "e6e9271bd78690bced1669c10f1ca13e708f9a24470fa2423d9e56d0ac28abfd"
+  },
+  "source_sha256": {
+    "benchmark_end_to_end01.py": "6090b144fed76528c0d9146435b26b94ade1e0066f9374fcb0c800ef992f3989",
+    "benchmark_metadata_baselines.py": "3c4da6c19ce64d9d886db66d085d5635839e9bf5b77a4ba25ad7e437a7108e57",
+    "benchmark_multi_interest.py": "62ad746a4b24b2511fb258d621238185ab3124cb8d66a86c0798c6a34dd9841e",
+    "benchmark_niche_calibration.py": "15bb8f7c0c91e7a2107a3b531dfbcda023d6f5d60019997eb3ad3c3d6237a071",
+    "benchmark_niche_ranking.py": "6e7f6873058d7b851e95086e04ee1239d1cb4e5acc37326e934a3d40a48316a2"
+  },
+  "seed": 20261129,
+  "n_profiles": 180,
+  "n_catalog": 1621,
+  "eligible_tagged": 1620,
+  "k": 5,
+  "rounds": 3,
+  "policies": [
+    "A_xavier_mean",
+    "A2_xavier_niche35",
+    "B_reduced_idf_mean",
+    "C_diversified",
+    "D_diversified_niche",
+    "E_explicit_dislike"
+  ],
+  "targets": [
+    0.5,
+    1.0
+  ],
+  "modes": [
+    "masked",
+    "complete"
+  ],
+  "scenarios": [
+    "skip_only",
+    "oracle_dislike",
+    "noisy_dislike"
+  ],
+  "limitations": "Fresh combinations of existing synthetic tag-derived preferences, not independent games/users. Masked condition primary; complete condition exposes relevance tags and is circular. A reconstructs Xavier TF-IDF cosine mean, not exact API or upstream execution; A2 historical niche-weight sensitivity. All seen titles excluded, no new positive feedback, fixed 200 pool for diversified methods. Niche error measured on Alex scale across policies. Bootstrap profile-level descriptive intervals; reused games and tag families create dependencies. No visual input; reserved titles excluded from eligible queries and ranked outputs."
+}

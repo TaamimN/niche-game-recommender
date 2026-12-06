@@ -1,0 +1,50 @@
+game_id,game_title,steam_app_id,role,notes,identity_status,mapping_status,related_game_family,processing_enabled,profile_eligible,primary_recording_id
+nightreign,Nightreign,,development,Existing cache; no catalog match,legacy_registered,unmapped,,yes,yes,nightreign_run01_full
+terraria,Terraria,105600,development,Existing targeted boss footage,legacy_registered,historical_mapping,,yes,yes,terraria_run01_full
+hollow_knight,Hollow Knight,367520,development,Existing targeted boss footage,legacy_registered,historical_mapping,,yes,yes,hollow_knight_run01_full
+stardew_valley,Stardew Valley,413150,development,Existing cache,legacy_registered,historical_mapping,,yes,yes,stardew_valley_run01_full
+minecraft,Minecraft,,development,Existing cache; no catalog match,legacy_registered,unmapped,,yes,yes,minecraft_run01_full
+doom_eternal,DOOM (2016),379720,development,Legacy ID; DOOM (2016) verified by Chat 3,legacy_registered,historical_mapping,,yes,yes,doom_eternal_run01_full
+portal_2,Portal 2,620,holdout,Keep out of iteration 03 training,legacy_registered,historical_mapping,,yes,yes,portal_2_run01_full
+monster_hunter_world,Monster Hunter: World,582010,training_candidate,Annotate separately later,legacy_registered,historical_mapping,,yes,yes,monster_hunter_world_run01_full
+civilization_6,Sid Meier’s Civilization VI,289070,training_candidate,Annotate separately later,legacy_registered,historical_mapping,,yes,yes,civilization_6_run01_full
+doom_eternal_2020,DOOM Eternal (2020),782330,inference_only,Verify actual title before processing,candidate,historical_mapping,,yes,yes,doom_eternal_2020_run01_full
+starbound,Starbound,211820,inference_only,,candidate,historical_mapping,,yes,yes,starbound_run01_full
+dont_starve,Don't Starve,219740,inference_only,,candidate,historical_mapping,,yes,yes,dont_starve_run01_full
+ori_will_of_the_wisps,Ori and the Will of the Wisps,1057090,inference_only,,candidate,historical_mapping,,yes,yes,ori_will_of_the_wisps_run01_full
+ender_lilies,Ender Lilies,1369630,inference_only,,candidate,historical_mapping,,yes,yes,ender_lilies_run01_full
+my_time_at_portia,My Time at Portia,666140,inference_only,,candidate,historical_mapping,,yes,yes,my_time_at_portia_run01_full
+forager,Forager,751780,inference_only,,candidate,historical_mapping,,yes,yes,forager_run01_full
+moonstone_island,Moonstone Island,1658150,inference_only,Optional,candidate,historical_mapping,,yes,yes,moonstone_island_run01_full
+supertux,SuperTux,,training_candidate,"Side-view platforming; source license reported by Chat 3, file page unavailable in Chat 2 check; preserve attribution.",verified,unmapped,,yes,no,supertux_run01_full
+zero_ad,0 A.D.,,training_candidate,"Menus, intro and facecam; screen manually. Video CC BY 3.0 (Fratm); assets CC BY-SA 3.0.",verified,unmapped,,yes,no,zero_ad_run01_full
+hedgewars,Hedgewars,,untouched_holdout,Nonpixel side-view; artillery and tactics,candidate,unmapped,,no,no,hedgewars_run01_full
+freedroid_rpg,FreedroidRPG,,untouched_holdout,Overhead action RPG; sci-fi counterexample to fantasy,candidate,unmapped,,no,no,freedroid_rpg_run01_full
+xonotic,Xonotic,,training_candidate,Arena combat against bots; source GPL-3.0-or-later listed.,verified,unmapped,,yes,no,xonotic_run01_full
+guacamelee_stce,Guacamelee! Super Turbo Championship Edition,,supplemental_candidate,Nonpixel side-view combat; screen manually,candidate,unmapped,,no,no,guacamelee_stce_run01_full
+mini_metro,Mini Metro,,supplemental_candidate,Map-like interface and management; screen manually,candidate,unmapped,,no,no,mini_metro_run01_full
+veloren,Veloren,,training_candidate,Peaceful fantasy exploration; source GPL-3.0-or-later listed.,verified,unmapped,,yes,no,veloren_run01_full
+junk_runner_64,Junk Runner 64,,training_candidate,"Vehicle and tutorial prompts; MIT listed, underlying asset rights not independently audited.",verified,unmapped,,yes,no,junk_runner_64_run01_full
+fez,FEZ,,training_candidate,Trial gameplay; screen manually; Commons VRT permission under CC BY-SA 3.0 or GFDL.,verified,unmapped,,yes,no,fez_run01_full
+dishonored,Dishonored (2012),,untouched_holdout,,candidate,unmapped,,no,no,dishonored_run01_full
+fantastic_contraption,Fantastic Contraption (2016 VR),,supplemental_candidate,,candidate,unmapped,,no,no,fantastic_contraption_run01_full
+project_cars,Project CARS,,supplemental_candidate,Deprioritized; predominantly menus and promotional content in previews.,candidate,unmapped,,no,no,project_cars_run01_full
+manifold_garden,Manifold Garden,,supplemental_candidate,,candidate,unmapped,,no,no,manifold_garden_run01_full
+age_of_empires_iv,Age of Empires IV,,supplemental_candidate,"Pre-release development match; screen for construction, resource gathering and tactical command interface.",candidate,unmapped,,no,no,age_of_empires_iv_run01_full
+the_witcher_3,The Witcher 3,,supplemental_candidate,"Pre-release development demonstration; screen for gameplay, dialogue and combat counterexamples.",candidate,unmapped,,no,no,the_witcher_3_run01_full
+blackwood_crossing,Blackwood Crossing,,supplemental_candidate,Pending visual screening; no game-profile eligibility.,candidate,unmapped,,no,no,blackwood_crossing_run01_full
+freedoom,Freedoom,,supplemental_candidate,Pending visual screening; no game-profile eligibility.,candidate,unmapped,,no,no,freedoom_run01_full
+tux_racer,Tux Racer,,supplemental_candidate,Pending visual screening; no game-profile eligibility.,candidate,unmapped,,no,no,tux_racer_run01_full
+red_eclipse,Red Eclipse,,supplemental_candidate,Pending visual screening; no game-profile eligibility.,candidate,unmapped,,no,no,red_eclipse_run01_full
+mortal_kombat_x,Mortal Kombat X,,supplemental_candidate,Pending visual screening; no game-profile eligibility.,candidate,unmapped,,no,no,mortal_kombat_x_run01_full
+pac_man_256,PAC-MAN 256,,supplemental_candidate,Pending visual screening; no game-profile eligibility.,candidate,unmapped,,no,no,pac_man_256_run01_full
+flinthook,Flinthook,,supplemental_candidate,Pending visual screening; no game-profile eligibility.,candidate,unmapped,,no,no,flinthook_run01_full
+glitch_minetest,Glitch (Minetest),,supplemental_candidate,Pending visual screening; no game-profile eligibility.,candidate,unmapped,,no,no,glitch_minetest_run01_full
+overcooked_2,Overcooked! 2,728880,supplemental_candidate,Batch 08; separate representative and targeted sampling; pending visual identity and permission review.,candidate,catalog_match_pending_visual_identity,,no,no,overcooked_2_ccb9a78fd57f_full
+left_4_dead_2,Left 4 Dead 2,550,supplemental_candidate,Batch 08; separate representative and targeted sampling; pending visual identity and permission review.,candidate,catalog_match_pending_visual_identity,,no,no,left_4_dead_2_7d06d7a72136_full
+gtfo,GTFO,493520,supplemental_candidate,Batch 08; separate representative and targeted sampling; pending visual identity and permission review.,candidate,steam_id_not_in_catalog,,no,no,gtfo_64012feb233a_full
+palworld,Palworld,1623730,supplemental_candidate,Batch 08; separate representative and targeted sampling; pending visual identity and permission review.,candidate,steam_id_not_in_catalog,,no,no,palworld_10b9a9803ac0_full
+core_keeper,Core Keeper,1621690,supplemental_candidate,Batch 08; separate representative and targeted sampling; pending visual identity and permission review.,candidate,steam_id_not_in_catalog,,no,no,core_keeper_a5efd3785f6f_full
+war_selection,War Selection,1022450,supplemental_candidate,Batch 08; separate representative and targeted sampling; pending visual identity and permission review.,candidate,steam_id_not_in_catalog,,no,no,war_selection_09448699bf3e_full
+dota_underlords,Dota Underlords,1046930,supplemental_candidate,Batch 08; separate representative and targeted sampling; pending visual identity and permission review.,candidate,steam_id_not_in_catalog,,no,no,dota_underlords_f6f06f2082dd_full
+powerwash_simulator_2,PowerWash Simulator 2,2968420,supplemental_candidate,Batch 08; separate representative and targeted sampling; pending visual identity and permission review.,candidate,steam_id_not_in_catalog,,no,no,powerwash_simulator_2_9f2d6495ecba_full

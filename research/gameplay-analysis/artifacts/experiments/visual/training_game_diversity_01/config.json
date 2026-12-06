@@ -1,0 +1,89 @@
+{
+  "development_games": [
+    "nightreign",
+    "terraria",
+    "hollow_knight",
+    "stardew_valley",
+    "minecraft",
+    "doom_eternal"
+  ],
+  "excluded_game": "portal_2",
+  "encoder": "openai/clip-vit-base-patch32",
+  "schema_id": "a00b36842d731a310dd81eb9c8ee30b96f260d34bb63578f24fdda4b560fb1bb",
+  "labels": [
+    "camera_first_person",
+    "camera_third_person_3d",
+    "camera_side_view",
+    "camera_overhead",
+    "style_pixel_art",
+    "style_realistic_3d",
+    "style_stylized_nonpixel",
+    "combat_present",
+    "noncombat_traversal",
+    "construction_activity",
+    "resource_gathering_activity",
+    "vehicle_operation",
+    "tactical_command_interface",
+    "dialogue_interaction",
+    "close_range_attack",
+    "ranged_projectile_attack",
+    "boss_or_elite_encounter",
+    "supernatural_visual_effects",
+    "environment_outdoor",
+    "environment_enclosed",
+    "large_map_interface",
+    "inventory_management_interface",
+    "party_or_teammate_evidence"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "budget": 120,
+  "training_game_counts": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "annotation_counts": {
+    "doom_eternal": 116,
+    "hollow_knight": 99,
+    "minecraft": 222,
+    "nightreign": 65,
+    "stardew_valley": 153,
+    "terraria": 72
+  },
+  "min_per_class": 5,
+  "min_games_per_class": 2,
+  "classifier": "existing train_classifier.fit logistic",
+  "sampling": "all subsets of non-held-out development games; nested random frame ordering per game and seed; exact total included frames",
+  "primary": "fixed all both-class held-out game-label pairs; use zero-shot only if supervised classifier not trainable; macro-average subsets within pair then pairs",
+  "conditional": "available supervised results only; coverage varies; not directly comparable",
+  "common": "pairs trainable in every subset, game count and seed; may be empty",
+  "numpy": "2.5.5",
+  "sklearn": "1.9.1",
+  "inputs": {
+    "features\\nightreign.npz": "e34de8a2d928a92c05f94a9348782b98fdf6bc61f6c0ea6b57eb2fddf030f7d9",
+    "features\\terraria.npz": "89c2d6a2eac9e3e14921e8729d3a1e8978b357fcfd3f914e37455f021f3fd045",
+    "features\\hollow_knight.npz": "7c74a5fff84a912dc86e173cb8bbc6afa4af8f1e0721753249ff5d5bdd85bb78",
+    "features\\stardew_valley.npz": "206e84d4ce48b2fcc7ff309e6715ee7ea90782bfe29df7a12bd9a34298fd3093",
+    "features\\minecraft.npz": "558f013473f8436f7b326e932d1488c1171356b762501ae5c347fa465d3097b6",
+    "features\\doom_eternal.npz": "b16ff0d81b2f811f08787c1def64ff2e75d52a9cece95773a83db5bba1f219ad",
+    "annotations\\nightreign.csv": "68b8f243150aca3c4f787c49b078e42bb504f1995fa778ea60c38f70dbe5fb5e",
+    "annotations\\terraria.csv": "f178305a971d6a223ca4e6028d70bb1b451f187de743e4fc0f8c30649e59e9f2",
+    "annotations\\hollow_knight.csv": "d149d0134a552ae065f1cbb388b70d42f487b0db947724b2fa4967e19877ba13",
+    "annotations\\stardew_valley.csv": "099b55abc1c4f97c5566a2470ed539c3eb1ca172f712846957723c1758ce5690",
+    "annotations\\minecraft.csv": "3517c87776a8b42f28861bf182a33184529be331746ec2ea6ad24d59f97dc0fa",
+    "annotations\\doom_eternal.csv": "da074c12a7462af30d2e968bd11e8bb1f9b09bb9b4be138b8c3662be88c3860f"
+  },
+  "code": {
+    "compare_training_game_diversity.py": "aa03b9362b6ff5301b95cb3adbf20d5a6873ae6a8031188fd2e7097bd38e09eb",
+    "compare_annotation_budgets.py": "1ae2f08ba3e6e3f623464e39628f4fb358760628968cd8ce3466f40240405b62",
+    "train_classifier.py": "329f762f044340fbc867e62a2debd4d8eaec988f0d7867f265ce921da8856577",
+    "data_io.py": "5479eb6442ddf837c55d433665d70741f7a283437bd7dba25a9711530361e6d4",
+    "evaluate.py": "e858013df959d7fe46834c84c157f7c19313548d7e20c100c23b10e7aad12333",
+    "schema.py": "9a9ee34e9766fbcd2ed87202e3c35121e5401705eb68f5e73589365ccee2bec7"
+  }
+}

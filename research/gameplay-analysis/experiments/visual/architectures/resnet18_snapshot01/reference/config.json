@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "import_id": "high_budget_import_01",
+  "master_hashes": {
+    "civilization_6": "f14de2a145f45eb5b90211c3c2ad02f893ec7009dc86bd79dd8a13e843769de4",
+    "doom_eternal": "bc7ebe06d4d943af304a61775c57ac7b4ee74c850202a0f76a59883ce161c31d",
+    "hollow_knight": "d149d0134a552ae065f1cbb388b70d42f487b0db947724b2fa4967e19877ba13",
+    "minecraft": "80c6da8050de9442c7dd4cae4df0499df30c84b14e7de08e3dea5d1970c5b9ff",
+    "monster_hunter_world": "d5c6305210fe91c8c6eb50ef83690104318745ceca8e6ad5581ed566593a5a1d",
+    "nightreign": "68b8f243150aca3c4f787c49b078e42bb504f1995fa778ea60c38f70dbe5fb5e",
+    "portal_2": "e63b385a6c6a799607281fb3069821012d4a892ab277b785ca01c66dc148c79a",
+    "stardew_valley": "3d6ee6c7c6b9b47bb291503cc8a90473b99aab015be31da3f559304017f7dc91",
+    "terraria": "f178305a971d6a223ca4e6028d70bb1b451f187de743e4fc0f8c30649e59e9f2"
+  },
+  "protected": {
+    "features\\civilization_6.npz": "6140c7f92147e9469b4a3fccb3182349643dcf3e4dbcddb8ce6e053af5460f13",
+    "features\\doom_eternal.npz": "b16ff0d81b2f811f08787c1def64ff2e75d52a9cece95773a83db5bba1f219ad",
+    "features\\hollow_knight.npz": "7c74a5fff84a912dc86e173cb8bbc6afa4af8f1e0721753249ff5d5bdd85bb78",
+    "features\\minecraft.npz": "558f013473f8436f7b326e932d1488c1171356b762501ae5c347fa465d3097b6",
+    "features\\monster_hunter_world.npz": "ecc0d31f18cd5a524b3c528ede01889af78a2102b894d1e623fbabb753220ab6",
+    "features\\nightreign.npz": "e34de8a2d928a92c05f94a9348782b98fdf6bc61f6c0ea6b57eb2fddf030f7d9",
+    "features\\portal_2.npz": "bb2d89da7f29163defa52cecaec05c2cc37a2d1b128941c7c0e60c26b4cf5b0c",
+    "features\\stardew_valley.npz": "206e84d4ce48b2fcc7ff309e6715ee7ea90782bfe29df7a12bd9a34298fd3093",
+    "features\\terraria.npz": "89c2d6a2eac9e3e14921e8729d3a1e8978b357fcfd3f914e37455f021f3fd045",
+    "artifacts\\models\\iteration_03\\classifier.joblib": "f82632cc77e1476931e60c73bd4828c2fb6d4e4983fdfca1d73e76bd4ba9f80e",
+    "artifacts\\models\\iteration_03_mlp\\classifier.joblib": "e608b48e1517b742f6b38a3bdbe6c3d19ad821cb5c1c34b00f12df0e01f55390",
+    "artifacts\\references\\annotation_free_iteration_03\\reference_mean.npy": "fbfcdb892528b27c88f7cc4f4bb0a020095de0608adadcb6c7237ad90808299c"
+  },
+  "encoder": "openai/clip-vit-base-patch32",
+  "schema_id": "a00b36842d731a310dd81eb9c8ee30b96f260d34bb63578f24fdda4b560fb1bb",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "budgets": [
+    30,
+    60,
+    120,
+    240,
+    480,
+    "all"
+  ],
+  "train_games": [
+    "doom_eternal",
+    "hollow_knight",
+    "minecraft",
+    "nightreign",
+    "stardew_valley",
+    "terraria"
+  ],
+  "holdout_games": [
+    "civilization_6",
+    "monster_hunter_world",
+    "portal_2"
+  ],
+  "primary": "newly annotated Portal 2 and Monster Hunter: World frames; same recordings, not independent new sessions",
+  "exploratory": "Civilization VI separately, contaminated recording",
+  "min_per_class": 5,
+  "min_games_per_class": 2,
+  "weights": "unchanged pipeline.train_classifier.fit; class/game equalization",
+  "sampling": "30 equal-count chronological strata, seeded shuffle within each, round robin; independent seed per game",
+  "minecraft_sensitivity": "add 112 new Minecraft frames only at full DOOM/Stardew budget, paired by seed",
+  "frozen": "historical models, not nested draws",
+  "thresholds": {
+    "clip": 0,
+    "supervised": 0.5
+  },
+  "versions": {
+    "python": "3.12.13 (main, Jun 23 2026, 15:23:43) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1"
+  },
+  "source_hash": "60ccc7e2fcdddb66b516da240b8310b3129aefc27145091e3effa856aa8585aa",
+  "fit_source_hash": "4fcb29eafd5860c60cc5ac191b39239fd92105c13ad049f432612f16a7a8a2b1",
+  "threads": 1,
+  "elapsed_seconds": 80.85899999999674,
+  "runs": 45
+}

@@ -1,0 +1,969 @@
+{
+  "format": 1,
+  "purpose": "Private staging; not approved for GitHub",
+  "memberships": {
+    "artifacts/experiments/visual/dataset_snapshot_12_games_01": {
+      "frames": 3790,
+      "games": 12,
+      "sessions": 12
+    },
+    "artifacts/experiments/visual/dataset_snapshot_15_games_01": {
+      "frames": 3928,
+      "games": 15,
+      "sessions": 16
+    }
+  },
+  "files": [
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/snapshot.json",
+      "category": "snapshot_manifest",
+      "bytes": 9593,
+      "sha256": "ea2a09e7cfce442d81d491390a5779d56956dd828c5909cf8fe999e180ef27e6",
+      "actual_sha256": "ea2a09e7cfce442d81d491390a5779d56956dd828c5909cf8fe999e180ef27e6",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/development_frames.csv",
+      "category": "snapshot_membership",
+      "bytes": 547831,
+      "sha256": "b3cb6a10d4c7528f3110fb951b0c024b8788fbdf00ae3b0c58f607963d804058",
+      "actual_sha256": "b3cb6a10d4c7528f3110fb951b0c024b8788fbdf00ae3b0c58f607963d804058",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/snapshot.json",
+      "category": "snapshot_manifest",
+      "bytes": 3802,
+      "sha256": "36524a16a52ae5d17561c4f4ebb8840f1a12885f0d130657b5d79fd795e13b2e",
+      "actual_sha256": "36524a16a52ae5d17561c4f4ebb8840f1a12885f0d130657b5d79fd795e13b2e",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/development_frames.csv",
+      "category": "snapshot_membership",
+      "bytes": 528753,
+      "sha256": "06825df423cb98351cd61e114ed650d49226fe55ad1860ab9c2a4e0b38dbf9a5",
+      "actual_sha256": "06825df423cb98351cd61e114ed650d49226fe55ad1860ab9c2a4e0b38dbf9a5",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/doom_eternal.csv",
+      "category": "frozen_development_input",
+      "bytes": 230877,
+      "sha256": "bc7ebe06d4d943af304a61775c57ac7b4ee74c850202a0f76a59883ce161c31d",
+      "actual_sha256": "bc7ebe06d4d943af304a61775c57ac7b4ee74c850202a0f76a59883ce161c31d",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/doom_eternal.npz",
+      "category": "frozen_development_input",
+      "bytes": 4061158,
+      "sha256": "b16ff0d81b2f811f08787c1def64ff2e75d52a9cece95773a83db5bba1f219ad",
+      "actual_sha256": "b16ff0d81b2f811f08787c1def64ff2e75d52a9cece95773a83db5bba1f219ad",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/fez.csv",
+      "category": "frozen_development_input",
+      "bytes": 9674,
+      "sha256": "e5cd1a0bcadead001717db75833e98a6d4b79a5f0ecadfae9a59124521e33854",
+      "actual_sha256": "e5cd1a0bcadead001717db75833e98a6d4b79a5f0ecadfae9a59124521e33854",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/fez.npz",
+      "category": "frozen_development_input",
+      "bytes": 114020,
+      "sha256": "91bc4e96cc6d4584f9ad78b7a349d5c98a3bc7bebbd2040431b9208020ae08a3",
+      "actual_sha256": "91bc4e96cc6d4584f9ad78b7a349d5c98a3bc7bebbd2040431b9208020ae08a3",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/hollow_knight.csv",
+      "category": "frozen_development_input",
+      "bytes": 17952,
+      "sha256": "d149d0134a552ae065f1cbb388b70d42f487b0db947724b2fa4967e19877ba13",
+      "actual_sha256": "d149d0134a552ae065f1cbb388b70d42f487b0db947724b2fa4967e19877ba13",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/hollow_knight.npz",
+      "category": "frozen_development_input",
+      "bytes": 221664,
+      "sha256": "7c74a5fff84a912dc86e173cb8bbc6afa4af8f1e0721753249ff5d5bdd85bb78",
+      "actual_sha256": "7c74a5fff84a912dc86e173cb8bbc6afa4af8f1e0721753249ff5d5bdd85bb78",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/junk_runner_64.csv",
+      "category": "frozen_development_input",
+      "bytes": 8160,
+      "sha256": "4b845f98d4ef35fc13960b50516e99ddf6175561f5e4ae29d8c1433901e7898c",
+      "actual_sha256": "4b845f98d4ef35fc13960b50516e99ddf6175561f5e4ae29d8c1433901e7898c",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/junk_runner_64.npz",
+      "category": "frozen_development_input",
+      "bytes": 116210,
+      "sha256": "8d21b49a1db692f7bddbd4901b8541fd1f7cfcf913cdf48e185b7f07c0667f16",
+      "actual_sha256": "8d21b49a1db692f7bddbd4901b8541fd1f7cfcf913cdf48e185b7f07c0667f16",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/minecraft.csv",
+      "category": "frozen_development_input",
+      "bytes": 51461,
+      "sha256": "80c6da8050de9442c7dd4cae4df0499df30c84b14e7de08e3dea5d1970c5b9ff",
+      "actual_sha256": "80c6da8050de9442c7dd4cae4df0499df30c84b14e7de08e3dea5d1970c5b9ff",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/minecraft.npz",
+      "category": "frozen_development_input",
+      "bytes": 771962,
+      "sha256": "558f013473f8436f7b326e932d1488c1171356b762501ae5c347fa465d3097b6",
+      "actual_sha256": "558f013473f8436f7b326e932d1488c1171356b762501ae5c347fa465d3097b6",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/nightreign.csv",
+      "category": "frozen_development_input",
+      "bytes": 13747,
+      "sha256": "68b8f243150aca3c4f787c49b078e42bb504f1995fa778ea60c38f70dbe5fb5e",
+      "actual_sha256": "68b8f243150aca3c4f787c49b078e42bb504f1995fa778ea60c38f70dbe5fb5e",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/nightreign.npz",
+      "category": "frozen_development_input",
+      "bytes": 136089,
+      "sha256": "e34de8a2d928a92c05f94a9348782b98fdf6bc61f6c0ea6b57eb2fddf030f7d9",
+      "actual_sha256": "e34de8a2d928a92c05f94a9348782b98fdf6bc61f6c0ea6b57eb2fddf030f7d9",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/stardew_valley.csv",
+      "category": "frozen_development_input",
+      "bytes": 130815,
+      "sha256": "3d6ee6c7c6b9b47bb291503cc8a90473b99aab015be31da3f559304017f7dc91",
+      "actual_sha256": "3d6ee6c7c6b9b47bb291503cc8a90473b99aab015be31da3f559304017f7dc91",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/stardew_valley.npz",
+      "category": "frozen_development_input",
+      "bytes": 2176407,
+      "sha256": "206e84d4ce48b2fcc7ff309e6715ee7ea90782bfe29df7a12bd9a34298fd3093",
+      "actual_sha256": "206e84d4ce48b2fcc7ff309e6715ee7ea90782bfe29df7a12bd9a34298fd3093",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/supertux.csv",
+      "category": "frozen_development_input",
+      "bytes": 7797,
+      "sha256": "2cc4946e19b8129fac141bfca4cb812b7cb02d6dc23ca74bfc4076ec82ac7bfd",
+      "actual_sha256": "2cc4946e19b8129fac141bfca4cb812b7cb02d6dc23ca74bfc4076ec82ac7bfd",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/supertux.npz",
+      "category": "frozen_development_input",
+      "bytes": 122110,
+      "sha256": "80feaf9287bd439f390634d84cc0ce24dbd2df8433bb2fe57290f1216b82d9e8",
+      "actual_sha256": "80feaf9287bd439f390634d84cc0ce24dbd2df8433bb2fe57290f1216b82d9e8",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/terraria.csv",
+      "category": "frozen_development_input",
+      "bytes": 14818,
+      "sha256": "f178305a971d6a223ca4e6028d70bb1b451f187de743e4fc0f8c30649e59e9f2",
+      "actual_sha256": "f178305a971d6a223ca4e6028d70bb1b451f187de743e4fc0f8c30649e59e9f2",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/terraria.npz",
+      "category": "frozen_development_input",
+      "bytes": 157940,
+      "sha256": "89c2d6a2eac9e3e14921e8729d3a1e8978b357fcfd3f914e37455f021f3fd045",
+      "actual_sha256": "89c2d6a2eac9e3e14921e8729d3a1e8978b357fcfd3f914e37455f021f3fd045",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/veloren.csv",
+      "category": "frozen_development_input",
+      "bytes": 10131,
+      "sha256": "4dfcdd4c617f5f3dd2fde85204689504810d05c77e2ab56610fd3244cd7c64e1",
+      "actual_sha256": "4dfcdd4c617f5f3dd2fde85204689504810d05c77e2ab56610fd3244cd7c64e1",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/veloren.npz",
+      "category": "frozen_development_input",
+      "bytes": 122096,
+      "sha256": "a651378870989fcc4efcb2c09f1c427471377172f08aba2c1f47269f5777e5a1",
+      "actual_sha256": "a651378870989fcc4efcb2c09f1c427471377172f08aba2c1f47269f5777e5a1",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/xonotic.csv",
+      "category": "frozen_development_input",
+      "bytes": 9433,
+      "sha256": "6f5ba3d187b7d84c0717ea98a7478fe4bfebaba9e5377066efc2d4bf66776b72",
+      "actual_sha256": "6f5ba3d187b7d84c0717ea98a7478fe4bfebaba9e5377066efc2d4bf66776b72",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/xonotic.npz",
+      "category": "frozen_development_input",
+      "bytes": 94211,
+      "sha256": "91f677a6c14dfc0298e984f74ca78a22e0d1b856316a1adb112f91f27eb4d44f",
+      "actual_sha256": "91f677a6c14dfc0298e984f74ca78a22e0d1b856316a1adb112f91f27eb4d44f",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/zero_ad.csv",
+      "category": "frozen_development_input",
+      "bytes": 10363,
+      "sha256": "ebfd468bdfb64055a30dfd99488e4d62cfdb1123d40bb176d2560185c532f57c",
+      "actual_sha256": "ebfd468bdfb64055a30dfd99488e4d62cfdb1123d40bb176d2560185c532f57c",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/zero_ad.npz",
+      "category": "frozen_development_input",
+      "bytes": 181896,
+      "sha256": "724f58a65e3f6aaf8ed131c7017faaad95fa68c70da38ca3351e9f90c0d00b32",
+      "actual_sha256": "724f58a65e3f6aaf8ed131c7017faaad95fa68c70da38ca3351e9f90c0d00b32",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/age_of_empires_iv_run01_full.csv",
+      "category": "frozen_development_input",
+      "bytes": 11825,
+      "sha256": "7a7be769e464e61f2abec0ea469f8435ecb1e3fba4c1e5d05cb5bbb943e579d4",
+      "actual_sha256": "7a7be769e464e61f2abec0ea469f8435ecb1e3fba4c1e5d05cb5bbb943e579d4",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/age_of_empires_iv_run01_full.npz",
+      "category": "frozen_development_input",
+      "bytes": 118243,
+      "sha256": "b2bcee0d933c1b2772d230ddfe1530defa7557bfcdc89321537c3e8bcc9d68cc",
+      "actual_sha256": "b2bcee0d933c1b2772d230ddfe1530defa7557bfcdc89321537c3e8bcc9d68cc",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/zero_ad_run02_full.csv",
+      "category": "frozen_development_input",
+      "bytes": 6464,
+      "sha256": "f85a71e78441cceb516a9ce1d2306af8ad001e05c518861e5ca3b7daf7ee0414",
+      "actual_sha256": "f85a71e78441cceb516a9ce1d2306af8ad001e05c518861e5ca3b7daf7ee0414",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/zero_ad_run02_full.npz",
+      "category": "frozen_development_input",
+      "bytes": 70392,
+      "sha256": "593f47c1111dfb25e1f2c219678a63556de9749b80fc8dbed6deba6a3bce0138",
+      "actual_sha256": "593f47c1111dfb25e1f2c219678a63556de9749b80fc8dbed6deba6a3bce0138",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/the_witcher_3_run01_full.csv",
+      "category": "frozen_development_input",
+      "bytes": 7168,
+      "sha256": "bbb71f6746ac83709c3ff7f527c5c54d0d86a260ae92758c10f64e63f2dc7f4c",
+      "actual_sha256": "bbb71f6746ac83709c3ff7f527c5c54d0d86a260ae92758c10f64e63f2dc7f4c",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/the_witcher_3_run01_full.npz",
+      "category": "frozen_development_input",
+      "bytes": 46425,
+      "sha256": "47ff3efe23791ef42fc2920be6cb57b58879820deb05a276c5f9dd91182c1a14",
+      "actual_sha256": "47ff3efe23791ef42fc2920be6cb57b58879820deb05a276c5f9dd91182c1a14",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/red_eclipse_run01_full.csv",
+      "category": "frozen_development_input",
+      "bytes": 5294,
+      "sha256": "ae6f4217817a1532bc6ec32c02483f01590ef96b4b894d800a61afc03bcb6516",
+      "actual_sha256": "ae6f4217817a1532bc6ec32c02483f01590ef96b4b894d800a61afc03bcb6516",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/red_eclipse_run01_full.npz",
+      "category": "frozen_development_input",
+      "bytes": 50344,
+      "sha256": "058b47fbed92dd9556340fadc648d187962399b8edf07f7eb242880a296630f8",
+      "actual_sha256": "058b47fbed92dd9556340fadc648d187962399b8edf07f7eb242880a296630f8",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/end_to_end_metadata01/config.json",
+      "category": "recommendation_evidence_review",
+      "bytes": 1961,
+      "sha256": null,
+      "actual_sha256": "4715b04a9855cf6faf756a94246ad76f88e9266a53a9afba137c9c9e35eba0df",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/end_to_end_metadata01/summary.csv",
+      "category": "recommendation_evidence_review",
+      "bytes": 12463,
+      "sha256": null,
+      "actual_sha256": "405f82fa2751e62a0f288e5e230fc9ef294573c3d6c89dcf4df2f969ec46fe7b",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/feedback_01/config.json",
+      "category": "recommendation_evidence_review",
+      "bytes": 1165,
+      "sha256": null,
+      "actual_sha256": "dc051972f0e54a9f4d5a454fd4ac6788b684ef3256f9b696b048b685f7574e87",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/feedback_01/summary.csv",
+      "category": "recommendation_evidence_review",
+      "bytes": 4798,
+      "sha256": null,
+      "actual_sha256": "92cbeb6e96fe9467f8adc1a79f5022082df74b6ab8e8e2108c3e8f0a9acbdca3",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/fusion_iteration_02/summary.csv",
+      "category": "recommendation_evidence_review",
+      "bytes": 4552,
+      "sha256": "534f392991434071049ddc33583051009d79dfac7ee4cab07dd96576c540d94e",
+      "actual_sha256": "534f392991434071049ddc33583051009d79dfac7ee4cab07dd96576c540d94e",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/metadata_baseline_01/summary.csv",
+      "category": "recommendation_evidence_review",
+      "bytes": 790,
+      "sha256": "8bbcb619ce1fd5ac6d0152e21b5c6a829184ecbc96b608e6c92853110960f6f7",
+      "actual_sha256": "8bbcb619ce1fd5ac6d0152e21b5c6a829184ecbc96b608e6c92853110960f6f7",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/multi_interest_01/config.json",
+      "category": "recommendation_evidence_review",
+      "bytes": 1327,
+      "sha256": "89b7ef626ad61cd37e410ff90422c8e183c16051bf1a44b0505937be91e7bf8e",
+      "actual_sha256": "89b7ef626ad61cd37e410ff90422c8e183c16051bf1a44b0505937be91e7bf8e",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/multi_interest_01/summary.csv",
+      "category": "recommendation_evidence_review",
+      "bytes": 2217,
+      "sha256": "756d84848b29817eb44a78197488cb82f454ebb1f6a3e627343663fa5218dc6d",
+      "actual_sha256": "756d84848b29817eb44a78197488cb82f454ebb1f6a3e627343663fa5218dc6d",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/niche_calibration_01/config.json",
+      "category": "recommendation_evidence_review",
+      "bytes": 1514,
+      "sha256": "0a25cedba39cc7089dd5b62e23258bcfe51670cb11fbb4ed29254c96179be865",
+      "actual_sha256": "0a25cedba39cc7089dd5b62e23258bcfe51670cb11fbb4ed29254c96179be865",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/niche_calibration_01/summary.csv",
+      "category": "recommendation_evidence_review",
+      "bytes": 86986,
+      "sha256": "3494590c1983971fe00328ae421bddf96c0b330215899bf27a562dd4b0938090",
+      "actual_sha256": "3494590c1983971fe00328ae421bddf96c0b330215899bf27a562dd4b0938090",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/niche_guardrails_01/config.json",
+      "category": "recommendation_evidence_review",
+      "bytes": 1494,
+      "sha256": "92b05d49de7d3d4740460cd8d5d06bdd1f4e3e541babe2cf6b261bc2f0ec0191",
+      "actual_sha256": "92b05d49de7d3d4740460cd8d5d06bdd1f4e3e541babe2cf6b261bc2f0ec0191",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/niche_guardrails_01/summary.csv",
+      "category": "recommendation_evidence_review",
+      "bytes": 22853,
+      "sha256": "c7a7c4f1aa7d5763f91588d04aa6d0f26aa35f3f3300476c39b876918a1d5b12",
+      "actual_sha256": "c7a7c4f1aa7d5763f91588d04aa6d0f26aa35f3f3300476c39b876918a1d5b12",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/niche_ranking_01/config.json",
+      "category": "recommendation_evidence_review",
+      "bytes": 1266,
+      "sha256": "706b11c7440b15083d602f829662fbfbfb58fa6183d25bdd0b0ca742ff715409",
+      "actual_sha256": "706b11c7440b15083d602f829662fbfbfb58fa6183d25bdd0b0ca742ff715409",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/niche_ranking_01/summary.csv",
+      "category": "recommendation_evidence_review",
+      "bytes": 21591,
+      "sha256": "67b435fbdc1dc2c385a47b714377cc67de9709908854cb9f26e6eb03a1453b45",
+      "actual_sha256": "67b435fbdc1dc2c385a47b714377cc67de9709908854cb9f26e6eb03a1453b45",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/experiments/visual/compare_snapshot12_15_a050_20261129_003250_734048/evaluation_tasks.csv",
+      "category": "development_comparison",
+      "bytes": 13882,
+      "sha256": null,
+      "actual_sha256": "4a5442c5f2134dd657c3772f3708fb9a8ca2f49f3e2be36594fbb4f240480fd1",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/compare_snapshot12_15_a050_20261129_003250_734048/per_game_label_metrics.csv",
+      "category": "development_comparison",
+      "bytes": 160456,
+      "sha256": null,
+      "actual_sha256": "df4280a6552c33a1d577bf3857c284d41c51057fb0d2e6372aee8812e7ef4434",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/compare_snapshot12_15_a050_20261129_003250_734048/pooled_vs_within_game.csv",
+      "category": "development_comparison",
+      "bytes": 4141,
+      "sha256": null,
+      "actual_sha256": "51216a894062f6d943bc79586655957cb1dea1957a33ff234ea43b792a429eda",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/compare_snapshot12_15_a050_20261129_003250_734048/summary.csv",
+      "category": "development_comparison",
+      "bytes": 8226,
+      "sha256": null,
+      "actual_sha256": "ae3b63240914a2a98bf06632a1f453c7d79b4c511f0ab5ddbb424a0991b1adb7",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/compare_snapshot12_15_a050_20261129_003250_734048/training_support.csv",
+      "category": "development_comparison",
+      "bytes": 37247,
+      "sha256": null,
+      "actual_sha256": "5548620d948d9a2d987dea7d79e72e5faf669f165e74e2c11d2fe5ff8de57117",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/all_visual_profiles.csv",
+      "category": "representative_evidence_review",
+      "bytes": 867169,
+      "sha256": null,
+      "actual_sha256": "5c905048321acdbb460c9b0914918b9aae644ba312c482aa06fb3bb7a3ec43e5",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/catalog_visual_availability.csv",
+      "category": "representative_evidence_review",
+      "bytes": 65480,
+      "sha256": null,
+      "actual_sha256": "cbb676184f0446e02b8a5d65eb734b08296953de54b1c72939b120f158b44aa7",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/classifier_provenance.csv",
+      "category": "representative_evidence_review",
+      "bytes": 5902,
+      "sha256": null,
+      "actual_sha256": "439c9eff85c58271fcaff9850bdde6140ec458365b01923677f980800cc80c0d",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/fifteen_full_exploratory_steam_visual_profiles.csv",
+      "category": "representative_evidence_review",
+      "bytes": 141101,
+      "sha256": null,
+      "actual_sha256": "dce658e30a8b61513b142ac1deaf2eaa9388f32620ac25e652f81d2dd2d6a078",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/fifteen_full_primary_steam_visual_profiles.csv",
+      "category": "representative_evidence_review",
+      "bytes": 117844,
+      "sha256": null,
+      "actual_sha256": "c5722db68411df06df3e7d3b342da0751ad2be85c8e95033f2cd5816a9ffc782",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/fifteen_game_disjoint_exploratory_steam_visual_profiles.csv",
+      "category": "representative_evidence_review",
+      "bytes": 141146,
+      "sha256": null,
+      "actual_sha256": "ad00daf8dcd9e6ea3bc82154d4bbf0f58d697f6c3296773524bd8dd30e75f2e6",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/fifteen_game_disjoint_primary_steam_visual_profiles.csv",
+      "category": "representative_evidence_review",
+      "bytes": 117902,
+      "sha256": null,
+      "actual_sha256": "d5cb7a1f9abf6729acd14ef006920f3ca8360b43651998b91b6e17dc4e021958",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/report.json",
+      "category": "representative_evidence_review",
+      "bytes": 15885,
+      "sha256": null,
+      "actual_sha256": "d54ae2c7c028059dd3d915d4b0d730b2b96c19838acc1ff3fccedc491098dba3",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/screening_contract.json",
+      "category": "representative_evidence_review",
+      "bytes": 6725,
+      "sha256": null,
+      "actual_sha256": "aaba4cffbba6bd167545169919158f99967092c81ae4c92aca01e0f97adc0ef3",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/twelve_full_exploratory_steam_visual_profiles.csv",
+      "category": "representative_evidence_review",
+      "bytes": 140786,
+      "sha256": null,
+      "actual_sha256": "6be29d08da76f05bcf4f7debfbc9bce9dfe3c0da38519cc6a8858e1c955cddd1",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/twelve_full_primary_steam_visual_profiles.csv",
+      "category": "representative_evidence_review",
+      "bytes": 117564,
+      "sha256": null,
+      "actual_sha256": "0479573880d414e2c9f4f9eadf43805d8df9f073461b761a6e94861ac0c14ba4",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/twelve_game_disjoint_exploratory_steam_visual_profiles.csv",
+      "category": "representative_evidence_review",
+      "bytes": 140831,
+      "sha256": null,
+      "actual_sha256": "587c0394c26c41f8d1f232da98dc5f11a6d14fea2ce961c673c4c536d78d7664",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/twelve_game_disjoint_primary_steam_visual_profiles.csv",
+      "category": "representative_evidence_review",
+      "bytes": 117547,
+      "sha256": null,
+      "actual_sha256": "1d08fa2aa4151f9b4a7d1f313ee56840fd0fe47dfce25e20ec83cd777437cc6d",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/classifiers/fifteen_full.joblib",
+      "category": "representative_evidence_review",
+      "bytes": 56184,
+      "sha256": null,
+      "actual_sha256": "1e5879055872c7a08e25b9bd5eb0a42f97107a0eb628a54dd9d9bcac8c9d808a",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/classifiers/twelve_full.joblib",
+      "category": "representative_evidence_review",
+      "bytes": 49149,
+      "sha256": null,
+      "actual_sha256": "531246ff3f117c8fc74fbf17ecc403a288fc36ae9e828e5e44d66bba56df81e1",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/models/iteration_01/coverage.csv",
+      "category": "historical_model_or_metric",
+      "bytes": 1104,
+      "sha256": "4643206711c03110d12253cb3d90bfa825dd812846199644c91a1b66ba840ead",
+      "actual_sha256": "4643206711c03110d12253cb3d90bfa825dd812846199644c91a1b66ba840ead",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/models/iteration_01/cv_by_game.csv",
+      "category": "historical_model_or_metric",
+      "bytes": 17038,
+      "sha256": "3a388e30195d17d7ba4fcb409989e7d59d741d36a06a89da07180f0efbecb662",
+      "actual_sha256": "3a388e30195d17d7ba4fcb409989e7d59d741d36a06a89da07180f0efbecb662",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/models/iteration_02/coverage.csv",
+      "category": "historical_model_or_metric",
+      "bytes": 1104,
+      "sha256": "791ef1cd3e3a3f08687df4e5f29f94784af0688573587a4b41e171d4baa73f27",
+      "actual_sha256": "791ef1cd3e3a3f08687df4e5f29f94784af0688573587a4b41e171d4baa73f27",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/models/iteration_02/cv_by_game.csv",
+      "category": "historical_model_or_metric",
+      "bytes": 21986,
+      "sha256": "e62af8232d52581f9787fabc48aad902c92c696a45d723545dbadad7f67d65b2",
+      "actual_sha256": "e62af8232d52581f9787fabc48aad902c92c696a45d723545dbadad7f67d65b2",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/models/iteration_02_mlp/coverage.csv",
+      "category": "historical_model_or_metric",
+      "bytes": 1104,
+      "sha256": "791ef1cd3e3a3f08687df4e5f29f94784af0688573587a4b41e171d4baa73f27",
+      "actual_sha256": "791ef1cd3e3a3f08687df4e5f29f94784af0688573587a4b41e171d4baa73f27",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/models/iteration_02_mlp/cv_by_game.csv",
+      "category": "historical_model_or_metric",
+      "bytes": 22054,
+      "sha256": "36e13abdbbb45f7c0569729b1fff0719ecc93f7a410f37ed950453a7a12b26b1",
+      "actual_sha256": "36e13abdbbb45f7c0569729b1fff0719ecc93f7a410f37ed950453a7a12b26b1",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/models/iteration_03/classifier.joblib",
+      "category": "historical_model_or_metric",
+      "bytes": 42309,
+      "sha256": "f82632cc77e1476931e60c73bd4828c2fb6d4e4983fdfca1d73e76bd4ba9f80e",
+      "actual_sha256": "f82632cc77e1476931e60c73bd4828c2fb6d4e4983fdfca1d73e76bd4ba9f80e",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/models/iteration_03/coverage.csv",
+      "category": "historical_model_or_metric",
+      "bytes": 1104,
+      "sha256": "07817e239b3cd96d3e5c7e72f3f9d188a5d6629d4838a11e1c52bf4d5941ca99",
+      "actual_sha256": "07817e239b3cd96d3e5c7e72f3f9d188a5d6629d4838a11e1c52bf4d5941ca99",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/models/iteration_03/cv_by_game.csv",
+      "category": "historical_model_or_metric",
+      "bytes": 27602,
+      "sha256": "9eb47deec0b3ac46254084fff0853d16f359e679e339b4c0b1079d9edbff0a13",
+      "actual_sha256": "9eb47deec0b3ac46254084fff0853d16f359e679e339b4c0b1079d9edbff0a13",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/models/iteration_03_mlp/classifier.joblib",
+      "category": "historical_model_or_metric",
+      "bytes": 1783934,
+      "sha256": "e608b48e1517b742f6b38a3bdbe6c3d19ad821cb5c1c34b00f12df0e01f55390",
+      "actual_sha256": "e608b48e1517b742f6b38a3bdbe6c3d19ad821cb5c1c34b00f12df0e01f55390",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/models/iteration_03_mlp/coverage.csv",
+      "category": "historical_model_or_metric",
+      "bytes": 1104,
+      "sha256": "07817e239b3cd96d3e5c7e72f3f9d188a5d6629d4838a11e1c52bf4d5941ca99",
+      "actual_sha256": "07817e239b3cd96d3e5c7e72f3f9d188a5d6629d4838a11e1c52bf4d5941ca99",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/models/iteration_03_mlp/cv_by_game.csv",
+      "category": "historical_model_or_metric",
+      "bytes": 27824,
+      "sha256": "b745ec024922bf0346f3d02797d709b1fe18407142bae9430cf492d61a3650e8",
+      "actual_sha256": "b745ec024922bf0346f3d02797d709b1fe18407142bae9430cf492d61a3650e8",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_mhw/centered_clip_cosine.csv",
+      "category": "historical_profile",
+      "bytes": 1442,
+      "sha256": "f3141982e7fc7eea2af57822a0ca3de2217a9d9407bb28db3acf2235137501fc",
+      "actual_sha256": "f3141982e7fc7eea2af57822a0ca3de2217a9d9407bb28db3acf2235137501fc",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_mhw/inference_profiles.csv",
+      "category": "historical_profile",
+      "bytes": 201234,
+      "sha256": "b29d5801fc310a7e94638053486fdcf3bba776e257cd437fd9c8f7e48b6ac349",
+      "actual_sha256": "b29d5801fc310a7e94638053486fdcf3bba776e257cd437fd9c8f7e48b6ac349",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_mhw/logistic_cosine.csv",
+      "category": "historical_profile",
+      "bytes": 1391,
+      "sha256": "be444f0440e368313d756691430102249e4e85eefa21d3fc2938aa0df84deeaf",
+      "actual_sha256": "be444f0440e368313d756691430102249e4e85eefa21d3fc2938aa0df84deeaf",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_mhw/raw_clip_cosine.csv",
+      "category": "historical_profile",
+      "bytes": 1382,
+      "sha256": "a70cc4e2b1adb9b8fda514458a8ae40e6c8cc749231586ee71f5663cfca54d95",
+      "actual_sha256": "a70cc4e2b1adb9b8fda514458a8ae40e6c8cc749231586ee71f5663cfca54d95",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_mhw/steam_visual_profiles.csv",
+      "category": "historical_profile",
+      "bytes": 156144,
+      "sha256": "98148f40b094911680c5b62dd7bdb4f65b41c1d7fe8af860d5c7b0e95a414879",
+      "actual_sha256": "98148f40b094911680c5b62dd7bdb4f65b41c1d7fe8af860d5c7b0e95a414879",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_mhw/zero_shot_cosine.csv",
+      "category": "historical_profile",
+      "bytes": 1381,
+      "sha256": "613fc081e2d15ab412e52a9b4ed130be6af5e98281cd4efbae10551321a2a375",
+      "actual_sha256": "613fc081e2d15ab412e52a9b4ed130be6af5e98281cd4efbae10551321a2a375",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_verified/centered_clip_cosine.csv",
+      "category": "historical_profile",
+      "bytes": 1090,
+      "sha256": "a2bfb4763648b80a590a0901f0da0edbd6e322d0a8cc2b9a98138b40119c22e9",
+      "actual_sha256": "a2bfb4763648b80a590a0901f0da0edbd6e322d0a8cc2b9a98138b40119c22e9",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_verified/inference_profiles.csv",
+      "category": "historical_profile",
+      "bytes": 178641,
+      "sha256": "09c1371c1b677c6718af9096e1448fba6095583817b8538a20a6cec437b073cd",
+      "actual_sha256": "09c1371c1b677c6718af9096e1448fba6095583817b8538a20a6cec437b073cd",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_verified/logistic_cosine.csv",
+      "category": "historical_profile",
+      "bytes": 1064,
+      "sha256": "21bd0d509ee2a575177e5e20aee714262337455d0ebec8faf6d0c61cc5f50fc9",
+      "actual_sha256": "21bd0d509ee2a575177e5e20aee714262337455d0ebec8faf6d0c61cc5f50fc9",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_verified/raw_clip_cosine.csv",
+      "category": "historical_profile",
+      "bytes": 1058,
+      "sha256": "9811a5f12c571a89f0c9a1b5ac2deeea1e9892d45fff967bf8f942b403972bf6",
+      "actual_sha256": "9811a5f12c571a89f0c9a1b5ac2deeea1e9892d45fff967bf8f942b403972bf6",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_verified/steam_visual_profiles.csv",
+      "category": "historical_profile",
+      "bytes": 133551,
+      "sha256": "f527e8d2cce48afd4958d0c5593c0462089482b3f59058483f893402053bdd8a",
+      "actual_sha256": "f527e8d2cce48afd4958d0c5593c0462089482b3f59058483f893402053bdd8a",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_verified/zero_shot_cosine.csv",
+      "category": "historical_profile",
+      "bytes": 1070,
+      "sha256": "f15d5fcc59410bba641314981bec06db361d824e3bb36d816d071d65c38d1bd6",
+      "actual_sha256": "f15d5fcc59410bba641314981bec06db361d824e3bb36d816d071d65c38d1bd6",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "tools/export_consolidated_profiles.py",
+      "category": "additional_source_or_reference_review",
+      "bytes": 10588,
+      "sha256": null,
+      "actual_sha256": "c9ecfbe6fbc2d2aa3c8022e08be979cf672b7ed510a21282e06b1bb8850bdd29",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "tools/export_screened_representative_profiles.py",
+      "category": "additional_source_or_reference_review",
+      "bytes": 10872,
+      "sha256": null,
+      "actual_sha256": "d000c262d7f02f96141453b1cd3c549441c7eb5bab8367bf811d1523d6d204d6",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "tools/freeze_dataset_snapshot_15.py",
+      "category": "additional_source_or_reference_review",
+      "bytes": 8074,
+      "sha256": null,
+      "actual_sha256": "53c1f533fd37e449d7058f7773d648aaaa29800fdb54e1712f1e178788a006a5",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "tools/representative_inventory.py",
+      "category": "additional_source_or_reference_review",
+      "bytes": 10305,
+      "sha256": null,
+      "actual_sha256": "1635a2b4aee5d78212019979e47557cf5c8ab66c09df4bd4f5905cf384f856a1",
+      "verification": "size_matched_and_new_hash_recorded"
+    },
+    {
+      "path": "artifacts/catalog/cleaned_games.csv",
+      "category": "additional_source_or_reference_review",
+      "bytes": 878694,
+      "sha256": "5bdb73de3e246b7b2b827241ca454ca3df9f95676e1c56d1ecf3250fe1123bb7",
+      "actual_sha256": "5bdb73de3e246b7b2b827241ca454ca3df9f95676e1c56d1ecf3250fe1123bb7",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/catalog/cleaned_games_alex.csv",
+      "category": "additional_source_or_reference_review",
+      "bytes": 877951,
+      "sha256": "bbe4dc5e19e217544b379f0abfcb996c0ed1c02fcf1ea8ec72801628148080a8",
+      "actual_sha256": "bbe4dc5e19e217544b379f0abfcb996c0ed1c02fcf1ea8ec72801628148080a8",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/catalog/LICENSE",
+      "category": "additional_source_or_reference_review",
+      "bytes": 1091,
+      "sha256": "33c50d142fec2b78485f6452c8394e49da7cf8e0356ab2d8fed8f26f70444557",
+      "actual_sha256": "33c50d142fec2b78485f6452c8394e49da7cf8e0356ab2d8fed8f26f70444557",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/catalog/README.md",
+      "category": "additional_source_or_reference_review",
+      "bytes": 39,
+      "sha256": "3dfbb065ac784e15f9274669092896ea10f6f05ce9265c084e0662c82003b7fa",
+      "actual_sha256": "3dfbb065ac784e15f9274669092896ea10f6f05ce9265c084e0662c82003b7fa",
+      "verification": "matched_recorded_hash"
+    },
+    {
+      "path": "artifacts/references/annotation_free_iteration_03/reference_mean.npy",
+      "category": "additional_source_or_reference_review",
+      "bytes": 4224,
+      "sha256": "fbfcdb892528b27c88f7cc4f4bb0a020095de0608adadcb6c7237ad90808299c",
+      "actual_sha256": "fbfcdb892528b27c88f7cc4f4bb0a020095de0608adadcb6c7237ad90808299c",
+      "verification": "matched_recorded_hash"
+    }
+  ],
+  "shared_parent_files": [
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/annotations/doom_eternal.csv",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/doom_eternal.csv",
+      "sha256": "bc7ebe06d4d943af304a61775c57ac7b4ee74c850202a0f76a59883ce161c31d"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/annotations/fez.csv",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/fez.csv",
+      "sha256": "e5cd1a0bcadead001717db75833e98a6d4b79a5f0ecadfae9a59124521e33854"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/annotations/hollow_knight.csv",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/hollow_knight.csv",
+      "sha256": "d149d0134a552ae065f1cbb388b70d42f487b0db947724b2fa4967e19877ba13"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/annotations/junk_runner_64.csv",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/junk_runner_64.csv",
+      "sha256": "4b845f98d4ef35fc13960b50516e99ddf6175561f5e4ae29d8c1433901e7898c"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/annotations/minecraft.csv",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/minecraft.csv",
+      "sha256": "80c6da8050de9442c7dd4cae4df0499df30c84b14e7de08e3dea5d1970c5b9ff"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/annotations/nightreign.csv",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/nightreign.csv",
+      "sha256": "68b8f243150aca3c4f787c49b078e42bb504f1995fa778ea60c38f70dbe5fb5e"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/annotations/stardew_valley.csv",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/stardew_valley.csv",
+      "sha256": "3d6ee6c7c6b9b47bb291503cc8a90473b99aab015be31da3f559304017f7dc91"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/annotations/supertux.csv",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/supertux.csv",
+      "sha256": "2cc4946e19b8129fac141bfca4cb812b7cb02d6dc23ca74bfc4076ec82ac7bfd"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/annotations/terraria.csv",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/terraria.csv",
+      "sha256": "f178305a971d6a223ca4e6028d70bb1b451f187de743e4fc0f8c30649e59e9f2"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/annotations/veloren.csv",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/veloren.csv",
+      "sha256": "4dfcdd4c617f5f3dd2fde85204689504810d05c77e2ab56610fd3244cd7c64e1"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/annotations/xonotic.csv",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/xonotic.csv",
+      "sha256": "6f5ba3d187b7d84c0717ea98a7478fe4bfebaba9e5377066efc2d4bf66776b72"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/annotations/zero_ad.csv",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/zero_ad.csv",
+      "sha256": "ebfd468bdfb64055a30dfd99488e4d62cfdb1123d40bb176d2560185c532f57c"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/features/doom_eternal.npz",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/doom_eternal.npz",
+      "sha256": "b16ff0d81b2f811f08787c1def64ff2e75d52a9cece95773a83db5bba1f219ad"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/features/fez.npz",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/fez.npz",
+      "sha256": "91bc4e96cc6d4584f9ad78b7a349d5c98a3bc7bebbd2040431b9208020ae08a3"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/features/hollow_knight.npz",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/hollow_knight.npz",
+      "sha256": "7c74a5fff84a912dc86e173cb8bbc6afa4af8f1e0721753249ff5d5bdd85bb78"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/features/junk_runner_64.npz",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/junk_runner_64.npz",
+      "sha256": "8d21b49a1db692f7bddbd4901b8541fd1f7cfcf913cdf48e185b7f07c0667f16"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/features/minecraft.npz",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/minecraft.npz",
+      "sha256": "558f013473f8436f7b326e932d1488c1171356b762501ae5c347fa465d3097b6"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/features/nightreign.npz",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/nightreign.npz",
+      "sha256": "e34de8a2d928a92c05f94a9348782b98fdf6bc61f6c0ea6b57eb2fddf030f7d9"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/features/stardew_valley.npz",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/stardew_valley.npz",
+      "sha256": "206e84d4ce48b2fcc7ff309e6715ee7ea90782bfe29df7a12bd9a34298fd3093"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/features/supertux.npz",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/supertux.npz",
+      "sha256": "80feaf9287bd439f390634d84cc0ce24dbd2df8433bb2fe57290f1216b82d9e8"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/features/terraria.npz",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/terraria.npz",
+      "sha256": "89c2d6a2eac9e3e14921e8729d3a1e8978b357fcfd3f914e37455f021f3fd045"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/features/veloren.npz",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/veloren.npz",
+      "sha256": "a651378870989fcc4efcb2c09f1c427471377172f08aba2c1f47269f5777e5a1"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/features/xonotic.npz",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/xonotic.npz",
+      "sha256": "91f677a6c14dfc0298e984f74ca78a22e0d1b856316a1adb112f91f27eb4d44f"
+    },
+    {
+      "parent_path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/features/zero_ad.npz",
+      "shared_path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/zero_ad.npz",
+      "sha256": "724f58a65e3f6aaf8ed131c7017faaad95fa68c70da38ca3351e9f90c0d00b32"
+    }
+  ],
+  "limitations": [
+    "Cache arrays and annotation values still require semantic validation.",
+    "Unpinned results have newly recorded hashes, not historical hash verification.",
+    "Review data-use rights, personal paths and reserved evaluation content before publication."
+  ]
+}

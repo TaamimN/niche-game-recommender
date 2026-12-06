@@ -1,0 +1,58 @@
+game_id,session_id,frame_id,timestamp_s,include,review_status,camera_first_person,camera_third_person_3d,camera_side_view,camera_overhead,style_pixel_art,style_realistic_3d,style_stylized_nonpixel,combat_present,noncombat_traversal,construction_activity,resource_gathering_activity,vehicle_operation,tactical_command_interface,dialogue_interaction,close_range_attack,ranged_projectile_attack,boss_or_elite_encounter,supernatural_visual_effects,environment_outdoor,environment_enclosed,large_map_interface,inventory_management_interface,party_or_teammate_evidence,notes
+junk_runner_64,run01,frame_00000.jpg,0,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00012.jpg,12,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Title/start menu.
+junk_runner_64,run01,frame_00024.jpg,24,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Black narrative transition screen; gameplay not visible.
+junk_runner_64,run01,frame_00036.jpg,36,1,provisional,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Visible stepping/running pose.
+junk_runner_64,run01,frame_00048.jpg,48,1,provisional,0,1,0,0,0,0,1,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"Read prompt, not a conversation."
+junk_runner_64,run01,frame_00060.jpg,60,1,provisional,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Player thought/text box; conversation not established.
+junk_runner_64,run01,frame_00072.jpg,72,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00084.jpg,84,1,provisional,,,,,0,0,1,0,0,,0,,0,0,0,0,0,0,,,0,0,0,Interactive repair/assembly screen; placement not certain.
+junk_runner_64,run01,frame_00096.jpg,96,1,provisional,,,,,0,0,1,0,,0,0,,0,0,0,0,0,0,1,0,0,0,0,View of landscape and object; controlled entity not visible.
+junk_runner_64,run01,frame_00108.jpg,108,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00120.jpg,120,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00132.jpg,132,1,provisional,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,Visible dialogue/choice interface.
+junk_runner_64,run01,frame_00144.jpg,144,1,provisional,0,1,0,0,0,0,1,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Player on foot beside unoccupied hover cycle.
+junk_runner_64,run01,frame_00156.jpg,156,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.
+junk_runner_64,run01,frame_00168.jpg,168,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00180.jpg,180,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00192.jpg,192,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.
+junk_runner_64,run01,frame_00204.jpg,204,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.
+junk_runner_64,run01,frame_00216.jpg,216,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.
+junk_runner_64,run01,frame_00228.jpg,228,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00240.jpg,240,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.
+junk_runner_64,run01,frame_00252.jpg,252,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00264.jpg,264,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.
+junk_runner_64,run01,frame_00276.jpg,276,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.
+junk_runner_64,run01,frame_00288.jpg,288,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.
+junk_runner_64,run01,frame_00300.jpg,300,1,provisional,,,,,0,0,1,0,0,0,0,,0,0,0,0,0,0,1,0,1,1,0,Large map/parts panel obscures viewpoint and controlled entity.
+junk_runner_64,run01,frame_00312.jpg,312,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.
+junk_runner_64,run01,frame_00324.jpg,324,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.
+junk_runner_64,run01,frame_00336.jpg,336,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.
+junk_runner_64,run01,frame_00348.jpg,348,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00360.jpg,360,1,provisional,0,1,0,0,0,0,1,0,1,0,,0,0,0,0,0,0,0,1,0,0,0,0,Visible stepping/running pose. Resource indicator alone insufficient for gathering.
+junk_runner_64,run01,frame_00372.jpg,372,1,provisional,,,,,0,0,1,0,0,0,0,,0,0,0,0,0,0,1,0,1,0,0,Large map/parts panel obscures viewpoint and controlled entity.
+junk_runner_64,run01,frame_00384.jpg,384,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00396.jpg,396,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.
+junk_runner_64,run01,frame_00408.jpg,408,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00420.jpg,420,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.
+junk_runner_64,run01,frame_00432.jpg,432,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.
+junk_runner_64,run01,frame_00444.jpg,444,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00456.jpg,456,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00468.jpg,468,1,provisional,0,1,0,0,0,0,1,0,,0,0,0,0,,0,0,0,0,0,1,0,0,0,Character near bedridden NPC; conversation unclear.
+junk_runner_64,run01,frame_00480.jpg,480,1,provisional,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Visible stepping/running pose.
+junk_runner_64,run01,frame_00492.jpg,492,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00504.jpg,504,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00516.jpg,516,1,provisional,,,,,0,0,1,0,0,,0,,0,0,0,0,0,0,,,0,0,0,Interactive repair/assembly screen; placement not certain.
+junk_runner_64,run01,frame_00528.jpg,528,1,provisional,,,,,0,0,1,0,0,,0,,0,0,0,0,0,0,,,0,0,0,Interactive repair/assembly screen; placement not certain.
+junk_runner_64,run01,frame_00540.jpg,540,1,provisional,,,,,0,0,1,0,0,1,0,,0,0,0,0,0,0,,,0,0,0,Detached component displayed in active repair placement interface.
+junk_runner_64,run01,frame_00552.jpg,552,1,provisional,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,Visible dialogue/choice interface.
+junk_runner_64,run01,frame_00564.jpg,564,1,provisional,0,1,0,0,0,0,1,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible gameplay; activity/motion uncertain where blank.
+junk_runner_64,run01,frame_00576.jpg,576,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00588.jpg,588,1,provisional,,,,,0,0,1,0,0,0,0,,0,0,0,0,0,0,1,0,1,1,0,Large map/parts panel obscures viewpoint and controlled entity.
+junk_runner_64,run01,frame_00600.jpg,600,1,provisional,0,1,0,0,0,0,1,0,,,0,0,0,0,0,0,0,0,1,0,0,0,0,"Repair prompt, not clear actual repair action."
+junk_runner_64,run01,frame_00612.jpg,612,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.
+junk_runner_64,run01,frame_00624.jpg,624,1,provisional,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Visible stepping/running pose.
+junk_runner_64,run01,frame_00636.jpg,636,1,provisional,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,Visible dialogue/choice interface.
+junk_runner_64,run01,frame_00648.jpg,648,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+junk_runner_64,run01,frame_00660.jpg,660,1,provisional,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible stepping/running pose.
+junk_runner_64,run01,frame_00672.jpg,672,1,provisional,0,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,Controlled character visibly riding hover cycle in exterior terrain.

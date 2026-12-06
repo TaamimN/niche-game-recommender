@@ -1,0 +1,1036 @@
+{
+  "format": 1,
+  "layout": "stage3_artifacts_relocated",
+  "video_root": "videos",
+  "artifacts": {
+    "annotation_budget_01": {
+      "category": "visual",
+      "current_path": "artifacts/experiments/visual/annotation_budget_01",
+      "proposed_path": "artifacts/experiments/visual/annotation_budget_01",
+      "status": "not_assessed",
+      "previous_path": "artifacts/annotation_budget_01",
+      "file_sha256": {
+        "config.json": "937fc85863d60f160b2cd22d01d63296150e2239d68cc958477ada5b5ff6b6b3",
+        "matched_pairs.csv": "5ec907f643f170c4ca7d92383e0d3c7357873d867275415ef1a10bfc959d2cc4",
+        "metrics_by_fold.csv": "fb14314421106041c863b0bdc3232c6eaad32f4c9b1e77f8f196b4f0e7f3ecec",
+        "sample_order.csv": "cdc549be52f3345e5cac1f35769fd09ca950ea5fa0fbb015bd57ff771c0b6797",
+        "summary.csv": "364cd04fdfd1493d7265b35d39fbe9fce57f5b825d311a9fe7e88b14e8f8361a",
+        "summary_by_seed.csv": "4d1d8b9b8714df3f81b62e190cdd867ef974775566d8e0afe519e2808b0bb9c3",
+        "zero_shot_baseline.csv": "b37baa381c39f0e346f0eeee9e69d01b155d5f6ffbd67c5335f33e896c38c2c5"
+      }
+    },
+    "annotation_free_iteration_03": {
+      "category": "references",
+      "current_path": "artifacts/references/annotation_free_iteration_03",
+      "proposed_path": "artifacts/references/annotation_free_iteration_03",
+      "status": "not_assessed",
+      "previous_path": "artifacts/annotation_free_iteration_03",
+      "file_sha256": {
+        "all_frames_centered_clip_cosine.csv": "646a257a8634864b98557cc34eb155e13e4413d296eaa3e82312b86db1e50afb",
+        "all_frames_logistic_cosine.csv": "0f5f2a8d756f9bd6c746618e98ebe6f83858da2e328467cdadd5d276ff33dd58",
+        "all_frames_raw_clip_cosine.csv": "c5318fe617ab49006cba1488719360ca7144ca3498ffa1078580b1a413761435",
+        "all_frames_zero_shot_cosine.csv": "b66b429c83ca0de9aaa505733b2165c3e74b3d23aa127a3927b9bdf4bcda238b",
+        "coverage.csv": "f615ccb4a83db2c5c1ce9a90fba933231d7f604e8ccaac1dac71e1c39c3ed25d",
+        "experiment.json": "a5925dab97356ff87ea473de6365c7bfd7fee1de4e75c87c361e7ece92034e8a",
+        "game_changes.csv": "ae7a41a1028d0f0b8788ea8822ab39f9fd40a20f22a92378aa0b744f6e421653",
+        "inference_profiles.csv": "e7f36dae42b8604cb5677dc153b7c934c1d17e3ae1d2fa79cca734d9a1b67d0a",
+        "known_exclusions_removed_centered_clip_cosine.csv": "32a1e333fa558a1651436a0d781e4487c59c1cae536d6859a6f24de612057d26",
+        "known_exclusions_removed_logistic_cosine.csv": "351af288cf0fd3c16a24a6c49665bb3717b0dc2b0aa1111d7799efb7eda5b0ff",
+        "known_exclusions_removed_raw_clip_cosine.csv": "cebde32bc05897a0db2169869e4d780d1ca1f08bffd7a93f836886d2f48d0a6b",
+        "known_exclusions_removed_zero_shot_cosine.csv": "52d73c08b0c55bf881294d53660a38c748e2953c0c99f9f43ddd06ebc3d9c878",
+        "pair_changes.csv": "584711b7aad9e89ea75c2aa58721d3691d7e26b522fb6a6ffd03a32c57c1e344",
+        "reference_mean.npy": "fbfcdb892528b27c88f7cc4f4bb0a020095de0608adadcb6c7237ad90808299c",
+        "screened_centered_clip_cosine.csv": "f085885ef905cb8e4529c5a968b8e83802b973a5b359667af01f9a9a0663fed0",
+        "screened_logistic_cosine.csv": "3753178bbbc90aed9c2d01e8988e539ff8f02b98449d031d4461c607f952e894",
+        "screened_raw_clip_cosine.csv": "d51c88c5ed55cdd0c228436f58936d1cf8787c023c80fc8e0d3622c753585864",
+        "screened_zero_shot_cosine.csv": "9d35265216193130bae0f01696242bfa1d392bb4522a6b5a0f2147f6f508b0b8",
+        "summary.csv": "78eb46d079ab2f89c0ecc5f2e6404acaa8732b4e3075f1de2970a00b441b1457"
+      }
+    },
+    "batch_iteration_03": {
+      "category": "profiles",
+      "current_path": "artifacts/profiles/batch_iteration_03",
+      "proposed_path": "artifacts/profiles/batch_iteration_03",
+      "status": "not_assessed",
+      "previous_path": "artifacts/batch_iteration_03",
+      "file_sha256": {
+        "batch_config.json": "6d43ed414b99e968be74c85bf2e6a3b20c1f2a764437a22a28e297a4fb2be2c9",
+        "centered_clip_cosine.csv": "0c6ef440d4be6ceb8327ea4961de272a39cc0842f3619037c769ba32175daf2e",
+        "inference_profiles.csv": "b0cab6279e9b56c152107dac2cd798ee82504f37acc35c0f63c2c947c15e92e4",
+        "logistic_cosine.csv": "2eeb2a536e9f10ad75f532158a7866c47f63782c3cf6b454221f9eae6a3faa8f",
+        "processing_status.csv": "5645a9f1aeadf84a84a0676c8e83e4a1e256fbd1007b3bf06b459e56a017c367",
+        "raw_clip_cosine.csv": "d236c42d413e3e436767c8dfdbd481d2da574f651d39b385ed96aaaf22ca9298",
+        "steam_visual_profiles.csv": "aaf60db3fa7b89a6dea450ef8886661c41ceaee71bc6c5d42ead5ef48c4cd4ba",
+        "zero_shot_cosine.csv": "e50eca0e4e8e452996a8d8a72bf30cef14a63aba070a796ebee9c4b8f11b204e"
+      }
+    },
+    "batch_iteration_03_civ6": {
+      "category": "profiles",
+      "current_path": "artifacts/profiles/batch_iteration_03_civ6",
+      "proposed_path": "artifacts/profiles/batch_iteration_03_civ6",
+      "status": "not_assessed",
+      "previous_path": "artifacts/batch_iteration_03_civ6",
+      "file_sha256": {
+        "batch_config.json": "6fedd0bb645e60bb2c4120666562f74b8f0932f73b27273e815ede966b884cfa",
+        "batch_iteration_03_civ6.zip": "e35a4ed1f5d8d7db2c16690df41ee65f36d1bedcfc66567679b94f476561b996",
+        "centered_clip_cosine.csv": "39764f18e1d3c9f3cb311ebdf331efff8666c5b9ba0e7da02a1562f0292ea49b",
+        "inference_profiles.csv": "0eb2e0741f670c5ac6c3ee57ed9b259e438691d364ca39aef6a6c7e5a0568b5d",
+        "logistic_cosine.csv": "54d627a6f0689f4d254c7d003934121a6b47979c1aa9990d00249a74efc81472",
+        "processing_status.csv": "0b4df1bcfd90010584345b354f4564ff2bd531d6a2f100ffce790664c9d898f9",
+        "PROVENANCE.txt": "1e2dbe1b9b457198860bba8c86a98b8227406f9e84e0b94cda9f43016369d94c",
+        "raw_clip_cosine.csv": "7c508f0eb22be9d1e734842daeede735cd19772b2def1eb6c5bbe02e56539624",
+        "steam_visual_profiles.csv": "373bb5bcfeaed0d59dddaf5b65a5ebc16ba13b6f689ddc99444293b3c054ab80",
+        "zero_shot_cosine.csv": "16213c257882c531b0340504e24a191053f01d79ff7b33067eb81a77cdaf76dc"
+      }
+    },
+    "batch_iteration_03_mhw": {
+      "category": "profiles",
+      "current_path": "artifacts/profiles/batch_iteration_03_mhw",
+      "proposed_path": "artifacts/profiles/batch_iteration_03_mhw",
+      "status": "not_assessed",
+      "previous_path": "artifacts/batch_iteration_03_mhw",
+      "file_sha256": {
+        "batch_config.json": "0e363e7f37f2f604f54b4f39bec6311860d2ff2e513c34d749466791beebae4b",
+        "batch_iteration_03_mhw.zip": "2642f7f5fdfd5b50493a7cbc6b91d7956ca35bfa32099d5624001ac241f916a7",
+        "centered_clip_cosine.csv": "f3141982e7fc7eea2af57822a0ca3de2217a9d9407bb28db3acf2235137501fc",
+        "inference_profiles.csv": "b29d5801fc310a7e94638053486fdcf3bba776e257cd437fd9c8f7e48b6ac349",
+        "logistic_cosine.csv": "be444f0440e368313d756691430102249e4e85eefa21d3fc2938aa0df84deeaf",
+        "processing_status.csv": "39280f0e54fe0ac423f720c480b7cec8a2c24aacd25ad9c9d20055cc0b8ada14",
+        "raw_clip_cosine.csv": "a70cc4e2b1adb9b8fda514458a8ae40e6c8cc749231586ee71f5663cfca54d95",
+        "steam_visual_profiles.csv": "98148f40b094911680c5b62dd7bdb4f65b41c1d7fe8af860d5c7b0e95a414879",
+        "zero_shot_cosine.csv": "613fc081e2d15ab412e52a9b4ed130be6af5e98281cd4efbae10551321a2a375"
+      }
+    },
+    "batch_iteration_03_portal": {
+      "category": "profiles",
+      "current_path": "artifacts/profiles/batch_iteration_03_portal",
+      "proposed_path": "artifacts/profiles/batch_iteration_03_portal",
+      "status": "not_assessed",
+      "previous_path": "artifacts/batch_iteration_03_portal",
+      "file_sha256": {
+        "batch_config.json": "7e7b2c044f3249ecd31906b0666bdbaf5fcb869d38067f7a635addbc94f2a40c",
+        "centered_clip_cosine.csv": "a2bfb4763648b80a590a0901f0da0edbd6e322d0a8cc2b9a98138b40119c22e9",
+        "inference_profiles.csv": "aac1845801a9e13ff768435bcde5a00ba130ce561a0f1812e2fc7e3f45dd8f42",
+        "logistic_cosine.csv": "21bd0d509ee2a575177e5e20aee714262337455d0ebec8faf6d0c61cc5f50fc9",
+        "processing_status.csv": "fac3ad5cda3d3dd835f4c1f710f6b131c14970d163814d3e4b333d6b4d745ff1",
+        "raw_clip_cosine.csv": "9811a5f12c571a89f0c9a1b5ac2deeea1e9892d45fff967bf8f942b403972bf6",
+        "steam_visual_profiles.csv": "0704f750128188897efe0062386372a00c5553cb0d14f317dfae8f840dbec6ff",
+        "zero_shot_cosine.csv": "f15d5fcc59410bba641314981bec06db361d824e3bb36d816d071d65c38d1bd6"
+      }
+    },
+    "batch_iteration_03_verified": {
+      "category": "profiles",
+      "current_path": "artifacts/profiles/batch_iteration_03_verified",
+      "proposed_path": "artifacts/profiles/batch_iteration_03_verified",
+      "status": "not_assessed",
+      "previous_path": "artifacts/batch_iteration_03_verified",
+      "file_sha256": {
+        "batch_config.json": "7e7b2c044f3249ecd31906b0666bdbaf5fcb869d38067f7a635addbc94f2a40c",
+        "centered_clip_cosine.csv": "a2bfb4763648b80a590a0901f0da0edbd6e322d0a8cc2b9a98138b40119c22e9",
+        "inference_profiles.csv": "09c1371c1b677c6718af9096e1448fba6095583817b8538a20a6cec437b073cd",
+        "logistic_cosine.csv": "21bd0d509ee2a575177e5e20aee714262337455d0ebec8faf6d0c61cc5f50fc9",
+        "processing_status.csv": "6667e2594e9d3a51ba19a367c9fbd0801001267f61a341521525da6faeaf2844",
+        "raw_clip_cosine.csv": "9811a5f12c571a89f0c9a1b5ac2deeea1e9892d45fff967bf8f942b403972bf6",
+        "steam_visual_profiles.csv": "f527e8d2cce48afd4958d0c5593c0462089482b3f59058483f893402053bdd8a",
+        "zero_shot_cosine.csv": "f15d5fcc59410bba641314981bec06db361d824e3bb36d816d071d65c38d1bd6"
+      }
+    },
+    "centering_iteration_02": {
+      "category": "references",
+      "current_path": "artifacts/references/centering_iteration_02",
+      "proposed_path": "artifacts/references/centering_iteration_02",
+      "status": "not_assessed",
+      "previous_path": "artifacts/centering_iteration_02",
+      "file_sha256": {
+        "center_repeats.csv": "ee8d34e640cb9a312f67921bd12aedd413b637bb807689375dfa71281bfa5fd6",
+        "centered_clip_full_cosine.csv": "32678fafe77f7e09a43fc2c159f44a88695c72aadf89683f1fcb941dff73fb83",
+        "coverage.csv": "f39d951d13024b425ae1cb4a6232f093114eef6d7b623c0452d376daa005069d",
+        "development_mean.npy": "fcd8f27bf5d4d92624a75d0a091936aba990b1e27558ef3210fac1d07f2e4683",
+        "experiment.json": "a80312c2267319171b4458a8c71a5cbcbb6bc19427270ff32c8cc5e39ebc53cc",
+        "game_repeats.csv": "168ef4ca4b2c1ca7cce2a9da8f58f612b73411b8e35f14c84eac0df88d6622e3",
+        "game_summary.csv": "1bc76a54e3901cc03897dc26a1514c16a8701aa9a5aa4cd8ec6087d739c6bde4",
+        "pair_repeats.csv": "49b0cab55f47149a88feec36844151dfd45c7ff22352233a7c858c7f3c66f492",
+        "pair_summary.csv": "ecae55beda0d41225194338e0981611bcb9137e01c67bbdcacf845d69410b04d",
+        "raw_clip_full_cosine.csv": "4fb2ef24c504bc5ff0c18d09d16284a03949c70afacfb1ac43417c1038d643dc",
+        "split_counts.csv": "384ed233abd5e1cbb2a357e3850e25be2d54901139d61f4453cc23975b087fd2"
+      }
+    },
+    "civilization_6_holdout_iteration_03": {
+      "category": "evaluations",
+      "current_path": "artifacts/evaluations/civilization_6_holdout_iteration_03",
+      "proposed_path": "artifacts/evaluations/civilization_6_holdout_iteration_03",
+      "status": "not_assessed",
+      "previous_path": "artifacts/civilization_6_holdout_iteration_03",
+      "file_sha256": {
+        "logistic_evaluation.csv": "a3b865daccef6d683143e08f616c057c6d675bee482aaf335df12c24450b3a2b",
+        "logistic_predictions.csv": "9ae24490d327d2a7780ed69d57c8e2fc67ba5c6cdfa5ea029833d92e8f894ad9",
+        "mlp_evaluation.csv": "618466e17e2dbe28b2b37decb0b40b92995fba1fe096913ceaab22908edb54d7",
+        "mlp_predictions.csv": "ae96d00fc8e620d93e6a863457fd5da079c7ba23d32f741f1d7602f5a4b93152",
+        "results.zip": "f20075d30b39a00324bc38a877e1d0dfb36c74aa3262eca9a558a4406fda8234"
+      }
+    },
+    "doom_holdout": {
+      "category": "evaluations",
+      "current_path": "artifacts/evaluations/doom_holdout",
+      "proposed_path": "artifacts/evaluations/doom_holdout",
+      "status": "not_assessed",
+      "previous_path": "artifacts/doom_holdout",
+      "file_sha256": {
+        "logistic_evaluation.csv": "99f58c576f64dfb47ee85455b33459763e339da159143db8d6e5ea4995fd2092",
+        "logistic_predictions.csv": "a0bb02d85197bc436a7bba62561c0fc3e360ddd71b9438fd796682bcb60e052a",
+        "mlp_evaluation.csv": "2d6b42a758e7cbb9752988acd9b1303f5f3406f8dc7e5757b85bc38ec1a0fdbb",
+        "mlp_predictions.csv": "f3fe4b5a7a02f8c12731d9ffca508cd4c60c6bbb9b6453ec6ebef7797d7bf166"
+      }
+    },
+    "frame_budget_iteration_03": {
+      "category": "visual",
+      "current_path": "artifacts/experiments/visual/frame_budget_iteration_03",
+      "proposed_path": "artifacts/experiments/visual/frame_budget_iteration_03",
+      "status": "not_assessed",
+      "previous_path": "artifacts/frame_budget_iteration_03",
+      "file_sha256": {
+        "by_game.csv": "1c3695bf9a7915a4a80ecd2789294ffecc00add9530081648c7d9b8de03d4838",
+        "config.json": "a1784497672a25e0b6e01f58c642534594aa26ee3c4dbf5ceb2ba26aba485811",
+        "coverage.csv": "8e08320a4b3a96f66dc90a04916b4b587706832c3b39a46b93918c2a9256551b",
+        "summary.csv": "97a3ad02acdd3b64417eceb597e1f0f9297f77566537d5060ff86c1b9ca808d1",
+        "trials.csv": "0f987fa843e65ce6226c5a7d2f7d41fe0d414cd1c2a6a1ea931b72612654f952"
+      }
+    },
+    "fusion_iteration_02": {
+      "category": "recommendation",
+      "current_path": "artifacts/experiments/recommendation/fusion_iteration_02",
+      "proposed_path": "artifacts/experiments/recommendation/fusion_iteration_02",
+      "status": "not_assessed",
+      "previous_path": "artifacts/fusion_iteration_02",
+      "file_sha256": {
+        "catalog_top_k.csv": "6dacb49c0e5c109b693462dcd998f63576759483f188a064785c446ba261ef47",
+        "coverage.csv": "4e4f7a0887a65e25a09f740f4991f5c3518cdd34c1e7e1d28cc4bc70b4c65d08",
+        "experiment.json": "633425e9a3056e24460151bb8360b6c0ccd5d3571787a7d742d3e6106f258cbc",
+        "overlap_rankings.csv": "b22dec5cd5992f8e21e56a99c1abdd7d26bbb3d522130bf0679dfbfc0bca3fd8",
+        "summary.csv": "534f392991434071049ddc33583051009d79dfac7ee4cab07dd96576c540d94e"
+      }
+    },
+    "iteration_01": {
+      "category": "models",
+      "current_path": "artifacts/models/iteration_01",
+      "proposed_path": "artifacts/models/iteration_01",
+      "status": "not_assessed",
+      "previous_path": "artifacts/iteration_01",
+      "file_sha256": {
+        "classifier.joblib": "e82bec1a200e29c0c2416b795ab3bd115b853f22d41859f1f7476f8f7db32c20",
+        "coverage.csv": "4643206711c03110d12253cb3d90bfa825dd812846199644c91a1b66ba840ead",
+        "cv_by_game.csv": "3a388e30195d17d7ba4fcb409989e7d59d741d36a06a89da07180f0efbecb662",
+        "cv_predictions.csv": "6b04a9c49f2addcc2b5f01410e53f06d63a19895e1ef54ad50ebfb6462ee1873"
+      }
+    },
+    "iteration_02": {
+      "category": "models",
+      "current_path": "artifacts/models/iteration_02",
+      "proposed_path": "artifacts/models/iteration_02",
+      "status": "not_assessed",
+      "previous_path": "artifacts/iteration_02",
+      "file_sha256": {
+        "classifier.joblib": "71af6729a8bf22c5edc73c46478036b0d24dce514709645f499e9ce1166a6403",
+        "coverage.csv": "791ef1cd3e3a3f08687df4e5f29f94784af0688573587a4b41e171d4baa73f27",
+        "cv_by_game.csv": "e62af8232d52581f9787fabc48aad902c92c696a45d723545dbadad7f67d65b2",
+        "cv_predictions.csv": "d66c422eb928cefffa84c8cea7e9e47e89673b2d0a3c649eaf7828013eb8bc39"
+      }
+    },
+    "iteration_02_mlp": {
+      "category": "models",
+      "current_path": "artifacts/models/iteration_02_mlp",
+      "proposed_path": "artifacts/models/iteration_02_mlp",
+      "status": "not_assessed",
+      "previous_path": "artifacts/iteration_02_mlp",
+      "file_sha256": {
+        "classifier.joblib": "9f10418f91d27f1f7c3c4002b9d28225f48fb3bca2641596dd25d87d593cdc75",
+        "coverage.csv": "791ef1cd3e3a3f08687df4e5f29f94784af0688573587a4b41e171d4baa73f27",
+        "cv_by_game.csv": "36e13abdbbb45f7c0569729b1fff0719ecc93f7a410f37ed950453a7a12b26b1",
+        "cv_predictions.csv": "3359495b4a375388fbf86fabadde642df0325e7d73704ae7bc04a6abff0b777a"
+      }
+    },
+    "iteration_03": {
+      "category": "models",
+      "current_path": "artifacts/models/iteration_03",
+      "proposed_path": "artifacts/models/iteration_03",
+      "status": "not_assessed",
+      "previous_path": "artifacts/iteration_03",
+      "file_sha256": {
+        "classifier.joblib": "f82632cc77e1476931e60c73bd4828c2fb6d4e4983fdfca1d73e76bd4ba9f80e",
+        "coverage.csv": "07817e239b3cd96d3e5c7e72f3f9d188a5d6629d4838a11e1c52bf4d5941ca99",
+        "cv_by_game.csv": "9eb47deec0b3ac46254084fff0853d16f359e679e339b4c0b1079d9edbff0a13",
+        "cv_predictions.csv": "574383c3e84936e4e0e3834982c5f074acc4b183e78d7ce082fff3d72cddedc6"
+      }
+    },
+    "iteration_03_mlp": {
+      "category": "models",
+      "current_path": "artifacts/models/iteration_03_mlp",
+      "proposed_path": "artifacts/models/iteration_03_mlp",
+      "status": "not_assessed",
+      "previous_path": "artifacts/iteration_03_mlp",
+      "file_sha256": {
+        "classifier.joblib": "e608b48e1517b742f6b38a3bdbe6c3d19ad821cb5c1c34b00f12df0e01f55390",
+        "coverage.csv": "07817e239b3cd96d3e5c7e72f3f9d188a5d6629d4838a11e1c52bf4d5941ca99",
+        "cv_by_game.csv": "b745ec024922bf0346f3d02797d709b1fe18407142bae9430cf492d61a3650e8",
+        "cv_predictions.csv": "464144fa4f2b5cba8695228919d37e933baf9d675e6808b417cb03c925ee2df8"
+      }
+    },
+    "metadata_baseline_01": {
+      "category": "recommendation",
+      "current_path": "artifacts/experiments/recommendation/metadata_baseline_01",
+      "proposed_path": "artifacts/experiments/recommendation/metadata_baseline_01",
+      "status": "not_assessed",
+      "previous_path": "artifacts/metadata_baseline_01",
+      "file_sha256": {
+        "experiment.json": "3b2078d20ad5fdd4119841ab08d910e2b4f05d331e9b38fc4bb153a60bb9e0c1",
+        "family_coverage.csv": "f837523af4c17aac6321b3cf7835e372bc54b070febcf74bef3687306cc7c68b",
+        "mask_audit.csv": "863065b13ce3898ad577fbbd45cf67516348ad0b4cc83ae7884000126af78574",
+        "metrics_by_family.csv": "7afa7e88dcfa3581f90231f09739771ec0db4103944cf217d8884d86a916635f",
+        "metrics_by_query.csv": "0a3dee6c2ca6d9d16471c2f3b42e6f377a6b83f6a67c5ec9dcc76f896654655e",
+        "missing_tokens.csv": "f47cf9cfdffeffa9130c14023d49c9388ed43afac481e1f81766e527d3c8314e",
+        "paired_deltas.csv": "219886aa8896e3a98fe00c19c58ca2d1c64252fdde263e4657f3b1076034d5e1",
+        "summary.csv": "8bbcb619ce1fd5ac6d0152e21b5c6a829184ecbc96b608e6c92853110960f6f7",
+        "token_audit.csv": "5e44b9c2cbc2ddc0407906935d610da39d58dc760b00e35ac35eaf953d6bfab7",
+        "unmasked_example_rankings.csv": "d863589520217c7155d64160186c7a9d1f224c5428edb5aaecea999a5c0feebe",
+        "unmasked_rank_agreement.csv": "d9ead2830905db84a4b6e96d2e0f146295134c0c1d64d2710f0740a387ec42de"
+      }
+    },
+    "minecraft_iteration_01_annotations.csv": {
+      "category": "evaluations",
+      "current_path": "artifacts/evaluations/minecraft_iteration_01_annotations.csv",
+      "proposed_path": "artifacts/evaluations/minecraft_iteration_01_annotations.csv",
+      "status": "not_assessed",
+      "previous_path": "artifacts/minecraft_iteration_01_annotations.csv",
+      "file_sha256": {
+        "minecraft_iteration_01_annotations.csv": "d2a03cb380ecffad804e94f2b089e23c2c2509e21d52cdb549c50b4319f73a04"
+      }
+    },
+    "minecraft_iteration_01_evaluation.csv": {
+      "category": "evaluations",
+      "current_path": "artifacts/evaluations/minecraft_iteration_01_evaluation.csv",
+      "proposed_path": "artifacts/evaluations/minecraft_iteration_01_evaluation.csv",
+      "status": "not_assessed",
+      "previous_path": "artifacts/minecraft_iteration_01_evaluation.csv",
+      "file_sha256": {
+        "minecraft_iteration_01_evaluation.csv": "0966756f74cf9d00ab70e76ca02ac59f8f079b6f9ed3cfd380860d148fdc6917"
+      }
+    },
+    "minecraft_iteration_01_predictions.csv": {
+      "category": "evaluations",
+      "current_path": "artifacts/evaluations/minecraft_iteration_01_predictions.csv",
+      "proposed_path": "artifacts/evaluations/minecraft_iteration_01_predictions.csv",
+      "status": "not_assessed",
+      "previous_path": "artifacts/minecraft_iteration_01_predictions.csv",
+      "file_sha256": {
+        "minecraft_iteration_01_predictions.csv": "e167c96bbd708facf612e3c719a0a75e8642b4a1a1f528c99348261a8dc695f8"
+      }
+    },
+    "missing_metadata_01": {
+      "category": "recommendation",
+      "current_path": "artifacts/experiments/recommendation/missing_metadata_01",
+      "proposed_path": "artifacts/experiments/recommendation/missing_metadata_01",
+      "status": "not_assessed",
+      "previous_path": "artifacts/missing_metadata_01",
+      "file_sha256": {
+        "coverage.csv": "7399832564fa66a528b8a816b45013ce77d680c324892fb9743b9f64316ec99d",
+        "experiment.json": "eceaf001c1d8d9421cc8fb78dd9b8f012688d1f9801f7a2f3df706151ee3369a"
+      }
+    },
+    "missing_metadata_02": {
+      "category": "recommendation",
+      "current_path": "artifacts/experiments/recommendation/missing_metadata_02",
+      "proposed_path": "artifacts/experiments/recommendation/missing_metadata_02",
+      "status": "not_assessed",
+      "previous_path": "artifacts/missing_metadata_02",
+      "file_sha256": {
+        "coverage.csv": "2750552636489c70bff203dc0ef721456069923ef05dc4caf068312110332742",
+        "experiment.json": "80fb02f8371896e367fee88a28719c75ace72f95cd3d6e9f0929495cc94e7ff7",
+        "family_coverage.csv": "8b1b05a3743b9a4d572f41f6e06e7f774e0bf95b9984a1303c8e5ef3769a06b0",
+        "mask_audit.csv": "3b3150fb8cdf999b39be310f5cfc475911873f5a6e959c49159fc04047367e20",
+        "retrieval_by_family.csv": "0154b759b9e48fbe7c28cffb4e2efbab2dd6ee18b13ed9c03f091aa97379cdba",
+        "retrieval_by_query.csv": "2ef883b2afb36e7f1ab25b124aece36fd1bcea415f51ecd76acbaa8176b2c97c",
+        "retrieval_by_training_status.csv": "94e4693bd2de4eeca694034d0c090190d6ed86777f225de756a6c251e2c74081",
+        "retrieval_rankings.csv": "eb02f162304331fb2ef9d3814b3d124a1bfd8fa9320b611463e223c35c5d1df1",
+        "retrieval_summary.csv": "ccf70ef0ee5dbddc58a51367b7baacfd720825af9a6d836af037622112973aaf",
+        "tag_assignments.csv": "c627141f2d39c5849c8ec2e1111a966d953ff0f0b5fc5cc848d44b2da44e917b",
+        "tag_predictions.csv": "bf80322c46754e9fe20ca778362d10763d783c7e0bc03c230a8f441c91faa3a8",
+        "tag_recovery_by_family.csv": "bf944cc0f7bf1c2f77465435294200608dc9d3034c7e53f87ae239748c4fc421",
+        "tag_recovery_summary.csv": "8f7f6feeb6ad74e1784beed9b17606a8f576f4953e9f9c053a7be733b1572974"
+      }
+    },
+    "missing_metadata_03": {
+      "category": "recommendation",
+      "current_path": "artifacts/experiments/recommendation/missing_metadata_03",
+      "proposed_path": "artifacts/experiments/recommendation/missing_metadata_03",
+      "status": "not_assessed",
+      "previous_path": "artifacts/missing_metadata_03",
+      "file_sha256": {
+        "coverage.csv": "3be6f4ffb07e6beff341d55069f025ca4da9fb37dc0dd1d32a4cb545d88a6ee0",
+        "experiment.json": "d09aeeb6062ae64bbf3371bc961db582c26a1edd055884417a66d9a30500d174",
+        "family_coverage.csv": "fab9709ff318a090b8badb0dac6708cf33c2a40c87d71cc1da8509c5ee1d645a",
+        "mask_audit.csv": "3b3150fb8cdf999b39be310f5cfc475911873f5a6e959c49159fc04047367e20",
+        "retrieval_by_family.csv": "f0e75d091383791bc04da49aae562c6530680b3a3cbab4f10f1aecb81684b972",
+        "retrieval_by_query.csv": "f4418b62944f70e40b22e928231f22e5bf1b777cff6ccf55b23ed2d6eea4b4c4",
+        "retrieval_by_training_status.csv": "ad9a14c71e98352e1eec5d91189ceec612d5e78c023eac06fd9a23d86735dca8",
+        "retrieval_rankings.csv": "8d49f2fd0f56f04b5095a3b4d3712a8a8712e1e1817985e68f0c25c377be78ae",
+        "retrieval_summary.csv": "50895b217321a057acf2ce46cbc6a13d8cd79eec93b36e4c8b6dd498dc2a15bb",
+        "tag_assignments.csv": "c16b36852b133b8d28730cf1142b03f9c8230838e61dc03e300dd6fca9c0bc5b",
+        "tag_predictions.csv": "330f2031887bbc10a3396772aa36ea0cf7ac1e2e0c5ae9f1bf6f9d985a48403d",
+        "tag_recovery_by_family.csv": "2e1c67ab2f5cff9eb879b2deda3441c56512dd9afa530a6b0f825bc636977abb",
+        "tag_recovery_summary.csv": "3c76ec0c83e3102727e53a8bbdd098a683376e5b1a29739ba7b343db71c6e0bd"
+      }
+    },
+    "missing_metadata_04_civ6_sensitivity": {
+      "category": "recommendation",
+      "current_path": "artifacts/experiments/recommendation/missing_metadata_04_civ6_sensitivity",
+      "proposed_path": "artifacts/experiments/recommendation/missing_metadata_04_civ6_sensitivity",
+      "status": "not_assessed",
+      "previous_path": "artifacts/missing_metadata_04_civ6_sensitivity",
+      "file_sha256": {
+        "coverage.csv": "7bd4e982c001d37e78335ed49e25eaee5f5574c8d4957483f452e2ad055951ad",
+        "experiment.json": "dcbe3d14a044dca152ea6fe66e11803119e3adb434066bf6b722b445b3817990",
+        "family_coverage.csv": "d5b48ce95a484afd327134ff44cef3a579a58c59d38d5c4d223d3f7a297715cd",
+        "mask_audit.csv": "3b3150fb8cdf999b39be310f5cfc475911873f5a6e959c49159fc04047367e20",
+        "PROVENANCE.txt": "1e2dbe1b9b457198860bba8c86a98b8227406f9e84e0b94cda9f43016369d94c",
+        "retrieval_by_family.csv": "49571718de03e15551cbc5ed5edcfe433eb074c064f658d3c4b97dfaaf2cd236",
+        "retrieval_by_query.csv": "3cd4ec3c2bcc9b0a71b8544e1f7d98f34fce924151ae08251f81a4e3681955e3",
+        "retrieval_by_training_status.csv": "6f7c986ae8a3e3a9536fab0d1097f20d9e6392b753b8d9bb9ff9e5d96a815070",
+        "retrieval_rankings.csv": "a42767d2f4a6e35212063bece3eacd768faca1271e4e6a7ab667bba1eac278b8",
+        "retrieval_summary.csv": "386a7a0088c729f918ebc19c3223ff4812a993552c2af94e0066af122ee3c2cb",
+        "tag_assignments.csv": "03c5a62115393f9887857d6f530d82f37d69b78587c5214d8aa59dfb267bcdf6",
+        "tag_predictions.csv": "763725e494203ba37b8c57a2344bc2baae0294ac86cfd1d78c4b8d88d0c8eff3",
+        "tag_recovery_by_family.csv": "e63b27ca6db51e07a3f2e3d34374f166b20c63b7662446cacb3627f40c684355",
+        "tag_recovery_summary.csv": "686e36448a534f92faa4ebc4722e74de5de757166bd4a0cb940275082ebfb086"
+      }
+    },
+    "monster_hunter_world_holdout_iteration_03": {
+      "category": "evaluations",
+      "current_path": "artifacts/evaluations/monster_hunter_world_holdout_iteration_03",
+      "proposed_path": "artifacts/evaluations/monster_hunter_world_holdout_iteration_03",
+      "status": "not_assessed",
+      "previous_path": "artifacts/monster_hunter_world_holdout_iteration_03",
+      "file_sha256": {
+        "logistic_evaluation.csv": "30c5c85d117aa36cc937d677aaf1bf6d3b509c1417cc7d11453dfc71fbde6729",
+        "logistic_predictions.csv": "fa4522e2690c39fbda34499d97ea733677e23ad392c6aec296fe7ebb108b26a7",
+        "mlp_evaluation.csv": "92f4c039a742796b455e69df9ef16e934c3833f91be7df616806e3b95491dc1b",
+        "mlp_predictions.csv": "58aa3bc5523272fa1d1d9fbe1ef943bf26080b286af8b1adbe778d863ac5b033",
+        "results.zip": "a762b464e3e869de14e03ca651a0a59cfbc125b2124a2c66ca61cabb8084238b"
+      }
+    },
+    "multi_interest_01": {
+      "category": "recommendation",
+      "current_path": "artifacts/experiments/recommendation/multi_interest_01",
+      "proposed_path": "artifacts/experiments/recommendation/multi_interest_01",
+      "status": "not_assessed",
+      "previous_path": "artifacts/multi_interest_01",
+      "file_sha256": {
+        "config.json": "89b7ef626ad61cd37e410ff90422c8e183c16051bf1a44b0505937be91e7bf8e",
+        "mask_audit.csv": "235ef66c16fd3cf0b92bf7f397650e6d242aa5234d89f5a6c310e246c31c6c53",
+        "metrics_by_profile.csv": "aeb5404fa159a16ece0f0643cb28857918ab69f67b75c78b65aeac0c483eeb4e",
+        "metrics_by_triple.csv": "76717f936ebd902b8413951c7afac59e69f0a5bc28c251f22844150a1d2a52a4",
+        "paired_deltas.csv": "0fc30438a87bb380ad396383834aef19ef6cbae31a28e21372908266f9b621dc",
+        "profiles.csv": "e6e9271bd78690bced1669c10f1ca13e708f9a24470fa2423d9e56d0ac28abfd",
+        "rankings.csv": "82e2b71571552ec3c84f22956e561d91da6c1269e9892e07b164f03b7a07b6c5",
+        "summary.csv": "756d84848b29817eb44a78197488cb82f454ebb1f6a3e627343663fa5218dc6d",
+        "triple_coverage.csv": "614a53f813e2b76c22ec7272c0dcbf32f738711b66758cbd7a076aa845672b31",
+        "unmasked_example.csv": "33e732157653ccf57571bf2e1af06386d962ee343f7402ac1fa22ee658da59a4"
+      }
+    },
+    "niche_calibration_01": {
+      "category": "recommendation",
+      "current_path": "artifacts/experiments/recommendation/niche_calibration_01",
+      "proposed_path": "artifacts/experiments/recommendation/niche_calibration_01",
+      "status": "not_assessed",
+      "previous_path": "artifacts/niche_calibration_01",
+      "file_sha256": {
+        "config.json": "0a25cedba39cc7089dd5b62e23258bcfe51670cb11fbb4ed29254c96179be865",
+        "mask_audit.csv": "7216a0481e6d25221589b3c6b80777f2141cdb691ee113eaae51ba86dfbef358",
+        "metrics_by_profile.csv": "d3188707d46898020965f2d448d02be380a0bb2141819c84319afff4e31c4db3",
+        "metrics_by_triple.csv": "0e44f58ed041c1ecbb0c8c34d4d51203ea98876937d53e9ecc1cdc107d855ac0",
+        "paired_deltas.csv": "6578d5e406aba92deb3d5dff8f698961da990d40ed363757a637786063fd2494",
+        "score_by_game.csv": "a5c4124ead787b1fb1c26fce448c6eec959f81a02f3bb92329a11789290fc455",
+        "score_distribution.csv": "7e36639b8001348dba554cb8e251261aa4ac463e1156e077248451407934725e",
+        "summary.csv": "3494590c1983971fe00328ae421bddf96c0b330215899bf27a562dd4b0938090",
+        "unmasked_examples.csv": "0acdd068ccd654fa60cb568423d0a401b3a743f7ddd122fb5e25fac10c076d1f"
+      }
+    },
+    "niche_guardrails_01": {
+      "category": "recommendation",
+      "current_path": "artifacts/experiments/recommendation/niche_guardrails_01",
+      "proposed_path": "artifacts/experiments/recommendation/niche_guardrails_01",
+      "status": "not_assessed",
+      "previous_path": "artifacts/niche_guardrails_01",
+      "file_sha256": {
+        "config.json": "92b05d49de7d3d4740460cd8d5d06bdd1f4e3e541babe2cf6b261bc2f0ec0191",
+        "mask_audit.csv": "7216a0481e6d25221589b3c6b80777f2141cdb691ee113eaae51ba86dfbef358",
+        "metrics_by_profile.csv": "f523eb5955b24e421bf7c31ea058e9cdba09fb0fb6e838864bc6039e68411676",
+        "metrics_by_triple.csv": "e878ba7a53d29a744273316270af3b878d7e45a6e30c1983258c2519a3f53c29",
+        "summary.csv": "c7a7c4f1aa7d5763f91588d04aa6d0f26aa35f3f3300476c39b876918a1d5b12",
+        "unmasked_examples.csv": "5bf169744c2eb0dd47c127620ddc7cd06a1de938e6057b80eddb4ba27a3bcaa6",
+        "workflow_run.json": "0aa6a8b50a9c13785a4009f6cdadbd827c7ec83c8b64851a22353f071bd7aa2b"
+      }
+    },
+    "niche_guardrails_01.zip": {
+      "category": "unclassified",
+      "current_path": "artifacts/niche_guardrails_01.zip",
+      "proposed_path": "artifacts/niche_guardrails_01.zip",
+      "status": "not_assessed",
+      "file_sha256": {
+        "niche_guardrails_01.zip": "a05b2bf84749edfd155967ec9c6003a50c60517b01899317b3fbc606e51efe77"
+      }
+    },
+    "niche_ranking_01": {
+      "category": "recommendation",
+      "current_path": "artifacts/experiments/recommendation/niche_ranking_01",
+      "proposed_path": "artifacts/experiments/recommendation/niche_ranking_01",
+      "status": "not_assessed",
+      "previous_path": "artifacts/niche_ranking_01",
+      "file_sha256": {
+        "config.json": "706b11c7440b15083d602f829662fbfbfb58fa6183d25bdd0b0ca742ff715409",
+        "mask_audit.csv": "7216a0481e6d25221589b3c6b80777f2141cdb691ee113eaae51ba86dfbef358",
+        "metrics_by_profile.csv": "08280cde54d1e54977aec5afb8c1ed388eda8f968dff126fbee1e6f3816beefb",
+        "metrics_by_triple.csv": "b31a196b051d04e014c5ab4d0045659e476f9fd12a1df0916bdb99d7823196da",
+        "paired_deltas.csv": "8e91e20559db0f3a6b8fefdfcde13b6938d5ade094d9eeab7112937da591f86b",
+        "summary.csv": "67b435fbdc1dc2c385a47b714377cc67de9709908854cb9f26e6eb03a1453b45",
+        "unmasked_examples.csv": "db1f0b709cb2446a2475002701401490b06f0a3a89a4f4dfa7ca1acc06cc720a"
+      }
+    },
+    "pooling_iteration_02": {
+      "category": "visual",
+      "current_path": "artifacts/experiments/visual/pooling_iteration_02",
+      "proposed_path": "artifacts/experiments/visual/pooling_iteration_02",
+      "status": "not_assessed",
+      "previous_path": "artifacts/pooling_iteration_02",
+      "file_sha256": {
+        "centered_clip_full_cosine.csv": "32678fafe77f7e09a43fc2c159f44a88695c72aadf89683f1fcb941dff73fb83",
+        "cluster_hist_full_cosine.csv": "03edc57f1f9d246098a766d20c7085ca639e80a9f6cd000b354ddfc819caa181",
+        "cluster_repeats.csv": "eb790bc47c0bfd10a9f6cee953c20b6ab9356619681b75e10c3403d6dc4db28c",
+        "coverage.csv": "f39d951d13024b425ae1cb4a6232f093114eef6d7b623c0452d376daa005069d",
+        "experiment.json": "8b23e748d4ec44e6b1029c29f6385cdf101fbb2400eafea7209b6ad92f68eda0",
+        "full_cluster_histograms.csv": "7d847cbbd3daa0331267ffc36a45e3549b0023a7e68274ab589e29adf6f3a6d8",
+        "game_repeats.csv": "d13fdd3e59a7d3c557fb1daf3ae1d30a55df6c79a49909786716e36472bfef18",
+        "game_summary.csv": "4e0c68420641369ae217229fed47862fa546c511d9947a858a72faf07ef148b9",
+        "max_pool_full_cosine.csv": "78e6d02cb4d6867c2d9ff26b4d4695675b0e6e6284c283cb0fde46a188325c93",
+        "mean_std_full_cosine.csv": "6128c5a4d41b8f3567106792fb7d1fe12f20f2ee512284e720b1ed07afbfc12b",
+        "pair_repeats.csv": "7ceae06c6a022fc1c36fcf0e297bc84ba2e8ff83b1c2943747a73c1d45aadb1c",
+        "pair_summary.csv": "07f0f0860b96d3ce0cb131cb2ab50a4b8d23b956cc0faae7104bf3dcf218bcb5",
+        "raw_clip_full_cosine.csv": "4fb2ef24c504bc5ff0c18d09d16284a03949c70afacfb1ac43417c1038d643dc",
+        "split_counts.csv": "384ed233abd5e1cbb2a357e3850e25be2d54901139d61f4453cc23975b087fd2"
+      }
+    },
+    "portal_2_holdout_iteration_03": {
+      "category": "evaluations",
+      "current_path": "artifacts/evaluations/portal_2_holdout_iteration_03",
+      "proposed_path": "artifacts/evaluations/portal_2_holdout_iteration_03",
+      "status": "not_assessed",
+      "previous_path": "artifacts/portal_2_holdout_iteration_03",
+      "file_sha256": {
+        "logistic_evaluation.csv": "0fc0d70ade1af395aedb4d90d72c97d2db196c8ba940671ba966aa2b7fa5ded7",
+        "logistic_predictions.csv": "0c7a1d8411ebfcd8ba01703599fa43971ef6d033cb1f9d99f7781e19606f8649",
+        "mlp_evaluation.csv": "241c5b19e214415debcd7dc60f6d59baf55579157ea0c98bbb17e54437700ce3",
+        "mlp_predictions.csv": "3414936832c3a0c148319621851faf5a8f765cc3855f6b142ac79ae18a9c2c22"
+      }
+    },
+    "portal_screening_01": {
+      "category": "visual",
+      "current_path": "artifacts/experiments/visual/portal_screening_01",
+      "proposed_path": "artifacts/experiments/visual/portal_screening_01",
+      "status": "not_assessed",
+      "previous_path": "artifacts/portal_screening_01",
+      "file_sha256": {
+        "config.json": "ab86dbfca61c8ac5464bcaca9e76c08911f5a7b9702cfbc0f3057eee40abee91",
+        "paired_repeats.csv": "2c1c056013030ca81b243166224a637058c8e316401e77d997309f73f6985d44",
+        "results.zip": "54c493f225452d1471155007ce0fb2b78e116d2d1116112a2b6cdb0f849828c8",
+        "sample_membership.csv": "936145436e9a51879acddad275bdfc9b2c0931c2177b33681159945b0c38db28",
+        "summary.csv": "27eb0a17be8ba5599ddd0c3032b650a9a0ef8a81c7e4f5b3eb34155c2392701d"
+      }
+    },
+    "similarity_iteration_02": {
+      "category": "visual",
+      "current_path": "artifacts/experiments/visual/similarity_iteration_02",
+      "proposed_path": "artifacts/experiments/visual/similarity_iteration_02",
+      "status": "not_assessed",
+      "previous_path": "artifacts/similarity_iteration_02",
+      "file_sha256": {
+        "clip_label_cosine.csv": "e414ebc6ad5ae7767819f14800585d23573965e2e51dcde1615b1ce2f2609321",
+        "coverage.csv": "3da5d645017a0c4abd9f7c5af8379320220925b057a414ffa4bbe21c8d4f5af1",
+        "experiment.json": "6f0e0473d8c5ae45c4d571aa391de1120750f595767751b9adcfa1b672bad5eb",
+        "label_profiles.csv": "3250f9bd9f7884ce630250ad8f7c43c3b8eb7b69c89a4a661496e8ff2dded53a",
+        "metadata_cosine.csv": "1d7057a7d9e11bf4131725ed72f4aa530f85e974a1d79ac39a5554cd180e9ef9",
+        "pairwise_similarity.csv": "0aadda074be191b2460875f508d2aac4b7721b2d6e04181dbf6e4269121abe1e",
+        "raw_clip_cosine.csv": "666bdc5ea38876f46e47f1642d69d1a03dae6cfae3d2863d7aaa3923ff7b99ba",
+        "student_label_cosine.csv": "cc5857b27dadb9e7ffa77e4f8f2aa22b3d481737643f9c0f6b9fd976846a3c59"
+      }
+    },
+    "stability_iteration_02": {
+      "category": "visual",
+      "current_path": "artifacts/experiments/visual/stability_iteration_02",
+      "proposed_path": "artifacts/experiments/visual/stability_iteration_02",
+      "status": "not_assessed",
+      "previous_path": "artifacts/stability_iteration_02",
+      "file_sha256": {
+        "coverage.csv": "f39d951d13024b425ae1cb4a6232f093114eef6d7b623c0452d376daa005069d",
+        "experiment.json": "02b5458e93fde52efffb30e438e5b88cc0ac25feccb73b56aca93cc208c73525",
+        "game_repeats.csv": "1a1a10041a5b184cd9e0886ee67a6f31cabcc51891b42b010e716bd46b234d1d",
+        "game_summary.csv": "b14148638882aa38f04c929a398dad5d26dd09845275d750703dcbd24223fd2b",
+        "pair_repeats.csv": "fd88ec7568eea83fd51ce76954053f14a53a04d6632ee216d3e77524a37d1416",
+        "pair_summary.csv": "b6afbc315279bcc9d14e9cd58b41497b54ae55c3872b72293970672b544b66d6",
+        "split_counts.csv": "384ed233abd5e1cbb2a357e3850e25be2d54901139d61f4453cc23975b087fd2"
+      }
+    },
+    "steam_catalog": {
+      "category": "catalog",
+      "current_path": "artifacts/catalog",
+      "proposed_path": "artifacts/catalog",
+      "status": "not_assessed",
+      "previous_path": "artifacts/steam_catalog",
+      "file_sha256": {
+        ".gitignore": "b11dec58b6c4802ced0c828cb7676be9f26540866c725faf3725ba033a94bd4a",
+        "cleaned_games.csv": "5bdb73de3e246b7b2b827241ca454ca3df9f95676e1c56d1ecf3250fe1123bb7",
+        "cleaned_games_alex.csv": "bbe4dc5e19e217544b379f0abfcb996c0ed1c02fcf1ea8ec72801628148080a8",
+        "data_prep.ipynb": "b0f4a64fd5439db4654fda4e99fc0b2141bc8a7ad903d836bf483e38418a1e59",
+        "LICENSE": "33c50d142fec2b78485f6452c8394e49da7cf8e0356ab2d8fed8f26f70444557",
+        "README.md": "3dfbb065ac784e15f9274669092896ea10f6f05ce9265c084e0662c82003b7fa"
+      }
+    },
+    "threshold_iteration_02": {
+      "category": "visual",
+      "current_path": "artifacts/experiments/visual/threshold_iteration_02",
+      "proposed_path": "artifacts/experiments/visual/threshold_iteration_02",
+      "status": "not_assessed",
+      "previous_path": "artifacts/threshold_iteration_02",
+      "file_sha256": {
+        "development_thresholds.csv": "93cb3204ab251973bbae46ce6e25ea9f2a2229f2d3ac9f31d15c351f0437d072",
+        "nested_thresholds_by_game.csv": "d169f07c544042683d6cee0df4bd204d2b0932ce9634e6b913a65dd02b4d3774",
+        "summary.csv": "9ebd4d0261655bfc4951832c2238e26657f105709484c3f2e396619159018fc2"
+      }
+    },
+    "training_game_diversity_01": {
+      "category": "visual",
+      "current_path": "artifacts/experiments/visual/training_game_diversity_01",
+      "proposed_path": "artifacts/experiments/visual/training_game_diversity_01",
+      "status": "not_assessed",
+      "previous_path": "artifacts/training_game_diversity_01",
+      "file_sha256": {
+        "config.json": "523ddf4232737962715acef180dfb220f6bb65ee67195ed560f1419f154c0472",
+        "matched_pairs.csv": "527b869149251f664341e86261ad6fb70d23db94c1a8e2e3869611f6e3d8b227",
+        "metrics_by_fold.csv": "ec11805a8ad652546265afb48a314b239270b896b31d4080d62ea5137ed7647b",
+        "metrics_by_pair.csv": "26e130e08dc741268c38d045c96557e2945191710fdaffd5f08b5b65727379b0",
+        "results.zip": "fa558d0b57c0f7884f0c0cb7ca9cd8046adafb99fbff95555ef4dab95c8b114c",
+        "sample_order.csv": "2cf7a1ced2f8e4a06595dd18d4cea52459deadc639cc2576debd9c4216037441",
+        "summary.csv": "65554efbbafac04a0fc247e6eab650b73ed681ab369d39ef1beb85366cbd1533",
+        "summary_by_seed.csv": "a4bcca27dd8f104065a57760f3680caba435caa5965810273c1e4f7e58033404",
+        "zero_shot_baseline.csv": "b37baa381c39f0e346f0eeee9e69d01b155d5f6ffbd67c5335f33e896c38c2c5"
+      }
+    }
+  },
+  "sources": {
+    "aggregate.py": {
+      "current_path": "pipeline/aggregate.py",
+      "proposed_path": "pipeline/aggregate.py",
+      "previous_path": "aggregate.py",
+      "original_sha256": "5f6a555606de67357c1dd2b3175b310abf2e4872090dd1c03470d239428f6b8f",
+      "current_sha256": "9c1a851e9be93367ce7668098ef271a9f2206578ea9232b36b27fb83b3157248",
+      "compatibility_entry_point": "aggregate.py"
+    },
+    "annotation_template.py": {
+      "current_path": "pipeline/annotation_template.py",
+      "proposed_path": "pipeline/annotation_template.py",
+      "previous_path": "annotation_template.py",
+      "original_sha256": "e0c14ee03cd5e8461fab0612b4d04215285e99daff6cbcd6adfa539c4e0c7bcb",
+      "current_sha256": "e4314bed2bd28af30a6f7de547d0c588f70861290e0b3ca5b9be2c00841e635c",
+      "compatibility_entry_point": "annotation_template.py"
+    },
+    "clip_backend.py": {
+      "current_path": "pipeline/clip_backend.py",
+      "proposed_path": "pipeline/clip_backend.py",
+      "previous_path": "clip_backend.py",
+      "original_sha256": "f6093c87fb29ea86eebd8379cfcead820f7f3cfac6d1266cd416fc5af5b99110",
+      "current_sha256": "10ee168e82ac36521f1619d2c3747512f9f9885d989bd42711a816c810aa25a9",
+      "compatibility_entry_point": "clip_backend.py"
+    },
+    "data_io.py": {
+      "current_path": "pipeline/data_io.py",
+      "proposed_path": "pipeline/data_io.py",
+      "previous_path": "data_io.py",
+      "original_sha256": "5479eb6442ddf837c55d433665d70741f7a283437bd7dba25a9711530361e6d4",
+      "current_sha256": "805b3c891ade3ec45a6830933c282e42bda849a2b2febf78fc9d3e709cde36aa",
+      "compatibility_entry_point": "data_io.py"
+    },
+    "evaluate.py": {
+      "current_path": "pipeline/evaluate.py",
+      "proposed_path": "pipeline/evaluate.py",
+      "previous_path": "evaluate.py",
+      "original_sha256": "e858013df959d7fe46834c84c157f7c19313548d7e20c100c23b10e7aad12333",
+      "current_sha256": "19825c489f95f59e1c5ceb41dc8db39dc20ed468ee5589cb8551cddfb1acfb7b",
+      "compatibility_entry_point": "evaluate.py"
+    },
+    "extract_features.py": {
+      "current_path": "pipeline/extract_features.py",
+      "proposed_path": "pipeline/extract_features.py",
+      "previous_path": "extract_features.py",
+      "original_sha256": "103635cc164fe7f708e6617ca09538174487ccd51a63a0603ff5bee92e94f00e",
+      "current_sha256": "0c8465a72de7a302d74501d05b4dd89f2fcb878d3b7d8c1cfd89121a292fa5ba",
+      "compatibility_entry_point": "extract_features.py"
+    },
+    "extract_frames.py": {
+      "current_path": "pipeline/extract_frames.py",
+      "proposed_path": "pipeline/extract_frames.py",
+      "previous_path": "extract_frames.py",
+      "original_sha256": "e66918e9d06788c42da874a30818e36411b25884220d7faa5cda58f7184b4b5c",
+      "current_sha256": "40a0ebc8b64a6debc404924c28c8d34050ac6a1e655e9b288bc3c121073295dd",
+      "compatibility_entry_point": "extract_frames.py"
+    },
+    "merge_annotation_batch.py": {
+      "current_path": "pipeline/merge_annotation_batch.py",
+      "proposed_path": "pipeline/merge_annotation_batch.py",
+      "previous_path": "merge_annotation_batch.py",
+      "original_sha256": "00c7b29898829fc94ebf1ed8144b512af28fff0e847f351f71f2986b18881c25",
+      "current_sha256": "3c8bc6ded68f76238c6549c2e4d48a033cdffaa8c8fd78d3689d29ea67746863",
+      "compatibility_entry_point": "merge_annotation_batch.py"
+    },
+    "migrate_annotations.py": {
+      "current_path": "pipeline/migrate_annotations.py",
+      "proposed_path": "pipeline/migrate_annotations.py",
+      "previous_path": "migrate_annotations.py",
+      "original_sha256": "1d9c6e56fabca122d900274c4b338ffe821ab4193915c9cd51ab8038d1136145",
+      "current_sha256": "06bd99f0d3838595bb91f77ee951da071c045c1ba18d3098a525bca7eea594eb",
+      "compatibility_entry_point": "migrate_annotations.py"
+    },
+    "pack_annotation_batches.py": {
+      "current_path": "pipeline/pack_annotation_batches.py",
+      "proposed_path": "pipeline/pack_annotation_batches.py",
+      "previous_path": "pack_annotation_batches.py",
+      "original_sha256": "feceb8198d5b58445a1ce46a5ad2aec8c133b7456fbba57b225a74261d35cea3",
+      "current_sha256": "fdf5517f1dc31c378456dd1ff44320a0b7bdb8b35312c880a4d3715c5fa438ba",
+      "compatibility_entry_point": "pack_annotation_batches.py"
+    },
+    "predict.py": {
+      "current_path": "pipeline/predict.py",
+      "proposed_path": "pipeline/predict.py",
+      "previous_path": "predict.py",
+      "original_sha256": "424ff76ae4ac31acb00a5a676f257c1ffd56db9a4a2b62c71310366e919d9b6d",
+      "current_sha256": "9f0ef736fcb520e67384715f0c57b611cfd2a26ef591b6cef48c975468981e94",
+      "compatibility_entry_point": "predict.py"
+    },
+    "refresh_prompts.py": {
+      "current_path": "pipeline/refresh_prompts.py",
+      "proposed_path": "pipeline/refresh_prompts.py",
+      "previous_path": "refresh_prompts.py",
+      "original_sha256": "1aecbdfb12b56a54c9676c384430f67dc433353c73085171eed1bf895db0079e",
+      "current_sha256": "0ee488f9c3c1e89b9ef40575ef335123f6dd6f3ff85caae4eb6080e9872ff909",
+      "compatibility_entry_point": "refresh_prompts.py"
+    },
+    "schema.py": {
+      "current_path": "pipeline/schema.py",
+      "proposed_path": "pipeline/schema.py",
+      "previous_path": "schema.py",
+      "original_sha256": "9a9ee34e9766fbcd2ed87202e3c35121e5401705eb68f5e73589365ccee2bec7",
+      "current_sha256": "ebe9d797eebb62037070d2c5653c02bf41ea934a0fbca247d0c2798156558ea0",
+      "compatibility_entry_point": "schema.py"
+    },
+    "self_test.py": {
+      "current_path": "tests/self_test.py",
+      "proposed_path": "tests/self_test.py",
+      "previous_path": "self_test.py",
+      "original_sha256": "3e7ea6457023ee02bcc819e700a187b341480ae02b900fe71469b2237951722d",
+      "current_sha256": "aaefd3e061c5ec01af170858c5332e4a25c11543869976113f65b88eefce6302",
+      "compatibility_entry_point": "self_test.py"
+    },
+    "test_experiment_update.py": {
+      "current_path": "tests/test_experiment_update.py",
+      "proposed_path": "tests/test_experiment_update.py",
+      "previous_path": "test_experiment_update.py",
+      "original_sha256": "6fbc91e0402f4f5e25fda711953355a65dfd6cda4e8b79f88b8ca0f173eb448e",
+      "current_sha256": "f9935218c3766c660f650d215d1cf7366b42d286d06e146e7aca0efcabbee38c",
+      "compatibility_entry_point": "test_experiment_update.py"
+    },
+    "train_classifier.py": {
+      "current_path": "pipeline/train_classifier.py",
+      "proposed_path": "pipeline/train_classifier.py",
+      "previous_path": "train_classifier.py",
+      "original_sha256": "329f762f044340fbc867e62a2debd4d8eaec988f0d7867f265ce921da8856577",
+      "current_sha256": "4fcb29eafd5860c60cc5ac191b39239fd92105c13ad049f432612f16a7a8a2b1",
+      "compatibility_entry_point": "train_classifier.py"
+    },
+    "experiments/audit_legacy_pipeline.py": {
+      "current_path": "tools/audit_legacy_pipeline.py",
+      "proposed_path": "tools/audit_legacy_pipeline.py",
+      "previous_path": "experiments/audit_legacy_pipeline.py",
+      "original_sha256": "9b72a06b6ca1c47f0a9468e7cbbd44810870b1725c5418686751f452c93b5c94",
+      "current_sha256": "d3c14ac48abdf256a5fa518a1dc6150d40a9bdf5a112a4c584c0d5e746cc78fc",
+      "compatibility_entry_point": "experiments/audit_legacy_pipeline.py"
+    },
+    "experiments/audit_workspace.py": {
+      "current_path": "tools/audit_workspace.py",
+      "proposed_path": "tools/audit_workspace.py",
+      "previous_path": "experiments/audit_workspace.py",
+      "original_sha256": "fa9bb5dee3613e8eb6696aca4a48c190cf36d3ba71000b6456f33108007eaea4",
+      "current_sha256": "2e40a326ec0f7f33966017fad48286f2c8ec3fc9a21612289f4919572a114554",
+      "compatibility_entry_point": "experiments/audit_workspace.py"
+    },
+    "experiments/benchmark_metadata_baselines.py": {
+      "current_path": "experiments/recommendation/benchmark_metadata_baselines.py",
+      "proposed_path": "experiments/recommendation/benchmark_metadata_baselines.py",
+      "previous_path": "experiments/benchmark_metadata_baselines.py",
+      "original_sha256": "f7580417bcab515d48491878f26921675e667324a27f127f4dfe89bc226ecb3e",
+      "current_sha256": "3c4da6c19ce64d9d886db66d085d5635839e9bf5b77a4ba25ad7e437a7108e57",
+      "compatibility_entry_point": "experiments/benchmark_metadata_baselines.py"
+    },
+    "experiments/benchmark_missing_metadata.py": {
+      "current_path": "experiments/recommendation/benchmark_missing_metadata.py",
+      "proposed_path": "experiments/recommendation/benchmark_missing_metadata.py",
+      "previous_path": "experiments/benchmark_missing_metadata.py",
+      "original_sha256": "c000bb54e5f89e202c042fb08a2c9ec1ae1be10414cca769c1d200a44022c5d7",
+      "current_sha256": "1f5c6cd78d00f01e94a98794d1715041aef4ae0c46311ef070561f9797c598a5",
+      "compatibility_entry_point": "experiments/benchmark_missing_metadata.py"
+    },
+    "experiments/benchmark_missing_metadata_v2.py": {
+      "current_path": "experiments/recommendation/benchmark_missing_metadata_v2.py",
+      "proposed_path": "experiments/recommendation/benchmark_missing_metadata_v2.py",
+      "previous_path": "experiments/benchmark_missing_metadata_v2.py",
+      "original_sha256": "c6706847cf9f77cbc76a41f4eeea11443a88c6fc096a6caa379557622eb06363",
+      "current_sha256": "489c2ab97d648e9897285585da341fa7e131be13f008acf88690f3139f6d1925",
+      "compatibility_entry_point": "experiments/benchmark_missing_metadata_v2.py"
+    },
+    "experiments/benchmark_multi_interest.py": {
+      "current_path": "experiments/recommendation/benchmark_multi_interest.py",
+      "proposed_path": "experiments/recommendation/benchmark_multi_interest.py",
+      "previous_path": "experiments/benchmark_multi_interest.py",
+      "original_sha256": "425d87567abb0f4fa4ee9749a1d78a10aae27a731b42d4254dcaeee2111c7a89",
+      "current_sha256": "62ad746a4b24b2511fb258d621238185ab3124cb8d66a86c0798c6a34dd9841e",
+      "compatibility_entry_point": "experiments/benchmark_multi_interest.py"
+    },
+    "experiments/benchmark_niche_calibration.py": {
+      "current_path": "experiments/recommendation/benchmark_niche_calibration.py",
+      "proposed_path": "experiments/recommendation/benchmark_niche_calibration.py",
+      "previous_path": "experiments/benchmark_niche_calibration.py",
+      "original_sha256": "af258077f4c6374947dc4c302134e2d233b97d9681e82139ddf2f73c10a2a1e3",
+      "current_sha256": "15bb8f7c0c91e7a2107a3b531dfbcda023d6f5d60019997eb3ad3c3d6237a071",
+      "compatibility_entry_point": "experiments/benchmark_niche_calibration.py"
+    },
+    "experiments/benchmark_niche_guardrails.py": {
+      "current_path": "experiments/recommendation/benchmark_niche_guardrails.py",
+      "proposed_path": "experiments/recommendation/benchmark_niche_guardrails.py",
+      "previous_path": "experiments/benchmark_niche_guardrails.py",
+      "original_sha256": "8bc25b8da2d129ebbf2eb8d0bfd81b7634a590cf7c78a78c1aaf5b1aba5a83bf",
+      "current_sha256": "6b4f16ee69149d76892f34547cbb43efb625227676c8fee1b0aaf5684283e12b",
+      "compatibility_entry_point": "experiments/benchmark_niche_guardrails.py"
+    },
+    "experiments/benchmark_niche_ranking.py": {
+      "current_path": "experiments/recommendation/benchmark_niche_ranking.py",
+      "proposed_path": "experiments/recommendation/benchmark_niche_ranking.py",
+      "previous_path": "experiments/benchmark_niche_ranking.py",
+      "original_sha256": "935a39c68601b66c68d5f802ddd39a655311dd612976cf68c1b78148e5e57d1a",
+      "current_sha256": "6e7f6873058d7b851e95086e04ee1239d1cb4e5acc37326e934a3d40a48316a2",
+      "compatibility_entry_point": "experiments/benchmark_niche_ranking.py"
+    },
+    "experiments/calibrate_thresholds.py": {
+      "current_path": "experiments/visual/calibrate_thresholds.py",
+      "proposed_path": "experiments/visual/calibrate_thresholds.py",
+      "previous_path": "experiments/calibrate_thresholds.py",
+      "original_sha256": "6fa19d4075dd21efa0218f124c1b715fb72629cdac81a488f8e3e0be08d804cb",
+      "current_sha256": "ec3b21ff166e9cd0d9ee24cbdd8e66526156c2978697bb52c7fb594fb9a08f83",
+      "compatibility_entry_point": "experiments/calibrate_thresholds.py"
+    },
+    "experiments/compare_annotation_budgets.py": {
+      "current_path": "experiments/visual/compare_annotation_budgets.py",
+      "proposed_path": "experiments/visual/compare_annotation_budgets.py",
+      "previous_path": "experiments/compare_annotation_budgets.py",
+      "original_sha256": "1ae2f08ba3e6e3f623464e39628f4fb358760628968cd8ce3466f40240405b62",
+      "current_sha256": "552eb932347a13505ddbda84bb5836fb92ba8439a388084f8d06f135e5f32527",
+      "compatibility_entry_point": "experiments/compare_annotation_budgets.py"
+    },
+    "experiments/compare_annotation_free.py": {
+      "current_path": "experiments/visual/compare_annotation_free.py",
+      "proposed_path": "experiments/visual/compare_annotation_free.py",
+      "previous_path": "experiments/compare_annotation_free.py",
+      "original_sha256": "b518ad4b5f9a152af0a133677831888181f0e42574129f4679eb6a769c01c7d9",
+      "current_sha256": "15013368d7f650613295d48b5a7d79c94294d4d4b233a9e95d70a2b179174e92",
+      "compatibility_entry_point": "experiments/compare_annotation_free.py"
+    },
+    "experiments/compare_centered_embeddings.py": {
+      "current_path": "experiments/visual/compare_centered_embeddings.py",
+      "proposed_path": "experiments/visual/compare_centered_embeddings.py",
+      "previous_path": "experiments/compare_centered_embeddings.py",
+      "original_sha256": "0cd87bc51c73cf977d8b0a3a5265bcdf717a96f95450ed8a1ae2b09875028571",
+      "current_sha256": "9974cf395c03806c2f96fffa5ad519d3e4dabbb45720e229a1c77be5f1c473cc",
+      "compatibility_entry_point": "experiments/compare_centered_embeddings.py"
+    },
+    "experiments/compare_frame_budgets.py": {
+      "current_path": "experiments/visual/compare_frame_budgets.py",
+      "proposed_path": "experiments/visual/compare_frame_budgets.py",
+      "previous_path": "experiments/compare_frame_budgets.py",
+      "original_sha256": "e80c43892e638c7c3a5800d2228fdde72a98471f113994333bad48d1ebbb0385",
+      "current_sha256": "fbc6265492b23106dbe7b9681d5cb01e32f48076361cb92d557dff0a1e5996fa",
+      "compatibility_entry_point": "experiments/compare_frame_budgets.py"
+    },
+    "experiments/compare_game_similarity.py": {
+      "current_path": "experiments/visual/compare_game_similarity.py",
+      "proposed_path": "experiments/visual/compare_game_similarity.py",
+      "previous_path": "experiments/compare_game_similarity.py",
+      "original_sha256": "8cabdb5f5b187d7bb8d496ba077fb92184de6815f2832a95cccb90ba31f3f4ce",
+      "current_sha256": "abf318189bbbcd3ac37ed8c60c203fa6f40bbd094e260284e644dd8cb9ebb876",
+      "compatibility_entry_point": "experiments/compare_game_similarity.py"
+    },
+    "experiments/compare_metadata_fusion.py": {
+      "current_path": "experiments/recommendation/compare_metadata_fusion.py",
+      "proposed_path": "experiments/recommendation/compare_metadata_fusion.py",
+      "previous_path": "experiments/compare_metadata_fusion.py",
+      "original_sha256": "42d72b5438d9e8d7fbb97c8389d6611db9c3d0d4d41a13b7d6d18603aac8a7a3",
+      "current_sha256": "58006e89b7f29b5304d6d8271edb9e551021e79dd73032a06a0bb18c2ba07f09",
+      "compatibility_entry_point": "experiments/compare_metadata_fusion.py",
+      "stage2_sha256": "38a6210ed8f344ab6a40044bf0b3bfce799f81d46757d728dce28ef780cb78f7"
+    },
+    "experiments/compare_pooling_methods.py": {
+      "current_path": "experiments/visual/compare_pooling_methods.py",
+      "proposed_path": "experiments/visual/compare_pooling_methods.py",
+      "previous_path": "experiments/compare_pooling_methods.py",
+      "original_sha256": "0311cd1f039c59ac6dee13d876806062949b85f2619962f2d77f678e48494c98",
+      "current_sha256": "f34334e1041b0502ee0ff60e4ddb561dbaf477365e97da4321e8961db677f89a",
+      "compatibility_entry_point": "experiments/compare_pooling_methods.py"
+    },
+    "experiments/compare_portal_screening.py": {
+      "current_path": "experiments/visual/compare_portal_screening.py",
+      "proposed_path": "experiments/visual/compare_portal_screening.py",
+      "previous_path": "experiments/compare_portal_screening.py",
+      "original_sha256": "02dee8522d3da20be1306f0c6d2a3fb709023ebe171ab17a1a5aea1a10f869f4",
+      "current_sha256": "ca381fa1dc3359c4dfab61aa67c6a80843616471c2b3376795a6f613bbb2e3b7",
+      "compatibility_entry_point": "experiments/compare_portal_screening.py",
+      "stage2_sha256": "23d2c5fec30b03cc18f67737701da1de20dfe6f6e79208a8c1e6e2e164d55110"
+    },
+    "experiments/compare_similarity_stability.py": {
+      "current_path": "experiments/visual/compare_similarity_stability.py",
+      "proposed_path": "experiments/visual/compare_similarity_stability.py",
+      "previous_path": "experiments/compare_similarity_stability.py",
+      "original_sha256": "9dbdcfe6e591dfac6c26a3397ed5555b472029f53c76bc0ae0f226ca02b524de",
+      "current_sha256": "d6ebc5eef6969581f2c22950f847b3ac43e427a62afea4d2a478b7dfe60bac5a",
+      "compatibility_entry_point": "experiments/compare_similarity_stability.py"
+    },
+    "experiments/compare_training_game_diversity.py": {
+      "current_path": "experiments/visual/compare_training_game_diversity.py",
+      "proposed_path": "experiments/visual/compare_training_game_diversity.py",
+      "previous_path": "experiments/compare_training_game_diversity.py",
+      "original_sha256": "aa03b9362b6ff5301b95cb3adbf20d5a6873ae6a8031188fd2e7097bd38e09eb",
+      "current_sha256": "6242c364e3fc1316371fb3e6ba4d22b61dae1fd7ba11efdba3216f9da85bc62d",
+      "compatibility_entry_point": "experiments/compare_training_game_diversity.py"
+    },
+    "experiments/gameplay_workflow.py": {
+      "current_path": "experiments/visual/gameplay_workflow.py",
+      "proposed_path": "experiments/visual/gameplay_workflow.py",
+      "previous_path": "experiments/gameplay_workflow.py",
+      "original_sha256": "01f9f2f095a5128e0f4c574ffdaff3dfa1fdd36a47b5f7e7c83e464567890a06",
+      "current_sha256": "067e657bb591ca97cdf1044f59e2b8bfd31af3b6339be5939eac0466e437ae2a",
+      "compatibility_entry_point": "experiments/gameplay_workflow.py",
+      "stage2_sha256": "ad0543a99b635fc49741cacdc67f0377991572772353c0db11ae5e168db05e3d"
+    },
+    "experiments/process_gameplay_batch.py": {
+      "current_path": "experiments/visual/process_gameplay_batch.py",
+      "proposed_path": "experiments/visual/process_gameplay_batch.py",
+      "previous_path": "experiments/process_gameplay_batch.py",
+      "original_sha256": "429ed22524c13a481b77882b75dce09b2c326bbf1a38ac60917f38e4d044ca2b",
+      "current_sha256": "216c2eee5469fbbda5d7150a2dc5ece5c578b031de8d7f00bfdb8838ecf61cab",
+      "compatibility_entry_point": "experiments/process_gameplay_batch.py"
+    },
+    "experiments/recommendation_benchmark.py": {
+      "current_path": "experiments/recommendation/recommendation_benchmark.py",
+      "proposed_path": "experiments/recommendation/recommendation_benchmark.py",
+      "previous_path": "experiments/recommendation_benchmark.py",
+      "original_sha256": "e744991b73b50dd4694709086135807a7545bc6cd67591bd91e8b0837de72f32",
+      "current_sha256": "830113e35ad7cf87fe75516f9113e4d7ae1e0c828bb593ad2cc3114d539b9df6",
+      "compatibility_entry_point": "experiments/recommendation_benchmark.py"
+    },
+    "experiments/recommender_workflow.py": {
+      "current_path": "experiments/recommendation/recommender_workflow.py",
+      "proposed_path": "experiments/recommendation/recommender_workflow.py",
+      "previous_path": "experiments/recommender_workflow.py",
+      "original_sha256": "ad5da5da7cf7b7b7c3e9e3fa6666aab118fcee2d8ee39f5ad02efe99d0563ac5",
+      "current_sha256": "2a84d76fb010f82c43ee761224d2dddfcbb3a141cddff7803306f96835573060",
+      "compatibility_entry_point": "experiments/recommender_workflow.py",
+      "stage2_sha256": "89bc23e5056ce240dc11a99cc11aaadc28132850f284996bdab16f335f619ae8"
+    },
+    "artifacts/steam_catalog/src/evaluate.py": {
+      "current_path": "experiments/recommendation/xavier_evaluate.py",
+      "proposed_path": "experiments/recommendation/xavier_evaluate.py",
+      "previous_path": "artifacts/steam_catalog/src/evaluate.py",
+      "original_sha256": "67f927c847be58b7758399595a419164777d4a7f935f9648bc2a4bd59a4ea4c9",
+      "current_sha256": "2c1fe3a9cf74b5287fd812c5ab008a6ac326a9df25def58a030dce9c888b53de",
+      "compatibility_entry_point": "artifacts/steam_catalog/src/evaluate.py"
+    },
+    "artifacts/steam_catalog/src/knn_model.py": {
+      "current_path": "recommender/baselines/xavier/knn_model.py",
+      "proposed_path": "recommender/baselines/xavier/knn_model.py",
+      "previous_path": "artifacts/steam_catalog/src/knn_model.py",
+      "original_sha256": "5c906283f565dcfaaa9b4bd85d7ddf41f3601192c5b97aad1e8fed154fc24ac8",
+      "current_sha256": "8fc708392a8f5bc793b6e3ea8f2a7534dbb802c87f9eccecb843542a6c14016b",
+      "compatibility_entry_point": "artifacts/steam_catalog/src/knn_model.py"
+    },
+    "experiments/benchmark_feedback.py": {
+      "current_path": "experiments/recommendation/benchmark_feedback.py",
+      "proposed_path": "experiments/recommendation/benchmark_feedback.py",
+      "previous_path": "experiments/benchmark_feedback.py",
+      "original_sha256": "ea7b075344cb9980ba0d675e7fc234dd99025f96a1ca504e2241d058c4021d28",
+      "current_sha256": "f19c048a21bf5d5f140188041fcfb88781567fe26c588c9cda17c96c4329f00d",
+      "compatibility_entry_point": "experiments/benchmark_feedback.py"
+    }
+  },
+  "catalogs": {
+    "xavier": "artifacts/catalog/cleaned_games.csv",
+    "alex": "artifacts/catalog/cleaned_games_alex.csv"
+  },
+  "manifests": {
+    "games_legacy": "experiments/gameplay_batch_manifest.csv",
+    "recordings_legacy": "recordings.csv",
+    "games": "config/games.csv",
+    "sessions": "config/sessions.csv",
+    "recordings": "config/recordings.csv"
+  },
+  "output_roots": {
+    "models": "artifacts/models",
+    "profiles": "artifacts/profiles",
+    "evaluations": "artifacts/evaluations",
+    "visual": "artifacts/experiments/visual",
+    "recommendation": "artifacts/experiments/recommendation",
+    "references": "artifacts/references",
+    "catalog": "artifacts/catalog"
+  },
+  "proposed_output_roots": {
+    "models": "artifacts/models",
+    "profiles": "artifacts/profiles",
+    "evaluations": "artifacts/evaluations",
+    "visual": "artifacts/experiments/visual",
+    "recommendation": "artifacts/experiments/recommendation",
+    "references": "artifacts/references",
+    "catalog": "artifacts/catalog"
+  },
+  "catalog_provenance": {
+    "repository": "TaamimN/niche-game-recommender",
+    "ref": "xavier",
+    "path": "cleaned_games.csv",
+    "url": "https://github.com/TaamimN/niche-game-recommender/blob/xavier/cleaned_games.csv",
+    "reference_git_blob_sha1": "a7b8722709fec414c7090b15c47a4659aba674ae",
+    "reference_utf8_bytes": 877072,
+    "reference_lf_count": 1622,
+    "reference_crlf_count": 0,
+    "reference_with_crlf_git_blob_sha1": "545e05d14d4cb5b318785a98f06dcd79b3e96efc",
+    "reference_with_crlf_bytes": 878694,
+    "historical_local_sha256": "5bdb73de3e246b7b2b827241ca454ca3df9f95676e1c56d1ecf3250fe1123bb7",
+    "historical_sha256_evidence": [
+      "metadata_baseline_01/experiment.json",
+      "multi_interest_01/config.json",
+      "niche_ranking_01/config.json",
+      "niche_calibration_01/config.json",
+      "missing_metadata_02/experiment.json"
+    ],
+    "alex_git_blob_sha1": "8ae8482fd93d23778d559e260063a94e564ac900",
+    "alex_historical_sha256": "bbe4dc5e19e217544b379f0abfcb996c0ed1c02fcf1ea8ec72801628148080a8",
+    "profiles_historical_sha256": "e6e9271bd78690bced1669c10f1ca13e708f9a24470fa2423d9e56d0ac28abfd",
+    "conclusion": "GitHub text was fetched using the GitHub connector. Independently computed Git blob SHA-1 of its UTF-8 bytes matched the returned blob SHA. Converting only LF to CRLF yielded exactly the local Git blob SHA reported by Chat 2. The local SHA-256 still needs confirmation against historical run metadata. No local CSV was modified.",
+    "local_sha256_verified_in_stage2": true,
+    "verification_note": "Stage 2 verified raw local Xavier SHA-256 and both raw/normalized Git blob fingerprints, Alex raw SHA-256 and Git blob fingerprint, and the frozen synthetic profiles SHA-256. Preserve raw local bytes."
+  },
+  "legacy_source_shims": [
+    "artifacts/steam_catalog/src/knn_model.py",
+    "artifacts/steam_catalog/src/evaluate.py"
+  ]
+}

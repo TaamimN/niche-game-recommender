@@ -1,0 +1,61 @@
+game_id,session_id,frame_id,timestamp_s,include,review_status,camera_first_person,camera_third_person_3d,camera_side_view,camera_overhead,style_pixel_art,style_realistic_3d,style_stylized_nonpixel,combat_present,noncombat_traversal,construction_activity,resource_gathering_activity,vehicle_operation,tactical_command_interface,dialogue_interaction,close_range_attack,ranged_projectile_attack,boss_or_elite_encounter,supernatural_visual_effects,environment_outdoor,environment_enclosed,large_map_interface,inventory_management_interface,party_or_teammate_evidence,notes
+supertux,run01,frame_00000.jpg,0,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00008.jpg,8,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00016.jpg,16,1,provisional,0,0,1,0,0,0,1,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible gameplay; activity/motion uncertain where blank.
+supertux,run01,frame_00024.jpg,24,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible airborne or climbing pose.
+supertux,run01,frame_00032.jpg,32,1,provisional,0,0,1,0,0,0,1,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible gameplay; activity/motion uncertain where blank.
+supertux,run01,frame_00040.jpg,40,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00048.jpg,48,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible airborne or climbing pose.
+supertux,run01,frame_00056.jpg,56,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible airborne or climbing pose.
+supertux,run01,frame_00064.jpg,64,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00072.jpg,72,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible airborne or climbing pose.
+supertux,run01,frame_00080.jpg,80,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible airborne or climbing pose.
+supertux,run01,frame_00088.jpg,88,1,provisional,0,0,1,0,0,0,1,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible gameplay; activity/motion uncertain where blank.
+supertux,run01,frame_00096.jpg,96,1,provisional,0,0,1,0,0,0,1,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Player not clearly visible; traversal unknown.
+supertux,run01,frame_00104.jpg,104,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00112.jpg,112,1,provisional,0,0,1,0,0,0,1,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible gameplay; activity/motion uncertain where blank.
+supertux,run01,frame_00120.jpg,120,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00128.jpg,128,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible airborne or climbing pose.
+supertux,run01,frame_00136.jpg,136,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible airborne or climbing pose.
+supertux,run01,frame_00144.jpg,144,1,provisional,0,0,1,0,0,0,1,,,0,0,0,0,0,,,0,0,1,0,0,0,0,Nearby creature/effect; attack and movement purpose unclear.
+supertux,run01,frame_00152.jpg,152,1,provisional,0,0,1,0,0,0,1,,,0,0,0,0,0,,,0,0,1,0,0,0,0,Nearby creature/effect; attack and movement purpose unclear.
+supertux,run01,frame_00160.jpg,160,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible airborne or climbing pose.
+supertux,run01,frame_00168.jpg,168,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00176.jpg,176,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00184.jpg,184,1,provisional,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Level result overlay; gameplay scene visible.
+supertux,run01,frame_00192.jpg,192,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00200.jpg,200,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible airborne or climbing pose.
+supertux,run01,frame_00208.jpg,208,1,provisional,0,0,1,0,0,0,1,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible gameplay; activity/motion uncertain where blank.
+supertux,run01,frame_00216.jpg,216,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00224.jpg,224,1,provisional,0,0,1,0,0,0,1,,,0,0,0,0,0,0,,0,0,1,0,0,0,0,Small airborne object/effect; attack unclear.
+supertux,run01,frame_00232.jpg,232,1,provisional,0,0,1,0,0,0,1,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible gameplay; activity/motion uncertain where blank.
+supertux,run01,frame_00240.jpg,240,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00248.jpg,248,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible airborne or climbing pose.
+supertux,run01,frame_00256.jpg,256,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible airborne or climbing pose.
+supertux,run01,frame_00264.jpg,264,1,provisional,0,0,1,0,0,0,1,,,0,0,0,0,0,0,,0,0,1,0,0,0,0,Small airborne object/effect; attack unclear.
+supertux,run01,frame_00272.jpg,272,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00280.jpg,280,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible airborne or climbing pose.
+supertux,run01,frame_00288.jpg,288,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00296.jpg,296,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible airborne or climbing pose.
+supertux,run01,frame_00304.jpg,304,1,provisional,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Level result overlay; gameplay scene visible.
+supertux,run01,frame_00312.jpg,312,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00320.jpg,320,1,provisional,0,0,1,0,0,0,1,0,1,0,,0,0,0,0,0,0,0,1,0,0,0,0,Visible airborne or climbing pose. Block debris visible; resource extraction not established.
+supertux,run01,frame_00328.jpg,328,1,provisional,0,0,1,0,0,0,1,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible gameplay; activity/motion uncertain where blank.
+supertux,run01,frame_00336.jpg,336,1,provisional,0,0,1,0,0,0,1,,,0,0,0,0,0,0,,0,0,1,0,0,0,0,Small airborne object/effect; attack unclear.
+supertux,run01,frame_00344.jpg,344,1,provisional,0,0,1,0,0,0,1,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible gameplay; activity/motion uncertain where blank.
+supertux,run01,frame_00352.jpg,352,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00360.jpg,360,1,provisional,0,0,1,0,0,0,1,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Visible gameplay; activity/motion uncertain where blank.
+supertux,run01,frame_00368.jpg,368,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00376.jpg,376,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00384.jpg,384,1,provisional,0,0,1,0,0,0,1,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Player not clearly visible; traversal unknown.
+supertux,run01,frame_00392.jpg,392,1,provisional,0,0,1,0,0,0,1,,,0,0,0,0,0,,,0,0,1,0,0,0,0,Nearby creature/effect; attack and movement purpose unclear.
+supertux,run01,frame_00400.jpg,400,1,provisional,0,0,1,0,0,0,1,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0, Block debris visible; resource extraction not established.
+supertux,run01,frame_00408.jpg,408,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00416.jpg,416,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Player on ladder.
+supertux,run01,frame_00424.jpg,424,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00432.jpg,432,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,,,0,0,0,Visible airborne or climbing pose. Ice passage with exterior visible; enclosure ambiguous.
+supertux,run01,frame_00440.jpg,440,1,provisional,0,0,1,0,0,0,1,0,,0,0,0,0,0,0,0,0,0,,,0,0,0, Ice passage with exterior visible; enclosure ambiguous.
+supertux,run01,frame_00448.jpg,448,1,provisional,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,,,0,0,0,Visible airborne or climbing pose. Ice passage with exterior visible; enclosure ambiguous.
+supertux,run01,frame_00456.jpg,456,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+supertux,run01,frame_00464.jpg,464,1,provisional,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Level result overlay; gameplay scene visible.
+supertux,run01,frame_00472.jpg,472,1,provisional,,,,,0,0,1,0,,0,0,0,0,0,0,0,0,0,,,1,0,0,"World/level-selection map, not overhead action gameplay."

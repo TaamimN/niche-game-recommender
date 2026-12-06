@@ -1,0 +1,28 @@
+# Chat 1 — Frozen ResNet architecture pilot, snapshot 01
+
+This is a separate experiment, not a replacement for the production pipeline. Extract the ZIP into the existing `gameplay_pipeline_v2` root. Only new files under `experiments/visual/architectures/resnet18_snapshot01/` and `batch_scripts/run_resnet_snapshot01.bat` are installed. If these paths already exist, do not overwrite them; inspect first.
+
+From Windows CMD in the project root:
+
+```
+batch_scripts\run_resnet_snapshot01.bat preflight
+batch_scripts\run_resnet_snapshot01.bat
+```
+
+Preflight copies the nine exact, hash-verified annotation CSVs into `artifacts/experiments/visual/resnet18_snapshot01/snapshot/`, verifies exact training/evaluation membership, frozen CLIP cache hashes, label ordering, labels, timestamps, image availability and records SHA-256 of each local image. This records the image bytes at first preflight; the handoff did not provide independent image hashes for every historical frame. It does not copy the images. If annotations have already changed, stop and obtain the archived exact masters from Chat 2; do not bypass the hashes. Future active-master edits do not change the local copied snapshot. Original image/cache bytes must stay unchanged throughout the run.
+
+The main command extracts frozen ImageNet ResNet-18 features, runs matched CLIP and ResNet independent logistic/MLP probes, runs six development-game leave-one-game-out folds plus the predeclared historical comparison, and packages the reports. No new games are loaded at any stage. Hedgewars, FreedroidRPG and Dishonored are not accessed. The other three historical holdouts never enter fitting or threshold selection. No architecture/hyperparameter selection is made using their scores. Civilization VI is exploratory only.
+
+Dependencies: existing Python 3.11+ environment (hashlib.file_digest), torch, torchvision, NumPy, pandas, Pillow, scikit-learn >=1.7, joblib, threadpoolctl. No installs or environment modifications are performed. If imports fail, report the error to Chat 1. torchvision will download the official ResNet18_Weights.IMAGENET1K_V1 checkpoint on first run if not already cached; network access is needed for that download. No replacement with random weights on download failure. CPU, two threads. Run only when other expensive jobs are stopped.
+
+The complete 3,579-training-frame membership and 794 historical evaluation frames come from the supplied Chat 2 handoff. All full-budget seeds have the same membership. Seeds 42,43,44 vary MLP initialization; logistic is deterministic. Reference schema, dataset adapter, benchmark configuration, membership, evaluation targets and pairs are included. Frozen ResNet uses 224x224 aspect-preserving mean-color padding with ImageNet normalization (not torchvision's default crop); no augmentation. 512 pooled features are L2-normalized to match the scale of CLIP features. Thus this is a practical comparison of pretrained representations including their preprocessing, not a controlled claim about convolution vs attention. ResNet parameters are entirely frozen. No encoder fine-tuning is performed by this pilot.
+
+Independent probes use the same class/game weighting, >=5 examples and >=2 distinct games per class coverage, logistic C=1, MLP 16 hidden units, L-BFGS, alpha=1, max_iter=400 as the handoff. Known labels only, no blank-to-zero conversion. Zero-shot threshold 0; supervised threshold 0.5. Primary `new_clean` has eight fixed game-label pairs; strict macro averages are missing if a required pair fails rather than silently changing the denominator. Available-only, CLIP fallback and >=5-per-class sensitivity are separate. Report AP, ROC AUC, balanced accuracy, sensitivity, specificity, precision, counts, per-game and pooled/within-game results, coverage, warnings and times. Fallback uses CLIP margins only for unavailable game-label predictions; ranking metrics are per game-label, not mixed-score pooled fallback. No final independent test or recommendation-quality claim.
+
+Restart: rerun the same command after interruption. Each 32-frame ResNet feature chunk is atomically stored and checked against the pinned image hashes; completed chunks are reused. Probes restart from the beginning if interrupted (no partial probe resume in this version). The run rejects changed code, reference data, image bytes or versions. Completed runs cannot be rerun under the same ID. If completed but packaging failed, run `batch_scripts\run_resnet_snapshot01.bat package` separately. Results ZIP location:
+
+`artifacts/experiments/visual/resnet18_snapshot01_results.zip`
+
+Upload only that ZIP to Chat 1. Model joblib files, cached features and copied masters remain local, not included in the results ZIP. No existing frozen model, cache, manifest or annotation is modified. Historical images are not uploaded by the runner.
+
+Validation performed in Chat 1's Linux container: reference ZIP CRC; exact reference membership and primary-pair checks; random-weight ResNet forward pass on synthetic image; both probes, class/game weights and masked metrics; synthetic 4,373-row filesystem integration with actual reference membership and evaluation labels, changed-master isolation and changed-image rejection; small synthetic full probe/report pipeline. No pretrained weights available in container; no real Windows data or actual pretrained ResNet benchmark run here. BAT not executed on Windows. Optional developer tests: `run.py self-test` and `smoke_integration.py` in a Python environment with dependencies (the latter creates a temporary synthetic filesystem, never modifies real data).

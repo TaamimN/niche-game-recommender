@@ -1,0 +1,52 @@
+game_id,session_id,source_type,representativeness,contamination_notes,historical_role,historical_notes
+nightreign,run01,unknown,unknown,,unspecified,Single expedition; assess representativeness before aggregation
+terraria,run01,targeted,targeted,,targeted,Boss compilation; training examples only; not representative of ordinary play
+hollow_knight,run01,targeted,targeted,,targeted,Boss compilation; not representative of ordinary gameplay
+stardew_valley,run01,unknown,unknown,,unspecified,Early-game walkthrough focused on farming fishing and social interactions
+minecraft,run01,unknown,unknown,,unspecified,Gameplay footage
+doom_eternal,run01,unknown,unknown,,,"Legacy filename DoomEternal.mp4; verified DOOM (2016), not DOOM Eternal."
+portal_2,run01,unknown,unknown,,,
+monster_hunter_world,run01,unknown,unknown,Development-build watermark.,,
+civilization_6,run01,promotional,exploratory,Edited promotional/cinematic material and footage of older Civilization title; historical export only.,,
+doom_eternal_2020,run01,unknown,unknown,,,
+starbound,run01,unknown,unknown,,,
+dont_starve,run01,unknown,unknown,,,
+ori_will_of_the_wisps,run01,unknown,unknown,,,
+ender_lilies,run01,unknown,unknown,,,
+my_time_at_portia,run01,unknown,unknown,,,
+forager,run01,unknown,unknown,,,
+moonstone_island,run01,unknown,unknown,,,
+supertux,run01,gameplay_unverified,unknown,"Side-view platforming; source license reported by Chat 3, file page unavailable in Chat 2 check; preserve attribution.",,
+zero_ad,run01,gameplay_unverified,unknown,"Menus, intro and facecam; screen manually. Video CC BY 3.0 (Fratm); assets CC BY-SA 3.0.",,
+hedgewars,run01,gameplay_unverified,unknown,Gameplay; continuity unverified,,
+freedroid_rpg,run01,gameplay_unverified,unknown,Basic gameplay; continuity unverified,,
+xonotic,run01,gameplay_unverified,unknown,Arena combat against bots; source GPL-3.0-or-later listed.,,
+guacamelee_stce,run01,supplemental,supplemental,Edited gameplay B-roll; supplemental only,,
+mini_metro,run01,supplemental,supplemental,Promotional gameplay demo; supplemental only,,
+veloren,run01,gameplay_unverified,unknown,Peaceful fantasy exploration; source GPL-3.0-or-later listed.,,
+junk_runner_64,run01,gameplay_unverified,unknown,"Vehicle and tutorial prompts; MIT listed, underlying asset rights not independently audited.",,
+fez,run01,gameplay_unverified,unknown,Trial gameplay; screen manually; Commons VRT permission under CC BY-SA 3.0 or GFDL.,,
+dishonored,run01,gameplay_unverified,unknown,,,
+fantastic_contraption,run01,supplemental,supplemental,,,
+project_cars,run01,supplemental,supplemental,,,
+manifold_garden,run01,supplemental,supplemental,,,
+age_of_empires_iv,run01,supplemental,supplemental,"Pre-release development match; screen for construction, resource gathering and tactical command interface.",supplemental_candidate,Pending manual identity and provenance review; excluded from frozen snapshots and game profiles.
+the_witcher_3,run01,supplemental,supplemental,"Pre-release development demonstration; screen for gameplay, dialogue and combat counterexamples.",supplemental_candidate,Pending manual identity and provenance review; excluded from frozen snapshots and game profiles.
+zero_ad,run02,targeted,targeted,"Targeted peaceful settlement footage; same game as run01, not independent for LOGO.",supplemental_candidate,Pending manual identity and provenance review; excluded from frozen snapshots and game profiles.
+blackwood_crossing,run01,supplemental,unknown,Dialogue and peaceful traversal,supplemental_candidate,Excluded from immutable snapshots and profiles; pending manual review.
+freedoom,run01,supplemental,unknown,First-person combat and noncombat counterexamples,supplemental_candidate,Excluded from immutable snapshots and profiles; pending manual review.
+tux_racer,run01,supplemental,unknown,Traversal and vehicle-operation boundary,supplemental_candidate,Excluded from immutable snapshots and profiles; pending manual review.
+tux_racer,run02,supplemental,unknown,Second recording of same game; session relationship unverified,supplemental_candidate,Excluded from immutable snapshots and profiles; pending manual review.
+red_eclipse,run01,supplemental,unknown,Team and combat evidence,supplemental_candidate,Excluded from immutable snapshots and profiles; pending manual review.
+mortal_kombat_x,run01,supplemental,unknown,Close-range attacks; edited demo screening,supplemental_candidate,Excluded from immutable snapshots and profiles; pending manual review.
+pac_man_256,run01,supplemental,unknown,Overhead traversal,supplemental_candidate,Excluded from immutable snapshots and profiles; pending manual review.
+flinthook,run01,supplemental,unknown,Side-view combat and traversal,supplemental_candidate,Excluded from immutable snapshots and profiles; pending manual review.
+glitch_minetest,run01,supplemental,unknown,Verify game identity; potential gameplay counterexamples,supplemental_candidate,Excluded from immutable snapshots and profiles; pending manual review.
+overcooked_2,ccb9a78fd57f,gameplay_unverified,unknown,Continuous dataset clip per publisher; exact build and representativeness unverified.,supplemental_candidate,noncombat teammate evidence
+left_4_dead_2,7d06d7a72136,gameplay_unverified,unknown,Continuous dataset clip per publisher; exact build and representativeness unverified.,supplemental_candidate,teammates during combat and traversal
+gtfo,64012feb233a,gameplay_unverified,unknown,Continuous dataset clip per publisher; exact build and representativeness unverified.,supplemental_candidate,cooperative squad / quiet traversal
+palworld,10b9a9803ac0,gameplay_unverified,unknown,Continuous dataset clip per publisher; exact build and representativeness unverified.,supplemental_candidate,companions and construction
+core_keeper,a5efd3785f6f,gameplay_unverified,unknown,Continuous dataset clip per publisher; exact build and representativeness unverified.,supplemental_candidate,construction and resource gathering
+war_selection,09448699bf3e,gameplay_unverified,unknown,Continuous dataset clip per publisher; exact build and representativeness unverified.,supplemental_candidate,construction and tactical commands
+dota_underlords,f6f06f2082dd,gameplay_unverified,unknown,Continuous dataset clip per publisher; exact build and representativeness unverified.,supplemental_candidate,tactical placement versus automated combat
+powerwash_simulator_2,9f2d6495ecba,gameplay_unverified,unknown,Continuous dataset clip per publisher; exact build and representativeness unverified.,supplemental_candidate,first-person noncombat counterexample

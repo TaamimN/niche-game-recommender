@@ -1,0 +1,58 @@
+{
+  "source": "lodestone_remaining_inputs_20261205_202210_750.zip",
+  "files": [
+    {
+      "path": "pyproject.toml",
+      "sha256": "412503e467d24d6d67aa5c080baeb874ef68ccf01349f33c5cb9dfe76b21f281",
+      "historical_hash_match": false
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "6671ffed63dfeb358a782fb5d4d3a908afc9a2b39d0399ce5d364f565b27fc80",
+      "historical_hash_match": false
+    },
+    {
+      "path": "artifacts/experiments/recommendation/multi_interest_01/profiles.csv",
+      "sha256": "e6e9271bd78690bced1669c10f1ca13e708f9a24470fa2423d9e56d0ac28abfd",
+      "historical_hash_match": true
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03/batch_config.json",
+      "sha256": "6d43ed414b99e968be74c85bf2e6a3b20c1f2a764437a22a28e297a4fb2be2c9",
+      "historical_hash_match": true
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_civ6/batch_config.json",
+      "sha256": "6fedd0bb645e60bb2c4120666562f74b8f0932f73b27273e815ede966b884cfa",
+      "historical_hash_match": true
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_mhw/batch_config.json",
+      "sha256": "0e363e7f37f2f604f54b4f39bec6311860d2ff2e513c34d749466791beebae4b",
+      "historical_hash_match": true
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_portal/batch_config.json",
+      "sha256": "7e7b2c044f3249ecd31906b0666bdbaf5fcb869d38067f7a635addbc94f2a40c",
+      "historical_hash_match": true
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_verified/batch_config.json",
+      "sha256": "7e7b2c044f3249ecd31906b0666bdbaf5fcb869d38067f7a635addbc94f2a40c",
+      "historical_hash_match": true
+    }
+  ],
+  "profiles": {
+    "count": 180,
+    "groups": 6,
+    "catalog_hash_match": true,
+    "all_favorite_ids_present": true
+  },
+  "missing": [
+    "workspace_environment\\pyproject.toml",
+    "workspace_environment\\uv.lock",
+    "parent_environment\\.python-version",
+    "workspace_environment\\.python-version",
+    "consolidated_representative_profiles_12_15_reviewed_tiers_v02_handoff*.zip"
+  ]
+}

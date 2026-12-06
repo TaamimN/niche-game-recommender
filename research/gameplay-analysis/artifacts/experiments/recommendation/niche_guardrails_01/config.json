@@ -1,0 +1,80 @@
+{
+  "catalog_sha256": "bbe4dc5e19e217544b379f0abfcb996c0ed1c02fcf1ea8ec72801628148080a8",
+  "profiles_sha256": "e6e9271bd78690bced1669c10f1ca13e708f9a24470fa2423d9e56d0ac28abfd",
+  "n_games": 1621,
+  "n_profiles": 180,
+  "k": 5,
+  "targets": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "configs": [
+    [
+      "weighted",
+      0.0,
+      0.0
+    ],
+    [
+      "weighted",
+      0.15,
+      0.0
+    ],
+    [
+      "weighted",
+      0.35,
+      0.0
+    ],
+    [
+      "diversified",
+      0.0,
+      0.0
+    ],
+    [
+      "diversified",
+      0.15,
+      0.0
+    ],
+    [
+      "diversified",
+      0.35,
+      0.0
+    ],
+    [
+      "relative_floor",
+      0.15,
+      0.6
+    ],
+    [
+      "relative_floor",
+      0.35,
+      0.6
+    ],
+    [
+      "relative_floor",
+      0.35,
+      0.8
+    ],
+    [
+      "per_favorite_top",
+      0.15,
+      20
+    ],
+    [
+      "per_favorite_top",
+      0.35,
+      20
+    ],
+    [
+      "per_favorite_top",
+      0.35,
+      10
+    ]
+  ],
+  "representations": [
+    "combined_original_tfidf",
+    "tags_uniform",
+    "tags_sqrt_idf"
+  ],
+  "limitations": "Same exploratory synthetic profiles; no user ratings, no independent test. Relative floors and per-favorite top lists constrain cosine similarity, not actual relevance. Zero-similarity favorites omitted from guardrails; insufficient candidate sets expanded and counted. Uses Alex exported percentiles; no release dates."
+}

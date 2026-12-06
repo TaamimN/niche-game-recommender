@@ -1,0 +1,387 @@
+game_id,session_id,frame_id,timestamp_s,include,review_status,camera_first_person,camera_third_person_3d,camera_side_view,camera_overhead,style_pixel_art,style_realistic_3d,style_stylized_nonpixel,combat_present,noncombat_traversal,construction_activity,resource_gathering_activity,vehicle_operation,tactical_command_interface,dialogue_interaction,close_range_attack,ranged_projectile_attack,boss_or_elite_encounter,supernatural_visual_effects,environment_outdoor,environment_enclosed,large_map_interface,inventory_management_interface,party_or_teammate_evidence,notes
+minecraft,run01,frame_00000.jpg,0,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,World-generation background; no gameplay HUD
+minecraft,run01,frame_00030.jpg,30,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,World loading progress 100%
+minecraft,run01,frame_00060.jpg,60,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_00090.jpg,90,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Punching tree trunk; wood recipe notice
+minecraft,run01,frame_00120.jpg,120,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_00150.jpg,150,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Cracked stone block targeted with pickaxe
+minecraft,run01,frame_00180.jpg,180,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_00210.jpg,210,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_00240.jpg,240,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Pickaxe against ore block
+minecraft,run01,frame_00270.jpg,270,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,,,0,0,0,
+minecraft,run01,frame_00300.jpg,300,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_00330.jpg,330,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Digging dirt; block debris
+minecraft,run01,frame_00360.jpg,360,1,provisional,1,0,0,0,1,0,0,,,,0,0,0,0,,,0,0,1,0,0,0,0,Iron golem near placed cobblestone; placement and hostility unclear
+minecraft,run01,frame_00390.jpg,390,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,0,0,1,0,0,0,0,Looking at iron golem with axe equipped; no visible hit
+minecraft,run01,frame_00420.jpg,420,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Hay bale breaking with particles
+minecraft,run01,frame_00450.jpg,450,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,,,0,0,0,
+minecraft,run01,frame_00480.jpg,480,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_00510.jpg,510,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,,,0,0,0,
+minecraft,run01,frame_00540.jpg,540,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,0,0,1,0,0,0,0,
+minecraft,run01,frame_00570.jpg,570,1,provisional,1,0,0,0,1,0,0,0,,,,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_00600.jpg,600,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_00630.jpg,630,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_00660.jpg,660,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_00690.jpg,690,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_00720.jpg,720,1,provisional,1,0,0,0,1,0,0,0,0,0,,0,0,0,0,0,0,0,1,0,0,0,0,Floating extracted items underwater; active extraction uncertain.
+minecraft,run01,frame_00750.jpg,750,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Breaking wood underwater
+minecraft,run01,frame_00780.jpg,780,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_00810.jpg,810,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_00840.jpg,840,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_00870.jpg,870,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_00900.jpg,900,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Axe contacting cracked wood block
+minecraft,run01,frame_00930.jpg,930,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_00960.jpg,960,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_00990.jpg,990,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_01020.jpg,1020,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_01050.jpg,1050,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_01080.jpg,1080,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,,,0,0,0,
+minecraft,run01,frame_01110.jpg,1110,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Fresh ore debris and dropped item
+minecraft,run01,frame_01140.jpg,1140,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_01170.jpg,1170,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Fresh cobblestone drop and breaking particles
+minecraft,run01,frame_01200.jpg,1200,1,provisional,1,0,0,0,1,0,0,0,0,0,,0,0,0,0,0,0,0,0,1,0,0,0,Block debris adjacent to stone face; active extraction uncertain.
+minecraft,run01,frame_01230.jpg,1230,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_01260.jpg,1260,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Pickaxe striking coal ore
+minecraft,run01,frame_01290.jpg,1290,1,provisional,1,0,0,0,1,0,0,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_01320.jpg,1320,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_01350.jpg,1350,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_01380.jpg,1380,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_01410.jpg,1410,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_01440.jpg,1440,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_01470.jpg,1470,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_01500.jpg,1500,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,,,0,0,0,
+minecraft,run01,frame_01530.jpg,1530,1,provisional,1,0,0,0,1,0,0,,,0,,0,0,0,,,0,0,0,1,0,0,0,
+minecraft,run01,frame_01560.jpg,1560,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Excavation debris beside diamond ore
+minecraft,run01,frame_01590.jpg,1590,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Pickaxe striking diamond ore
+minecraft,run01,frame_01620.jpg,1620,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_01650.jpg,1650,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Breaking stone with debris
+minecraft,run01,frame_01680.jpg,1680,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Mining cracked iron ore
+minecraft,run01,frame_01710.jpg,1710,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Pickaxe against iron ore
+minecraft,run01,frame_01740.jpg,1740,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_01770.jpg,1770,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_01800.jpg,1800,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_01830.jpg,1830,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_01860.jpg,1860,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_01890.jpg,1890,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Mining iron ore with dropped raw material
+minecraft,run01,frame_01920.jpg,1920,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_01950.jpg,1950,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_01980.jpg,1980,1,provisional,1,0,0,0,1,0,0,0,0,0,,0,0,0,0,0,0,0,1,0,0,0,0,Fresh resource drop in underwater excavation; active extraction uncertain.
+minecraft,run01,frame_02010.jpg,2010,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_02040.jpg,2040,1,provisional,1,0,0,0,1,0,0,0,,,,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_02070.jpg,2070,1,provisional,1,0,0,0,1,0,0,0,,,,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_02100.jpg,2100,1,provisional,1,0,0,0,1,0,0,0,0,0,,0,0,0,0,0,0,0,1,0,0,0,0,Dropped item in water near excavation area; active extraction uncertain.
+minecraft,run01,frame_02130.jpg,2130,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_02160.jpg,2160,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_02190.jpg,2190,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_02220.jpg,2220,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fresh cobblestone drop at excavated stone
+minecraft,run01,frame_02250.jpg,2250,1,provisional,1,0,0,0,1,0,0,0,,,,0,0,0,0,0,0,0,,,0,0,0,
+minecraft,run01,frame_02280.jpg,2280,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_02310.jpg,2310,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_02340.jpg,2340,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_02370.jpg,2370,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_02400.jpg,2400,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_02430.jpg,2430,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_02460.jpg,2460,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_02490.jpg,2490,1,provisional,1,0,0,0,1,0,0,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_02520.jpg,2520,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_02550.jpg,2550,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_02580.jpg,2580,1,provisional,1,0,0,0,1,0,0,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_02610.jpg,2610,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_02640.jpg,2640,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_02670.jpg,2670,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_02700.jpg,2700,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_02730.jpg,2730,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_02760.jpg,2760,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_02790.jpg,2790,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_02820.jpg,2820,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_02850.jpg,2850,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_02880.jpg,2880,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_02910.jpg,2910,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_02940.jpg,2940,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_02970.jpg,2970,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_03000.jpg,3000,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03030.jpg,3030,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03060.jpg,3060,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03090.jpg,3090,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03120.jpg,3120,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_03150.jpg,3150,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03180.jpg,3180,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03210.jpg,3210,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_03240.jpg,3240,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03270.jpg,3270,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03300.jpg,3300,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_03330.jpg,3330,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03360.jpg,3360,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03390.jpg,3390,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03420.jpg,3420,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03450.jpg,3450,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03480.jpg,3480,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_03510.jpg,3510,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_03540.jpg,3540,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03570.jpg,3570,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03600.jpg,3600,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03630.jpg,3630,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03660.jpg,3660,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03690.jpg,3690,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_03720.jpg,3720,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03750.jpg,3750,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03780.jpg,3780,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03810.jpg,3810,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_03840.jpg,3840,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_03870.jpg,3870,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03900.jpg,3900,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03930.jpg,3930,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03960.jpg,3960,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_03990.jpg,3990,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_04020.jpg,4020,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_04050.jpg,4050,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_04080.jpg,4080,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_04110.jpg,4110,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_04140.jpg,4140,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_04170.jpg,4170,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_04200.jpg,4200,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_04230.jpg,4230,1,provisional,1,0,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,Repeated lectern manipulation near villager; not evidence of combat or natural resource gathering; placement uncertain.
+minecraft,run01,frame_04260.jpg,4260,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_04290.jpg,4290,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_04320.jpg,4320,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Underwater sediment excavation debris
+minecraft,run01,frame_04350.jpg,4350,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_04380.jpg,4380,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Shovel against underwater sediment
+minecraft,run01,frame_04410.jpg,4410,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_04440.jpg,4440,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_04470.jpg,4470,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,,,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_04500.jpg,4500,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_04530.jpg,4530,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_04560.jpg,4560,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_04590.jpg,4590,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_04620.jpg,4620,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_04650.jpg,4650,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_04680.jpg,4680,1,provisional,1,0,0,0,1,0,0,,0,0,0,0,0,0,,,0,0,0,1,0,0,0,Explosion in cave; cause and combat unclear
+minecraft,run01,frame_04710.jpg,4710,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Pickaxe striking iron ore
+minecraft,run01,frame_04740.jpg,4740,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_04770.jpg,4770,1,provisional,1,0,0,0,1,0,0,0,0,0,,0,0,0,0,0,0,0,0,1,0,0,0,Freshly excavated hole beside diamond ore; active extraction uncertain.
+minecraft,run01,frame_04800.jpg,4800,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_04830.jpg,4830,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_04860.jpg,4860,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_04890.jpg,4890,1,provisional,1,0,0,0,1,0,0,,,0,,0,0,0,,,0,0,0,1,0,0,0,
+minecraft,run01,frame_04920.jpg,4920,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_04950.jpg,4950,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_04980.jpg,4980,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_05010.jpg,5010,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_05040.jpg,5040,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_05070.jpg,5070,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,,0,1,0,0,0,Enchanted pickaxe glint; supernatural effect uncertain
+minecraft,run01,frame_05100.jpg,5100,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_05130.jpg,5130,1,provisional,1,0,0,0,1,0,0,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_05160.jpg,5160,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Open crafting, storage, smelting, inventory or trade interface."
+minecraft,run01,frame_05190.jpg,5190,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,0,0,0,1,0,0,0,
+minecraft,run01,frame_05220.jpg,5220,1,provisional,1,0,0,0,1,0,0,,,0,,0,0,0,,,0,0,0,1,0,0,0,
+minecraft,run01,frame_05250.jpg,5250,1,provisional,1,0,0,0,1,0,0,,,0,,0,0,0,,,0,0,0,1,0,0,0,
+minecraft,run01,frame_05280.jpg,5280,1,provisional,1,0,0,0,1,0,0,1,0,0,0,0,0,0,,,0,,0,1,0,0,0,Baby zombie immediately in front of player; attack type unclear
+minecraft,run01,frame_05310.jpg,5310,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,0,0,0,1,0,0,0,Distant red eyes and eating particles; hostile encounter unclear
+minecraft,run01,frame_05340.jpg,5340,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,0,0,0,1,0,0,0,
+minecraft,run01,frame_05370.jpg,5370,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,0,0,0,1,0,0,0,
+minecraft,run01,frame_05400.jpg,5400,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Cave with lava fall; no visible hostile engagement.
+minecraft,run01,frame_05430.jpg,5430,1,provisional,1,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,Nearby zombie flashes damage color with hit particles; immediate physical hit.
+minecraft,run01,frame_05460.jpg,5460,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,,0,1,0,0,0,
+minecraft,run01,frame_05490.jpg,5490,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_05520.jpg,5520,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_05550.jpg,5550,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_05580.jpg,5580,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,Targeting obsidian floor; active extraction not evident.
+minecraft,run01,frame_05610.jpg,5610,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_05640.jpg,5640,1,provisional,1,0,0,0,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+minecraft,run01,frame_05670.jpg,5670,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_05700.jpg,5700,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_05730.jpg,5730,1,provisional,1,0,0,0,1,0,0,0,,0,1,0,0,0,0,0,0,,0,1,0,,0,Mining obsidian block visible.
+minecraft,run01,frame_05760.jpg,5760,1,provisional,1,0,0,0,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+minecraft,run01,frame_05790.jpg,5790,1,provisional,1,0,0,0,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Mining obsidian block.
+minecraft,run01,frame_05820.jpg,5820,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,,,,0,0,0,QC: Underwater close-up of blocks; enclosure not established.
+minecraft,run01,frame_05850.jpg,5850,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,,,0,0,0,Submerged next to stone column; enclosure and movement unclear.
+minecraft,run01,frame_05880.jpg,5880,1,provisional,1,0,0,0,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Block-breaking crack pattern and pickaxe visible.
+minecraft,run01,frame_05910.jpg,5910,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Looking down into rocky cavern with water.
+minecraft,run01,frame_05940.jpg,5940,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,,0,,,0,0,0,
+minecraft,run01,frame_05970.jpg,5970,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,0,,0,0,0,QC: Underwater view with nearby blocks; enclosure unclear.
+minecraft,run01,frame_06000.jpg,6000,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,,,0,0,0,
+minecraft,run01,frame_06030.jpg,6030,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_06060.jpg,6060,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_06090.jpg,6090,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Open smoker and inventory.
+minecraft,run01,frame_06120.jpg,6120,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,,,0,0,0,Doorway overlooking village; main setting ambiguous.
+minecraft,run01,frame_06150.jpg,6150,1,provisional,,,,,,,,0,,,,,,,0,0,0,,,,,1,,Interface obscures gameplay perspective.
+minecraft,run01,frame_06180.jpg,6180,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+minecraft,run01,frame_06210.jpg,6210,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,,0,0,0,QC: Nether red terrain; ceiling or enclosure not established.
+minecraft,run01,frame_06240.jpg,6240,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Large chest inventory overlay; underlying room visible.
+minecraft,run01,frame_06270.jpg,6270,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,1,,,0,0,0,Glowing purple portal and particles in red terrain; overhead enclosure unclear.
+minecraft,run01,frame_06300.jpg,6300,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,,,0,0,0,Cobblestone bridge edge targeted while holding matching block; placement unclear.
+minecraft,run01,frame_06330.jpg,6330,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Video settings screen, not gameplay activity."
+minecraft,run01,frame_06360.jpg,6360,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_06390.jpg,6390,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_06420.jpg,6420,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,,,0,0,0,
+minecraft,run01,frame_06450.jpg,6450,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,,,0,0,0,Bridge edge with block held; actual placement unclear.
+minecraft,run01,frame_06480.jpg,6480,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,0,,0,0,0,QC: Existing cobblestone bridge and held block; placement and enclosure unclear.
+minecraft,run01,frame_06510.jpg,6510,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,,0,0,0,QC: Nether cliff and lava; enclosure not established.
+minecraft,run01,frame_06540.jpg,6540,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,,,0,0,0,Looking at end of netherrack bridge with matching block held; placement unclear.
+minecraft,run01,frame_06570.jpg,6570,1,provisional,1,0,0,0,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_06600.jpg,6600,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_06630.jpg,6630,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,,,0,0,0,
+minecraft,run01,frame_06660.jpg,6660,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Nether wart at crosshair with red harvest particles and recipe notification.
+minecraft,run01,frame_06690.jpg,6690,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_06720.jpg,6720,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Dim brick corridor with torch; food held.
+minecraft,run01,frame_06750.jpg,6750,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_06780.jpg,6780,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_06810.jpg,6810,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_06840.jpg,6840,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,,,0,0,0,Netherrack held at ledge above lava; placement and cavern boundary unclear.
+minecraft,run01,frame_06870.jpg,6870,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_06900.jpg,6900,1,provisional,1,0,0,0,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_06930.jpg,6930,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,,,0,0,0,Netherrack walkway above lava; actual placement not visible.
+minecraft,run01,frame_06960.jpg,6960,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,,0,0,1,0,0,0,Activity unclear in still frame.
+minecraft,run01,frame_06990.jpg,6990,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,,0,,,0,0,0,Fire overlay; source of damage unclear.
+minecraft,run01,frame_07020.jpg,7020,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,0,0,0,0,,,0,0,0,Dark Nether scene with pickaxe and particles; hostile activity unclear.
+minecraft,run01,frame_07050.jpg,7050,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,0,0,,,0,0,0,Burning humanoid entity near brick structure; attack and enclosure unclear.
+minecraft,run01,frame_07080.jpg,7080,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_07110.jpg,7110,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,,0,0,1,0,0,0,
+minecraft,run01,frame_07140.jpg,7140,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_07170.jpg,7170,1,provisional,,,,,,,,,0,0,0,0,0,0,,,0,0,,,0,1,0,"Open armor inventory; flame behind panel, threat and environment unclear."
+minecraft,run01,frame_07200.jpg,7200,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_07230.jpg,7230,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,0,0,0,1,0,0,0,Flaming entity or spawner beyond brick opening; hostile engagement unclear.
+minecraft,run01,frame_07260.jpg,7260,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,,,0,0,0,
+minecraft,run01,frame_07290.jpg,7290,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,,0,0,0,QC: Nether ledge and terrain; enclosure unclear.
+minecraft,run01,frame_07320.jpg,7320,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Village exterior with pickaxe held.
+minecraft,run01,frame_07350.jpg,7350,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+minecraft,run01,frame_07380.jpg,7380,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Open large chest and inventory.
+minecraft,run01,frame_07410.jpg,7410,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_07440.jpg,7440,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,,,0,0,0,
+minecraft,run01,frame_07470.jpg,7470,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Shovel angled toward submerged blocks; break or harvest not clearly visible.
+minecraft,run01,frame_07500.jpg,7500,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,,,0,0,0,
+minecraft,run01,frame_07530.jpg,7530,1,provisional,1,0,0,0,1,0,0,0,,0,1,0,0,0,0,0,0,0,,,0,0,0,Visible block-breaking cracks.
+minecraft,run01,frame_07560.jpg,7560,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,,,0,0,0,
+minecraft,run01,frame_07590.jpg,7590,1,provisional,1,0,0,0,1,0,0,0,,0,1,0,0,0,0,0,,0,1,0,0,0,0,Fishing rod visible at shoreline.
+minecraft,run01,frame_07620.jpg,7620,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Underwater sandy terrain, shovel selected; extraction unclear."
+minecraft,run01,frame_07650.jpg,7650,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Dropped clay-like item underwater; active extraction unclear.
+minecraft,run01,frame_07680.jpg,7680,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,,,0,0,0,
+minecraft,run01,frame_07710.jpg,7710,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,,,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+minecraft,run01,frame_07740.jpg,7740,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,,,0,0,0,
+minecraft,run01,frame_07770.jpg,7770,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Grass and river; food held.
+minecraft,run01,frame_07800.jpg,7800,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Village exterior; tool held.
+minecraft,run01,frame_07830.jpg,7830,1,provisional,,,,,,,,0,,,,,,,0,0,0,,,,,1,,Interface obscures gameplay perspective.
+minecraft,run01,frame_07860.jpg,7860,1,provisional,,,,,,,,0,,,,,,,0,0,0,,,,,1,,Interface obscures gameplay perspective.
+minecraft,run01,frame_07890.jpg,7890,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Villager trade panel; no conversational dialogue.
+minecraft,run01,frame_07920.jpg,7920,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_07950.jpg,7950,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_07980.jpg,7980,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,River bank and new recipe notification; extraction not shown.
+minecraft,run01,frame_08010.jpg,8010,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_08040.jpg,8040,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_08070.jpg,8070,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_08100.jpg,8100,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,,1,0,0,0,0,Village exterior at night; distant portal too small for effect label.
+minecraft,run01,frame_08130.jpg,8130,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Open crafting grid with bow ingredients; inventory visible.
+minecraft,run01,frame_08160.jpg,8160,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+minecraft,run01,frame_08190.jpg,8190,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,,0,0,0,0,0,1,0,0,0,"Villager at door, no visible trade or conversation panel."
+minecraft,run01,frame_08220.jpg,8220,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_08250.jpg,8250,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,,,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+minecraft,run01,frame_08280.jpg,8280,1,provisional,,,,,,,,0,,,,,,,0,0,0,,,,,1,,Interface obscures gameplay perspective.
+minecraft,run01,frame_08310.jpg,8310,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+minecraft,run01,frame_08340.jpg,8340,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+minecraft,run01,frame_08370.jpg,8370,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,1,1,0,0,0,0,Portal overlay and purple particles; exterior village visible.
+minecraft,run01,frame_08400.jpg,8400,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,1,1,0,0,0,0,Glowing purple portal in exterior village; existing structure only.
+minecraft,run01,frame_08430.jpg,8430,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,,,0,0,0,"Nether block terrain; pickaxe visible, action and enclosure unclear."
+minecraft,run01,frame_08460.jpg,8460,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,1,,,0,0,0,Purple portal field and particles; surroundings obscured.
+minecraft,run01,frame_08490.jpg,8490,1,provisional,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Open large chest and inventory.
+minecraft,run01,frame_08520.jpg,8520,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_08550.jpg,8550,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+minecraft,run01,frame_08580.jpg,8580,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_08610.jpg,8610,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_08640.jpg,8640,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"Forest; eye-like item equipped, no extraction or attack."
+minecraft,run01,frame_08670.jpg,8670,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Wooded hillside and held axe.
+minecraft,run01,frame_08700.jpg,8700,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_08730.jpg,8730,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_08760.jpg,8760,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_08790.jpg,8790,1,provisional,1,0,0,0,1,0,0,0,,0,0,1,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+minecraft,run01,frame_08820.jpg,8820,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Forest path; movement cannot be established.
+minecraft,run01,frame_08850.jpg,8850,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_08880.jpg,8880,1,provisional,1,0,0,0,1,0,0,0,,0,0,1,0,0,0,0,0,0,1,0,0,0,0,First-person view seated in boat on water; actual motion unclear.
+minecraft,run01,frame_08910.jpg,8910,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+minecraft,run01,frame_08940.jpg,8940,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,1,0,0,0,0,Netherrack block beneath crosshair while matching block held; placement unclear.
+minecraft,run01,frame_08970.jpg,8970,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_09000.jpg,9000,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_09030.jpg,9030,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Grass hillside; axe held.
+minecraft,run01,frame_09060.jpg,9060,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_09090.jpg,9090,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_09120.jpg,9120,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_09150.jpg,9150,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_09180.jpg,9180,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,1,0,0,0,0,Matching netherrack held and targeted against cliff; placement moment unclear.
+minecraft,run01,frame_09210.jpg,9210,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_09240.jpg,9240,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_09270.jpg,9270,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_09300.jpg,9300,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+minecraft,run01,frame_09330.jpg,9330,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,,1,0,0,0,0,"Looking up through birch canopy; small purple effect, source unclear."
+minecraft,run01,frame_09360.jpg,9360,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Empty boat on grass; player is not operating it.
+minecraft,run01,frame_09390.jpg,9390,1,provisional,,,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Sleeping interface in exterior forest; not inventory.
+minecraft,run01,frame_09420.jpg,9420,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,,1,0,0,0,0,
+minecraft,run01,frame_09450.jpg,9450,1,provisional,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Visible block-breaking particles and pickaxe swing.
+minecraft,run01,frame_09480.jpg,9480,1,provisional,1,0,0,0,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_09510.jpg,9510,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_09540.jpg,9540,1,provisional,1,0,0,0,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_09570.jpg,9570,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_09600.jpg,9600,1,provisional,1,0,0,0,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+minecraft,run01,frame_09630.jpg,9630,1,provisional,1,0,0,0,1,0,0,0,,,0,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+minecraft,run01,frame_09660.jpg,9660,1,provisional,1,0,0,0,1,0,0,,,,0,0,0,0,,,1,0,1,0,0,0,0,"Ender Dragon boss bar; blocks below player, matching block held; placement unclear."
+minecraft,run01,frame_09690.jpg,9690,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,1,0,1,0,0,0,0,Ender Dragon boss bar; bow held but no projectile visible.
+minecraft,run01,frame_09720.jpg,9720,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Non-gameplay or insufficient visible gameplay.
+minecraft,run01,frame_09750.jpg,9750,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,1,0,1,0,0,0,0,"Ender Dragon boss bar; dropped items near water, no attack visible."
+minecraft,run01,frame_09780.jpg,9780,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,1,0,,,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+minecraft,run01,frame_09810.jpg,9810,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,1,0,0,1,0,0,0,
+minecraft,run01,frame_09840.jpg,9840,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,1,0,1,0,0,0,0,
+minecraft,run01,frame_09870.jpg,9870,1,provisional,1,0,0,0,1,0,0,1,,0,,0,0,0,0,1,1,0,1,0,0,0,0,Ender Dragon boss bar visible while aiming bow.
+minecraft,run01,frame_09900.jpg,9900,1,provisional,1,0,0,0,1,0,0,1,0,0,0,0,0,0,,,1,1,1,0,0,0,0,Ender Dragon visible with boss bar; purple particles.
+minecraft,run01,frame_09930.jpg,9930,1,provisional,1,0,0,0,1,0,0,1,0,0,0,0,0,0,,,1,0,1,0,0,0,0,
+minecraft,run01,frame_09960.jpg,9960,1,provisional,1,0,0,0,1,0,0,1,0,0,0,0,0,0,,,1,1,1,0,0,0,0,Ender Dragon boss bar and red enemy with purple particles.
+minecraft,run01,frame_09990.jpg,9990,1,provisional,1,0,0,0,1,0,0,1,0,0,0,0,0,0,,,1,0,1,0,0,0,0,
+minecraft,run01,frame_10020.jpg,10020,1,provisional,1,0,0,0,1,0,0,1,0,0,0,0,0,0,,,1,0,1,0,0,0,0,
+minecraft,run01,frame_10050.jpg,10050,1,provisional,1,0,0,0,1,0,0,,,0,0,0,0,0,,,1,1,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+minecraft,run01,frame_10080.jpg,10080,1,provisional,1,0,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,1,1,0,0,0,0,Star-like portal surface and experience orbs; boss bar no longer present.
+minecraft,run01,frame_10110.jpg,10110,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,,"External view of armored player in End landscape; HUD hidden, motion unclear."
+minecraft,run01,frame_10140.jpg,10140,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Minecraft end credits.
+minecraft,run01,frame_10170.jpg,10170,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"End poem, not gameplay."
+minecraft,run01,frame_10200.jpg,10200,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,End poem/credits.
+minecraft,run01,frame_10230.jpg,10230,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"End poem, not gameplay."
+minecraft,run01,frame_10260.jpg,10260,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits / non-gameplay.
+minecraft,run01,frame_10290.jpg,10290,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Non-gameplay or insufficient visible gameplay.
+minecraft,run01,frame_10320.jpg,10320,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits / non-gameplay.
+minecraft,run01,frame_10350.jpg,10350,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,QC: Minecraft end poem; no gameplay.
+minecraft,run01,frame_10380.jpg,10380,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Non-gameplay or insufficient visible gameplay.
+minecraft,run01,frame_10410.jpg,10410,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"End poem, not gameplay."
+minecraft,run01,frame_10440.jpg,10440,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"End poem, not gameplay."
+minecraft,run01,frame_10470.jpg,10470,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits / non-gameplay.
+minecraft,run01,frame_10500.jpg,10500,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits or noninteractive ending
+minecraft,run01,frame_10530.jpg,10530,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"End poem, not gameplay."
+minecraft,run01,frame_10560.jpg,10560,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits / non-gameplay.
+minecraft,run01,frame_10590.jpg,10590,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Minecraft end credits.
+minecraft,run01,frame_10620.jpg,10620,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits / non-gameplay.
+minecraft,run01,frame_10650.jpg,10650,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,QC: Minecraft end credits.
+minecraft,run01,frame_10680.jpg,10680,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Ending credits.
+minecraft,run01,frame_10710.jpg,10710,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits or noninteractive ending
+minecraft,run01,frame_10740.jpg,10740,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Non-gameplay or insufficient visible gameplay.
+minecraft,run01,frame_10770.jpg,10770,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Ending credits.
+minecraft,run01,frame_10800.jpg,10800,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits.
+minecraft,run01,frame_10830.jpg,10830,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Non-gameplay or insufficient visible gameplay.
+minecraft,run01,frame_10860.jpg,10860,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Ending credits.
+minecraft,run01,frame_10890.jpg,10890,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Ending credits.
+minecraft,run01,frame_10920.jpg,10920,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,QC: Minecraft end credits.
+minecraft,run01,frame_10950.jpg,10950,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,QC: Minecraft end credits.
+minecraft,run01,frame_10980.jpg,10980,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Non-gameplay or insufficient visible gameplay.
+minecraft,run01,frame_11010.jpg,11010,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits / non-gameplay.
+minecraft,run01,frame_11040.jpg,11040,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Non-gameplay or insufficient visible gameplay.
+minecraft,run01,frame_11070.jpg,11070,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Ending credits.
+minecraft,run01,frame_11100.jpg,11100,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits.
+minecraft,run01,frame_11130.jpg,11130,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Minecraft end credits.
+minecraft,run01,frame_11160.jpg,11160,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Minecraft end credits / non-gameplay screen.
+minecraft,run01,frame_11190.jpg,11190,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Ending credits.
+minecraft,run01,frame_11220.jpg,11220,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits / non-gameplay.
+minecraft,run01,frame_11250.jpg,11250,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Non-gameplay or insufficient visible gameplay.
+minecraft,run01,frame_11280.jpg,11280,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits / non-gameplay.
+minecraft,run01,frame_11310.jpg,11310,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Ending credits.
+minecraft,run01,frame_11340.jpg,11340,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits.
+minecraft,run01,frame_11370.jpg,11370,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Non-gameplay or insufficient visible gameplay.
+minecraft,run01,frame_11400.jpg,11400,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Ending credits.
+minecraft,run01,frame_11430.jpg,11430,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits or noninteractive ending
+minecraft,run01,frame_11460.jpg,11460,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits / non-gameplay.
+minecraft,run01,frame_11490.jpg,11490,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Ending credits.
+minecraft,run01,frame_11520.jpg,11520,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Credits / non-gameplay.
+minecraft,run01,frame_11550.jpg,11550,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Ending credits.

@@ -1,0 +1,1356 @@
+{
+  "version": "v04-candidate",
+  "media_policy": "no recordings, screenshots, contact sheets, audio or nested archives",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 64,
+      "sha256": "68cd3f252535b6e5deba14e5aab8f32671f6fcc581d6500a56fa6614c7fee942"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 9638,
+      "sha256": "273788818624fda97e6ed653e7fb3258217c1ce4666913866d61fb93c756feb1"
+    },
+    {
+      "path": "ANNOTATION_GUIDE.md",
+      "bytes": 2446,
+      "sha256": "18732f10e48c18947fdb3c3d8d29863e510a63f5840fe80f2d6ea449ee8d6062"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6264,
+      "sha256": "d0a4686e320b69b6570f6c79d0771170127f0b66faae05a5b82c9ea5ccc88a43"
+    },
+    {
+      "path": "aggregate.py",
+      "bytes": 564,
+      "sha256": "472f53d5cfe9e3ced3b164fbe39bea012e06597f9a157592731de92fbbe2bbf7"
+    },
+    {
+      "path": "annotation_template.py",
+      "bytes": 594,
+      "sha256": "2078df2ea0ad9fdb103cd0134c54f7d353c2d43b8baa5553d1b4aa445347465f"
+    },
+    {
+      "path": "artifacts/catalog/LICENSE",
+      "bytes": 1091,
+      "sha256": "33c50d142fec2b78485f6452c8394e49da7cf8e0356ab2d8fed8f26f70444557"
+    },
+    {
+      "path": "artifacts/catalog/README.md",
+      "bytes": 39,
+      "sha256": "3dfbb065ac784e15f9274669092896ea10f6f05ce9265c084e0662c82003b7fa"
+    },
+    {
+      "path": "artifacts/catalog/cleaned_games.csv",
+      "bytes": 878694,
+      "sha256": "5bdb73de3e246b7b2b827241ca454ca3df9f95676e1c56d1ecf3250fe1123bb7"
+    },
+    {
+      "path": "artifacts/catalog/cleaned_games_alex.csv",
+      "bytes": 877951,
+      "sha256": "bbe4dc5e19e217544b379f0abfcb996c0ed1c02fcf1ea8ec72801628148080a8"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/end_to_end_metadata01/config.json",
+      "bytes": 1961,
+      "sha256": "4715b04a9855cf6faf756a94246ad76f88e9266a53a9afba137c9c9e35eba0df"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/end_to_end_metadata01/summary.csv",
+      "bytes": 12463,
+      "sha256": "405f82fa2751e62a0f288e5e230fc9ef294573c3d6c89dcf4df2f969ec46fe7b"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/feedback_01/config.json",
+      "bytes": 1165,
+      "sha256": "dc051972f0e54a9f4d5a454fd4ac6788b684ef3256f9b696b048b685f7574e87"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/feedback_01/summary.csv",
+      "bytes": 4798,
+      "sha256": "92cbeb6e96fe9467f8adc1a79f5022082df74b6ab8e8e2108c3e8f0a9acbdca3"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/fusion_iteration_02/summary.csv",
+      "bytes": 4552,
+      "sha256": "534f392991434071049ddc33583051009d79dfac7ee4cab07dd96576c540d94e"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/metadata_baseline_01/summary.csv",
+      "bytes": 790,
+      "sha256": "8bbcb619ce1fd5ac6d0152e21b5c6a829184ecbc96b608e6c92853110960f6f7"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/multi_interest_01/config.json",
+      "bytes": 1327,
+      "sha256": "89b7ef626ad61cd37e410ff90422c8e183c16051bf1a44b0505937be91e7bf8e"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/multi_interest_01/profiles.csv",
+      "bytes": 37107,
+      "sha256": "e6e9271bd78690bced1669c10f1ca13e708f9a24470fa2423d9e56d0ac28abfd"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/multi_interest_01/summary.csv",
+      "bytes": 2217,
+      "sha256": "756d84848b29817eb44a78197488cb82f454ebb1f6a3e627343663fa5218dc6d"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/niche_calibration_01/config.json",
+      "bytes": 1514,
+      "sha256": "0a25cedba39cc7089dd5b62e23258bcfe51670cb11fbb4ed29254c96179be865"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/niche_calibration_01/summary.csv",
+      "bytes": 86986,
+      "sha256": "3494590c1983971fe00328ae421bddf96c0b330215899bf27a562dd4b0938090"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/niche_guardrails_01/config.json",
+      "bytes": 1494,
+      "sha256": "92b05d49de7d3d4740460cd8d5d06bdd1f4e3e541babe2cf6b261bc2f0ec0191"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/niche_guardrails_01/summary.csv",
+      "bytes": 22853,
+      "sha256": "c7a7c4f1aa7d5763f91588d04aa6d0f26aa35f3f3300476c39b876918a1d5b12"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/niche_ranking_01/config.json",
+      "bytes": 1266,
+      "sha256": "706b11c7440b15083d602f829662fbfbfb58fa6183d25bdd0b0ca742ff715409"
+    },
+    {
+      "path": "artifacts/experiments/recommendation/niche_ranking_01/summary.csv",
+      "bytes": 21591,
+      "sha256": "67b435fbdc1dc2c385a47b714377cc67de9709908854cb9f26e6eb03a1453b45"
+    },
+    {
+      "path": "artifacts/experiments/visual/annotation_budget_01/config.json",
+      "bytes": 3435,
+      "sha256": "937fc85863d60f160b2cd22d01d63296150e2239d68cc958477ada5b5ff6b6b3"
+    },
+    {
+      "path": "artifacts/experiments/visual/clip_vit_b32_finetune01/config.json",
+      "bytes": 796,
+      "sha256": "cece9285bcce2eb8dc486c69537087118611247aa68630ddf9021545810cb12f"
+    },
+    {
+      "path": "artifacts/experiments/visual/compare_snapshot12_15_a050_20261129_003250_734048/evaluation_tasks.csv",
+      "bytes": 13882,
+      "sha256": "4a5442c5f2134dd657c3772f3708fb9a8ca2f49f3e2be36594fbb4f240480fd1"
+    },
+    {
+      "path": "artifacts/experiments/visual/compare_snapshot12_15_a050_20261129_003250_734048/per_game_label_metrics.csv",
+      "bytes": 160456,
+      "sha256": "df4280a6552c33a1d577bf3857c284d41c51057fb0d2e6372aee8812e7ef4434"
+    },
+    {
+      "path": "artifacts/experiments/visual/compare_snapshot12_15_a050_20261129_003250_734048/pooled_vs_within_game.csv",
+      "bytes": 4141,
+      "sha256": "51216a894062f6d943bc79586655957cb1dea1957a33ff234ea43b792a429eda"
+    },
+    {
+      "path": "artifacts/experiments/visual/compare_snapshot12_15_a050_20261129_003250_734048/summary.csv",
+      "bytes": 8226,
+      "sha256": "ae3b63240914a2a98bf06632a1f453c7d79b4c511f0ab5ddbb424a0991b1adb7"
+    },
+    {
+      "path": "artifacts/experiments/visual/compare_snapshot12_15_a050_20261129_003250_734048/training_support.csv",
+      "bytes": 37247,
+      "sha256": "5548620d948d9a2d987dea7d79e72e5faf669f165e74e2c11d2fe5ff8de57117"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/all_visual_profiles.csv",
+      "bytes": 867169,
+      "sha256": "5c905048321acdbb460c9b0914918b9aae644ba312c482aa06fb3bb7a3ec43e5"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/catalog_visual_availability.csv",
+      "bytes": 65480,
+      "sha256": "cbb676184f0446e02b8a5d65eb734b08296953de54b1c72939b120f158b44aa7"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/classifier_provenance.csv",
+      "bytes": 5902,
+      "sha256": "439c9eff85c58271fcaff9850bdde6140ec458365b01923677f980800cc80c0d"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/classifiers/fifteen_full.joblib",
+      "bytes": 56184,
+      "sha256": "1e5879055872c7a08e25b9bd5eb0a42f97107a0eb628a54dd9d9bcac8c9d808a"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/classifiers/twelve_full.joblib",
+      "bytes": 49149,
+      "sha256": "531246ff3f117c8fc74fbf17ecc403a288fc36ae9e828e5e44d66bba56df81e1"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/fifteen_full_exploratory_steam_visual_profiles.csv",
+      "bytes": 141101,
+      "sha256": "dce658e30a8b61513b142ac1deaf2eaa9388f32620ac25e652f81d2dd2d6a078"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/fifteen_full_primary_steam_visual_profiles.csv",
+      "bytes": 117844,
+      "sha256": "c5722db68411df06df3e7d3b342da0751ad2be85c8e95033f2cd5816a9ffc782"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/fifteen_game_disjoint_exploratory_steam_visual_profiles.csv",
+      "bytes": 141146,
+      "sha256": "ad00daf8dcd9e6ea3bc82154d4bbf0f58d697f6c3296773524bd8dd30e75f2e6"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/fifteen_game_disjoint_primary_steam_visual_profiles.csv",
+      "bytes": 117902,
+      "sha256": "d5cb7a1f9abf6729acd14ef006920f3ca8360b43651998b91b6e17dc4e021958"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/report.json",
+      "bytes": 15885,
+      "sha256": "d54ae2c7c028059dd3d915d4b0d730b2b96c19838acc1ff3fccedc491098dba3"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/screening_contract.json",
+      "bytes": 6725,
+      "sha256": "aaba4cffbba6bd167545169919158f99967092c81ae4c92aca01e0f97adc0ef3"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/twelve_full_exploratory_steam_visual_profiles.csv",
+      "bytes": 140786,
+      "sha256": "6be29d08da76f05bcf4f7debfbc9bce9dfe3c0da38519cc6a8858e1c955cddd1"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/twelve_full_primary_steam_visual_profiles.csv",
+      "bytes": 117564,
+      "sha256": "0479573880d414e2c9f4f9eadf43805d8df9f073461b761a6e94861ac0c14ba4"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/twelve_game_disjoint_exploratory_steam_visual_profiles.csv",
+      "bytes": 140831,
+      "sha256": "587c0394c26c41f8d1f232da98dc5f11a6d14fea2ce961c673c4c536d78d7664"
+    },
+    {
+      "path": "artifacts/experiments/visual/consolidated_representative_profiles_12_15_20261129_004142_625226/twelve_game_disjoint_primary_steam_visual_profiles.csv",
+      "bytes": 117547,
+      "sha256": "1d08fa2aa4151f9b4a7d1f313ee56840fd0fe47dfce25e20ec83cd777437cc6d"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/development_frames.csv",
+      "bytes": 528753,
+      "sha256": "06825df423cb98351cd61e114ed650d49226fe55ad1860ab9c2a4e0b38dbf9a5"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_12_games_01/snapshot.json",
+      "bytes": 3802,
+      "sha256": "36524a16a52ae5d17561c4f4ebb8840f1a12885f0d130657b5d79fd795e13b2e"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/age_of_empires_iv_run01_full.csv",
+      "bytes": 11825,
+      "sha256": "7a7be769e464e61f2abec0ea469f8435ecb1e3fba4c1e5d05cb5bbb943e579d4"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/doom_eternal.csv",
+      "bytes": 230877,
+      "sha256": "bc7ebe06d4d943af304a61775c57ac7b4ee74c850202a0f76a59883ce161c31d"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/fez.csv",
+      "bytes": 9674,
+      "sha256": "e5cd1a0bcadead001717db75833e98a6d4b79a5f0ecadfae9a59124521e33854"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/hollow_knight.csv",
+      "bytes": 17952,
+      "sha256": "d149d0134a552ae065f1cbb388b70d42f487b0db947724b2fa4967e19877ba13"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/junk_runner_64.csv",
+      "bytes": 8160,
+      "sha256": "4b845f98d4ef35fc13960b50516e99ddf6175561f5e4ae29d8c1433901e7898c"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/minecraft.csv",
+      "bytes": 51461,
+      "sha256": "80c6da8050de9442c7dd4cae4df0499df30c84b14e7de08e3dea5d1970c5b9ff"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/nightreign.csv",
+      "bytes": 13747,
+      "sha256": "68b8f243150aca3c4f787c49b078e42bb504f1995fa778ea60c38f70dbe5fb5e"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/red_eclipse_run01_full.csv",
+      "bytes": 5294,
+      "sha256": "ae6f4217817a1532bc6ec32c02483f01590ef96b4b894d800a61afc03bcb6516"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/stardew_valley.csv",
+      "bytes": 130815,
+      "sha256": "3d6ee6c7c6b9b47bb291503cc8a90473b99aab015be31da3f559304017f7dc91"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/supertux.csv",
+      "bytes": 7797,
+      "sha256": "2cc4946e19b8129fac141bfca4cb812b7cb02d6dc23ca74bfc4076ec82ac7bfd"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/terraria.csv",
+      "bytes": 14818,
+      "sha256": "f178305a971d6a223ca4e6028d70bb1b451f187de743e4fc0f8c30649e59e9f2"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/the_witcher_3_run01_full.csv",
+      "bytes": 7168,
+      "sha256": "bbb71f6746ac83709c3ff7f527c5c54d0d86a260ae92758c10f64e63f2dc7f4c"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/veloren.csv",
+      "bytes": 10131,
+      "sha256": "4dfcdd4c617f5f3dd2fde85204689504810d05c77e2ab56610fd3244cd7c64e1"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/xonotic.csv",
+      "bytes": 9433,
+      "sha256": "6f5ba3d187b7d84c0717ea98a7478fe4bfebaba9e5377066efc2d4bf66776b72"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/zero_ad.csv",
+      "bytes": 10363,
+      "sha256": "ebfd468bdfb64055a30dfd99488e4d62cfdb1123d40bb176d2560185c532f57c"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/annotations/zero_ad_run02_full.csv",
+      "bytes": 6464,
+      "sha256": "f85a71e78441cceb516a9ce1d2306af8ad001e05c518861e5ca3b7daf7ee0414"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/development_frames.csv",
+      "bytes": 547831,
+      "sha256": "b3cb6a10d4c7528f3110fb951b0c024b8788fbdf00ae3b0c58f607963d804058"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/age_of_empires_iv_run01_full.npz",
+      "bytes": 118243,
+      "sha256": "b2bcee0d933c1b2772d230ddfe1530defa7557bfcdc89321537c3e8bcc9d68cc"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/doom_eternal.npz",
+      "bytes": 4061158,
+      "sha256": "b16ff0d81b2f811f08787c1def64ff2e75d52a9cece95773a83db5bba1f219ad"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/fez.npz",
+      "bytes": 114020,
+      "sha256": "91bc4e96cc6d4584f9ad78b7a349d5c98a3bc7bebbd2040431b9208020ae08a3"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/hollow_knight.npz",
+      "bytes": 221664,
+      "sha256": "7c74a5fff84a912dc86e173cb8bbc6afa4af8f1e0721753249ff5d5bdd85bb78"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/junk_runner_64.npz",
+      "bytes": 116210,
+      "sha256": "8d21b49a1db692f7bddbd4901b8541fd1f7cfcf913cdf48e185b7f07c0667f16"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/minecraft.npz",
+      "bytes": 771962,
+      "sha256": "558f013473f8436f7b326e932d1488c1171356b762501ae5c347fa465d3097b6"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/nightreign.npz",
+      "bytes": 136089,
+      "sha256": "e34de8a2d928a92c05f94a9348782b98fdf6bc61f6c0ea6b57eb2fddf030f7d9"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/red_eclipse_run01_full.npz",
+      "bytes": 50344,
+      "sha256": "058b47fbed92dd9556340fadc648d187962399b8edf07f7eb242880a296630f8"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/stardew_valley.npz",
+      "bytes": 2176407,
+      "sha256": "206e84d4ce48b2fcc7ff309e6715ee7ea90782bfe29df7a12bd9a34298fd3093"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/supertux.npz",
+      "bytes": 122110,
+      "sha256": "80feaf9287bd439f390634d84cc0ce24dbd2df8433bb2fe57290f1216b82d9e8"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/terraria.npz",
+      "bytes": 157940,
+      "sha256": "89c2d6a2eac9e3e14921e8729d3a1e8978b357fcfd3f914e37455f021f3fd045"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/the_witcher_3_run01_full.npz",
+      "bytes": 46425,
+      "sha256": "47ff3efe23791ef42fc2920be6cb57b58879820deb05a276c5f9dd91182c1a14"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/veloren.npz",
+      "bytes": 122096,
+      "sha256": "a651378870989fcc4efcb2c09f1c427471377172f08aba2c1f47269f5777e5a1"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/xonotic.npz",
+      "bytes": 94211,
+      "sha256": "91f677a6c14dfc0298e984f74ca78a22e0d1b856316a1adb112f91f27eb4d44f"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/zero_ad.npz",
+      "bytes": 181896,
+      "sha256": "724f58a65e3f6aaf8ed131c7017faaad95fa68c70da38ca3351e9f90c0d00b32"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/features/zero_ad_run02_full.npz",
+      "bytes": 70392,
+      "sha256": "593f47c1111dfb25e1f2c219678a63556de9749b80fc8dbed6deba6a3bce0138"
+    },
+    {
+      "path": "artifacts/experiments/visual/dataset_snapshot_15_games_01/snapshot.json",
+      "bytes": 9593,
+      "sha256": "ea2a09e7cfce442d81d491390a5779d56956dd828c5909cf8fe999e180ef27e6"
+    },
+    {
+      "path": "artifacts/experiments/visual/frame_budget_iteration_03/config.json",
+      "bytes": 1762,
+      "sha256": "a1784497672a25e0b6e01f58c642534594aa26ee3c4dbf5ceb2ba26aba485811"
+    },
+    {
+      "path": "artifacts/experiments/visual/portal_screening_01/config.json",
+      "bytes": 1988,
+      "sha256": "3c9b29dc7dec53848f645b5ff22c52c28d694bea36bc367f5c90e8708e3378fd"
+    },
+    {
+      "path": "artifacts/experiments/visual/resnet18_finetune01/config.json",
+      "bytes": 693,
+      "sha256": "c80ffe78b4c7460e26164ac1cd0a7546cc15fbb7c7e61fbacaaf718b0be9671a"
+    },
+    {
+      "path": "artifacts/experiments/visual/training_game_diversity_01/config.json",
+      "bytes": 3828,
+      "sha256": "523ddf4232737962715acef180dfb220f6bb65ee67195ed560f1419f154c0472"
+    },
+    {
+      "path": "artifacts/models/iteration_01/coverage.csv",
+      "bytes": 1104,
+      "sha256": "4643206711c03110d12253cb3d90bfa825dd812846199644c91a1b66ba840ead"
+    },
+    {
+      "path": "artifacts/models/iteration_01/cv_by_game.csv",
+      "bytes": 17038,
+      "sha256": "3a388e30195d17d7ba4fcb409989e7d59d741d36a06a89da07180f0efbecb662"
+    },
+    {
+      "path": "artifacts/models/iteration_02/coverage.csv",
+      "bytes": 1104,
+      "sha256": "791ef1cd3e3a3f08687df4e5f29f94784af0688573587a4b41e171d4baa73f27"
+    },
+    {
+      "path": "artifacts/models/iteration_02/cv_by_game.csv",
+      "bytes": 21986,
+      "sha256": "e62af8232d52581f9787fabc48aad902c92c696a45d723545dbadad7f67d65b2"
+    },
+    {
+      "path": "artifacts/models/iteration_02_mlp/coverage.csv",
+      "bytes": 1104,
+      "sha256": "791ef1cd3e3a3f08687df4e5f29f94784af0688573587a4b41e171d4baa73f27"
+    },
+    {
+      "path": "artifacts/models/iteration_02_mlp/cv_by_game.csv",
+      "bytes": 22054,
+      "sha256": "36e13abdbbb45f7c0569729b1fff0719ecc93f7a410f37ed950453a7a12b26b1"
+    },
+    {
+      "path": "artifacts/models/iteration_03/classifier.joblib",
+      "bytes": 42309,
+      "sha256": "f82632cc77e1476931e60c73bd4828c2fb6d4e4983fdfca1d73e76bd4ba9f80e"
+    },
+    {
+      "path": "artifacts/models/iteration_03/coverage.csv",
+      "bytes": 1104,
+      "sha256": "07817e239b3cd96d3e5c7e72f3f9d188a5d6629d4838a11e1c52bf4d5941ca99"
+    },
+    {
+      "path": "artifacts/models/iteration_03/cv_by_game.csv",
+      "bytes": 27602,
+      "sha256": "9eb47deec0b3ac46254084fff0853d16f359e679e339b4c0b1079d9edbff0a13"
+    },
+    {
+      "path": "artifacts/models/iteration_03_mlp/classifier.joblib",
+      "bytes": 1783934,
+      "sha256": "e608b48e1517b742f6b38a3bdbe6c3d19ad821cb5c1c34b00f12df0e01f55390"
+    },
+    {
+      "path": "artifacts/models/iteration_03_mlp/coverage.csv",
+      "bytes": 1104,
+      "sha256": "07817e239b3cd96d3e5c7e72f3f9d188a5d6629d4838a11e1c52bf4d5941ca99"
+    },
+    {
+      "path": "artifacts/models/iteration_03_mlp/cv_by_game.csv",
+      "bytes": 27824,
+      "sha256": "b745ec024922bf0346f3d02797d709b1fe18407142bae9430cf492d61a3650e8"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03/batch_config.json",
+      "bytes": 389,
+      "sha256": "6d43ed414b99e968be74c85bf2e6a3b20c1f2a764437a22a28e297a4fb2be2c9"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_civ6/batch_config.json",
+      "bytes": 579,
+      "sha256": "6fedd0bb645e60bb2c4120666562f74b8f0932f73b27273e815ede966b884cfa"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_mhw/batch_config.json",
+      "bytes": 556,
+      "sha256": "0e363e7f37f2f604f54b4f39bec6311860d2ff2e513c34d749466791beebae4b"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_mhw/centered_clip_cosine.csv",
+      "bytes": 1442,
+      "sha256": "f3141982e7fc7eea2af57822a0ca3de2217a9d9407bb28db3acf2235137501fc"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_mhw/inference_profiles.csv",
+      "bytes": 201234,
+      "sha256": "b29d5801fc310a7e94638053486fdcf3bba776e257cd437fd9c8f7e48b6ac349"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_mhw/logistic_cosine.csv",
+      "bytes": 1391,
+      "sha256": "be444f0440e368313d756691430102249e4e85eefa21d3fc2938aa0df84deeaf"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_mhw/raw_clip_cosine.csv",
+      "bytes": 1382,
+      "sha256": "a70cc4e2b1adb9b8fda514458a8ae40e6c8cc749231586ee71f5663cfca54d95"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_mhw/steam_visual_profiles.csv",
+      "bytes": 156144,
+      "sha256": "98148f40b094911680c5b62dd7bdb4f65b41c1d7fe8af860d5c7b0e95a414879"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_mhw/zero_shot_cosine.csv",
+      "bytes": 1381,
+      "sha256": "613fc081e2d15ab412e52a9b4ed130be6af5e98281cd4efbae10551321a2a375"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_portal/batch_config.json",
+      "bytes": 527,
+      "sha256": "7e7b2c044f3249ecd31906b0666bdbaf5fcb869d38067f7a635addbc94f2a40c"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_verified/batch_config.json",
+      "bytes": 527,
+      "sha256": "7e7b2c044f3249ecd31906b0666bdbaf5fcb869d38067f7a635addbc94f2a40c"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_verified/centered_clip_cosine.csv",
+      "bytes": 1090,
+      "sha256": "a2bfb4763648b80a590a0901f0da0edbd6e322d0a8cc2b9a98138b40119c22e9"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_verified/inference_profiles.csv",
+      "bytes": 178641,
+      "sha256": "09c1371c1b677c6718af9096e1448fba6095583817b8538a20a6cec437b073cd"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_verified/logistic_cosine.csv",
+      "bytes": 1064,
+      "sha256": "21bd0d509ee2a575177e5e20aee714262337455d0ebec8faf6d0c61cc5f50fc9"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_verified/raw_clip_cosine.csv",
+      "bytes": 1058,
+      "sha256": "9811a5f12c571a89f0c9a1b5ac2deeea1e9892d45fff967bf8f942b403972bf6"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_verified/steam_visual_profiles.csv",
+      "bytes": 133551,
+      "sha256": "f527e8d2cce48afd4958d0c5593c0462089482b3f59058483f893402053bdd8a"
+    },
+    {
+      "path": "artifacts/profiles/batch_iteration_03_verified/zero_shot_cosine.csv",
+      "bytes": 1070,
+      "sha256": "f15d5fcc59410bba641314981bec06db361d824e3bb36d816d071d65c38d1bd6"
+    },
+    {
+      "path": "artifacts/references/annotation_free_iteration_03/reference_mean.npy",
+      "bytes": 4224,
+      "sha256": "fbfcdb892528b27c88f7cc4f4bb0a020095de0608adadcb6c7237ad90808299c"
+    },
+    {
+      "path": "clip_backend.py",
+      "bytes": 573,
+      "sha256": "e70dfc142d0905d72ea5c1583ebee5d660be2b8fcd369fe54013e2b7e81c8b2d"
+    },
+    {
+      "path": "config/__init__.py",
+      "bytes": 43,
+      "sha256": "f361eaff00c40caf783c8ceea581a64a49777a9ca5d229b6f4f5a8466af9ae61"
+    },
+    {
+      "path": "config/artifact_index.json",
+      "bytes": 64572,
+      "sha256": "7a09baa36e5c3d35cb57057255216a1191a4fffc1a1d6045b83d3b75f2bd92bc"
+    },
+    {
+      "path": "config/games.csv",
+      "bytes": 8175,
+      "sha256": "33f2a4c9aea76ea7a9510d5e00b9e5971f43925af5361b41e852efda9c1777c6"
+    },
+    {
+      "path": "config/recording_manifest.py",
+      "bytes": 5515,
+      "sha256": "8d6770f98f6e6a068c1fc1f2fb0f75438e70d38d6cbf02ec120d3af4869902ef"
+    },
+    {
+      "path": "config/recordings.csv",
+      "bytes": 31243,
+      "sha256": "a319bf3a59cece592a60b85d4161b2bbc6e6cf5bdf5ae9b865e5faf3704fb90c"
+    },
+    {
+      "path": "config/sessions.csv",
+      "bytes": 6631,
+      "sha256": "9c1e54158e4e279a991ac21ef9d632369b10cfa45a5e5fea184cff54f23510e3"
+    },
+    {
+      "path": "config/shofo_batch08_sources.csv",
+      "bytes": 11067,
+      "sha256": "a724a9ad84a2fb3dd31c638b21510657e0e3b7ba61072c8c6935bf74225374cf"
+    },
+    {
+      "path": "config/workspace_paths.py",
+      "bytes": 2146,
+      "sha256": "50b6fd793d4605235beec22f9cf57e8884e95a2dddd21bd3147cabfee9870ced"
+    },
+    {
+      "path": "data_io.py",
+      "bytes": 558,
+      "sha256": "95829b19b56a1fd91257bff8b7a8a565195ee410245f9c13d9cefe9ac32ab3ed"
+    },
+    {
+      "path": "docs/ACQUISITION_BATCH06_SCREENING.md",
+      "bytes": 809,
+      "sha256": "c61ec0530a6f16d3fe3eb7116159adf54db5d6539a1764b733380fcc62dcebf8"
+    },
+    {
+      "path": "docs/CONSOLIDATED_PROFILE_EXPORT.md",
+      "bytes": 1199,
+      "sha256": "892068ccd070efff2b39466dd43682ead90af347feb84319435ba1fd30eeb48e"
+    },
+    {
+      "path": "docs/CONTINUE_RESEARCH.md",
+      "bytes": 4552,
+      "sha256": "8c4732fe5690489730e3cf2ef6b9893355f0aeebd18964db6571c32bd9daacf1"
+    },
+    {
+      "path": "docs/DATASET_SNAPSHOT_15.md",
+      "bytes": 570,
+      "sha256": "d26e48673473c8a45f5aded63c95d40d53279d90a25fc8dc1c2bbdfef72341c0"
+    },
+    {
+      "path": "docs/DISTRIBUTION.md",
+      "bytes": 3622,
+      "sha256": "7ebde2229f8279cefbb977bf2c0b3a0d5214da5a132e4092edc415ba27f31ec5"
+    },
+    {
+      "path": "docs/GAME_DIVERSITY_12_GAMES.md",
+      "bytes": 983,
+      "sha256": "f84a8b7be2e15183f320e382d0f490b128ad0c7a3127ae1ca691d014ac5e89e6"
+    },
+    {
+      "path": "docs/GAME_WEIGHTING_LOGO.md",
+      "bytes": 2871,
+      "sha256": "dd3bbc4b492ab1ed836a905facdc236e017246fe30649e2583f39dfca7ce981f"
+    },
+    {
+      "path": "docs/HIGH_BUDGET_01.md",
+      "bytes": 5705,
+      "sha256": "dfcee2bde5b269b5efed48f66c5b9920e39680c448321dc7ca670583ba864cb5"
+    },
+    {
+      "path": "docs/NESTED_GAME_CALIBRATION.md",
+      "bytes": 3596,
+      "sha256": "0106dcfea24d63d9424f87d697e98da1cf1d8db531af6f5c91e647a108ef9b55"
+    },
+    {
+      "path": "docs/NEW_RECORDING_PREPARATION.md",
+      "bytes": 1031,
+      "sha256": "24306553325657a140ce94081f75d55f25683263fd16d3a0853e083c39e40ede"
+    },
+    {
+      "path": "docs/NEXT_REPRESENTATIVE_AND_SNAPSHOT_COMPARISON.md",
+      "bytes": 1870,
+      "sha256": "049a11248cfdbaa9c338a550a7102937ddc3d164de09f21086b6c29a6101edc9"
+    },
+    {
+      "path": "docs/RECORDING_REVIEW.md",
+      "bytes": 989,
+      "sha256": "c231210161f3bf1825ba9366d6444467745eb6d7e2e752b7618c791d8a6a6702"
+    },
+    {
+      "path": "docs/REPRESENTATIVE_PROFILES_12GAME_A050.md",
+      "bytes": 1640,
+      "sha256": "820a584ee2a2e9a79184b4a3738c9912520e521a9f5595d908ed549404d5e7ff"
+    },
+    {
+      "path": "docs/REPRESENTATIVE_PROFILE_INVENTORY.md",
+      "bytes": 1379,
+      "sha256": "5e9211dd19e0d6baec593faed111932ddbf8aac54c9804bc7331638447f62582"
+    },
+    {
+      "path": "docs/SHOFO_BATCH08_REGISTRATION.md",
+      "bytes": 2853,
+      "sha256": "db74129c06feb552d389a24de9b9b1a1292199cfe88b9f2f91469596eca40fbd"
+    },
+    {
+      "path": "docs/SUPPLEMENTAL_CLIP_SUPPORT.md",
+      "bytes": 2382,
+      "sha256": "30f514c37978803523a06205848b9e079b15947b0c459a978bafe44b69681d49"
+    },
+    {
+      "path": "docs/SUPPLEMENTAL_SESSION_PREPARATION.md",
+      "bytes": 2174,
+      "sha256": "932f1f8590b790fd1ecf3654ac07bedcd15d2360737a8fffcfa796be460fe864"
+    },
+    {
+      "path": "evaluate.py",
+      "bytes": 561,
+      "sha256": "5f004a24b8a20b26c99104911c5bab550032b99e528ea3a1870851929b59bd5e"
+    },
+    {
+      "path": "experiments/__init__.py",
+      "bytes": 43,
+      "sha256": "f361eaff00c40caf783c8ceea581a64a49777a9ca5d229b6f4f5a8466af9ae61"
+    },
+    {
+      "path": "experiments/benchmark_feedback.py",
+      "bytes": 645,
+      "sha256": "cf0861b70b9698fe5f82e6e46305b12a7e0b9d2c3ed8ccb0bae1cb89343b033b"
+    },
+    {
+      "path": "experiments/benchmark_metadata_baselines.py",
+      "bytes": 675,
+      "sha256": "4d81e432b6da37fbd50aaab308e6f8cf3bbb5362632a629a098ecae1d5eb353a"
+    },
+    {
+      "path": "experiments/benchmark_missing_metadata.py",
+      "bytes": 669,
+      "sha256": "4fb2f6fc8a64cd6372fe22b557fed593822860825c47625f970545a4e3e4e1ae"
+    },
+    {
+      "path": "experiments/benchmark_missing_metadata_v2.py",
+      "bytes": 678,
+      "sha256": "89de91be26a50e490ec4b46ab7b684db010ed0c3d71c6b12308653c249952bf6"
+    },
+    {
+      "path": "experiments/benchmark_multi_interest.py",
+      "bytes": 663,
+      "sha256": "106857df73474c18648177b857e5a4f7269cc4e435f2101e847701678893a1d0"
+    },
+    {
+      "path": "experiments/benchmark_niche_calibration.py",
+      "bytes": 672,
+      "sha256": "90a28c4b1c7efb70eb1c97de7006ef187ed1ac8d88c844913032b874c9d3b3bc"
+    },
+    {
+      "path": "experiments/benchmark_niche_guardrails.py",
+      "bytes": 669,
+      "sha256": "42cb102e23e42b4d30c837f6b306df266493f015cbf46235ab431c9d731c7793"
+    },
+    {
+      "path": "experiments/benchmark_niche_ranking.py",
+      "bytes": 660,
+      "sha256": "4d2be6d05033e8dfd62c3a2d60b6984b4e6e14d420d274b7896d538e00a9250b"
+    },
+    {
+      "path": "experiments/calibrate_thresholds.py",
+      "bytes": 627,
+      "sha256": "709cdff64b947133a159d0a26dd55277daf4c40dcfcd5d70466df85bc754955e"
+    },
+    {
+      "path": "experiments/compare_annotation_budgets.py",
+      "bytes": 645,
+      "sha256": "dbf32fc064035904cd1c7eb4888d5f974937470f2e292989f6660fe687f0f426"
+    },
+    {
+      "path": "experiments/compare_annotation_free.py",
+      "bytes": 636,
+      "sha256": "344c93b588010acd65fb18f4f2be36b4bab3296167476f1d02a5c6fe8ea1cf4c"
+    },
+    {
+      "path": "experiments/compare_centered_embeddings.py",
+      "bytes": 648,
+      "sha256": "863178f6c85ff14a7cf7d174d4060bef80a74fdc0b2f5fee6bfc5a897708f67a"
+    },
+    {
+      "path": "experiments/compare_frame_budgets.py",
+      "bytes": 630,
+      "sha256": "26c81b2af92134d12e137cf38aec52d592be1fd92e4e67a74930a9d78355c61d"
+    },
+    {
+      "path": "experiments/compare_game_similarity.py",
+      "bytes": 636,
+      "sha256": "cb72ecdc467f14d5298746fd25d56e9a32725f8c2c813bc456e7bb4cc7bcaa50"
+    },
+    {
+      "path": "experiments/compare_metadata_fusion.py",
+      "bytes": 660,
+      "sha256": "19b9dba5ddc9b963585124b4e1f8a076988cf6210d1c4d5046cd956ef59da287"
+    },
+    {
+      "path": "experiments/compare_pooling_methods.py",
+      "bytes": 636,
+      "sha256": "3d8d96ea3b5bf98094cd7fc7e42461d9de6d882a97080a505f60d0977ee1a5d8"
+    },
+    {
+      "path": "experiments/compare_portal_screening.py",
+      "bytes": 639,
+      "sha256": "32e21dba8b3d09751b1cc0d1716f6564292e449b8b37a186f2f6301f67140c3a"
+    },
+    {
+      "path": "experiments/compare_similarity_stability.py",
+      "bytes": 651,
+      "sha256": "5567463506c0317e6856009aac661e6bd22b4228e6f5cc8f94d4fa852ce14895"
+    },
+    {
+      "path": "experiments/compare_training_game_diversity.py",
+      "bytes": 660,
+      "sha256": "88f4d8722f374b0299c6e163d15f785875b7cfe91ade506d848f2f88f5dd5092"
+    },
+    {
+      "path": "experiments/gameplay_workflow.py",
+      "bytes": 618,
+      "sha256": "6b606bfcff46ac02f8b7a5f8f89991fab7526c50287fa4ed3f2d0a0930837609"
+    },
+    {
+      "path": "experiments/process_gameplay_batch.py",
+      "bytes": 633,
+      "sha256": "7d39be8dee1668353ec45edfefa03234f6f987365a0d03f3cb9eda9a33d6da99"
+    },
+    {
+      "path": "experiments/recommendation/END_TO_END_METADATA01_README.md",
+      "bytes": 4055,
+      "sha256": "25eb2329368f2e46d8dbc75eb7c8fb2e22cc15af81a30dd9056b2240ea793047"
+    },
+    {
+      "path": "experiments/recommendation/__init__.py",
+      "bytes": 43,
+      "sha256": "f361eaff00c40caf783c8ceea581a64a49777a9ca5d229b6f4f5a8466af9ae61"
+    },
+    {
+      "path": "experiments/recommendation/benchmark_end_to_end01.py",
+      "bytes": 15489,
+      "sha256": "6090b144fed76528c0d9146435b26b94ade1e0066f9374fcb0c800ef992f3989"
+    },
+    {
+      "path": "experiments/recommendation/benchmark_feedback.py",
+      "bytes": 10072,
+      "sha256": "f19c048a21bf5d5f140188041fcfb88781567fe26c588c9cda17c96c4329f00d"
+    },
+    {
+      "path": "experiments/recommendation/benchmark_metadata_baselines.py",
+      "bytes": 11364,
+      "sha256": "3c4da6c19ce64d9d886db66d085d5635839e9bf5b77a4ba25ad7e437a7108e57"
+    },
+    {
+      "path": "experiments/recommendation/benchmark_missing_metadata.py",
+      "bytes": 12933,
+      "sha256": "1f5c6cd78d00f01e94a98794d1715041aef4ae0c46311ef070561f9797c598a5"
+    },
+    {
+      "path": "experiments/recommendation/benchmark_missing_metadata_v2.py",
+      "bytes": 13248,
+      "sha256": "489c2ab97d648e9897285585da341fa7e131be13f008acf88690f3139f6d1925"
+    },
+    {
+      "path": "experiments/recommendation/benchmark_multi_interest.py",
+      "bytes": 9834,
+      "sha256": "62ad746a4b24b2511fb258d621238185ab3124cb8d66a86c0798c6a34dd9841e"
+    },
+    {
+      "path": "experiments/recommendation/benchmark_niche_calibration.py",
+      "bytes": 10257,
+      "sha256": "15bb8f7c0c91e7a2107a3b531dfbcda023d6f5d60019997eb3ad3c3d6237a071"
+    },
+    {
+      "path": "experiments/recommendation/benchmark_niche_guardrails.py",
+      "bytes": 7606,
+      "sha256": "6b4f16ee69149d76892f34547cbb43efb625227676c8fee1b0aaf5684283e12b"
+    },
+    {
+      "path": "experiments/recommendation/benchmark_niche_ranking.py",
+      "bytes": 8410,
+      "sha256": "6e7f6873058d7b851e95086e04ee1239d1cb4e5acc37326e934a3d40a48316a2"
+    },
+    {
+      "path": "experiments/recommendation/compare_metadata_fusion.py",
+      "bytes": 10028,
+      "sha256": "58006e89b7f29b5304d6d8271edb9e551021e79dd73032a06a0bb18c2ba07f09"
+    },
+    {
+      "path": "experiments/recommendation/recommendation_benchmark.py",
+      "bytes": 8761,
+      "sha256": "830113e35ad7cf87fe75516f9113e4d7ae1e0c828bb593ad2cc3114d539b9df6"
+    },
+    {
+      "path": "experiments/recommendation/recommender_workflow.py",
+      "bytes": 8954,
+      "sha256": "2a84d76fb010f82c43ee761224d2dddfcbb3a141cddff7803306f96835573060"
+    },
+    {
+      "path": "experiments/recommendation/smoke_end_to_end_metadata01.py",
+      "bytes": 1947,
+      "sha256": "3eb9806d3fbae218de53f3d36c5985969619d955596f42bbbd318a1082c9425e"
+    },
+    {
+      "path": "experiments/recommendation/xavier_evaluate.py",
+      "bytes": 5703,
+      "sha256": "2c1fe3a9cf74b5287fd812c5ab008a6ac326a9df25def58a030dce9c888b53de"
+    },
+    {
+      "path": "experiments/recommendation_benchmark.py",
+      "bytes": 663,
+      "sha256": "ab9fe2e8f2824bf61e5539ff31402ca0577038555ca158bf00017601e150cafd"
+    },
+    {
+      "path": "experiments/recommender_workflow.py",
+      "bytes": 651,
+      "sha256": "ea149dcbdb412bf737ac3ef3a7bf27e6d982c7d2334e6b3ac83c85e7603aacac"
+    },
+    {
+      "path": "experiments/visual/__init__.py",
+      "bytes": 43,
+      "sha256": "f361eaff00c40caf783c8ceea581a64a49777a9ca5d229b6f4f5a8466af9ae61"
+    },
+    {
+      "path": "experiments/visual/architectures/clip_resnet_fusion01/README.md",
+      "bytes": 2849,
+      "sha256": "bc5eb801df6708225a94b96ceb89ba4050c666f83ded19f6df0638fe84234936"
+    },
+    {
+      "path": "experiments/visual/architectures/clip_resnet_fusion01/run.py",
+      "bytes": 10066,
+      "sha256": "62a03488e46ce51b80dbbeccfa86e2be0de8a07f072a1ecb008ebd6530c68625"
+    },
+    {
+      "path": "experiments/visual/architectures/clip_resnet_fusion01/smoke_test.py",
+      "bytes": 1786,
+      "sha256": "5d98973c6ffddb33489d450cd67856a895d0b1b615012e47e4708a35c4166bf4"
+    },
+    {
+      "path": "experiments/visual/architectures/clip_vit_b32_finetune01/README.md",
+      "bytes": 4523,
+      "sha256": "79b4bbf9d2e57a10f0c79231bc89a6af67240c1fcc4ce86821782189dcfc80a2"
+    },
+    {
+      "path": "experiments/visual/architectures/clip_vit_b32_finetune01/finetune.py",
+      "bytes": 20392,
+      "sha256": "2284875c5295f881e447f4f2b34ce9dc44cad673462d9742410bc1b3236339bc"
+    },
+    {
+      "path": "experiments/visual/architectures/clip_vit_b32_finetune01/smoke_cache.py",
+      "bytes": 1683,
+      "sha256": "53d15cf154bdf6d9681eb3ee87130f5308eff59cc6311e160678c92802cf5d6b"
+    },
+    {
+      "path": "experiments/visual/architectures/resnet18_finetune01/README.md",
+      "bytes": 3933,
+      "sha256": "68efafcc793e4b4373110150de7176cebe2309f292565074b12dad6eeb413948"
+    },
+    {
+      "path": "experiments/visual/architectures/resnet18_finetune01/finetune.py",
+      "bytes": 13217,
+      "sha256": "a3f3ec454c6d839cb2aebc79ff7466fcf5f951e1062e8e92d31d09ec48414f6d"
+    },
+    {
+      "path": "experiments/visual/architectures/resnet18_snapshot01/README.md",
+      "bytes": 5618,
+      "sha256": "3e71e1a47b0225d867074c3cccf37a655483a2ddba68fb63047da2ce8f9232dc"
+    },
+    {
+      "path": "experiments/visual/architectures/resnet18_snapshot01/dataset_adapter.py",
+      "bytes": 2408,
+      "sha256": "0ad7b4d9b4a0877a96bafd23df796bdb1eeb930be5bb68ebd94bb2fc33f6665f"
+    },
+    {
+      "path": "experiments/visual/architectures/resnet18_snapshot01/reference/config.json",
+      "bytes": 3853,
+      "sha256": "116582f876fec4adfd4b901d836da02d686647e538e1ccc2bf2e23ebf6b87dfd"
+    },
+    {
+      "path": "experiments/visual/architectures/resnet18_snapshot01/run.py",
+      "bytes": 22256,
+      "sha256": "fb16129149c5e43e4d2fb21b46a617482130ec120842f8aca8ceeaa9eff2e0f6"
+    },
+    {
+      "path": "experiments/visual/architectures/resnet18_snapshot01/schema.py",
+      "bytes": 10050,
+      "sha256": "ebe9d797eebb62037070d2c5653c02bf41ea934a0fbca247d0c2798156558ea0"
+    },
+    {
+      "path": "experiments/visual/architectures/resnet18_snapshot01/smoke_integration.py",
+      "bytes": 2571,
+      "sha256": "1c98244c20348e732d3d1d67c72126e915afc555b73e6c1501f346027db66665"
+    },
+    {
+      "path": "experiments/visual/calibrate_thresholds.py",
+      "bytes": 8374,
+      "sha256": "ec3b21ff166e9cd0d9ee24cbdd8e66526156c2978697bb52c7fb594fb9a08f83"
+    },
+    {
+      "path": "experiments/visual/compare_annotation_budgets.py",
+      "bytes": 7728,
+      "sha256": "552eb932347a13505ddbda84bb5836fb92ba8439a388084f8d06f135e5f32527"
+    },
+    {
+      "path": "experiments/visual/compare_annotation_free.py",
+      "bytes": 7692,
+      "sha256": "15013368d7f650613295d48b5a7d79c94294d4d4b233a9e95d70a2b179174e92"
+    },
+    {
+      "path": "experiments/visual/compare_centered_embeddings.py",
+      "bytes": 9959,
+      "sha256": "9974cf395c03806c2f96fffa5ad519d3e4dabbb45720e229a1c77be5f1c473cc"
+    },
+    {
+      "path": "experiments/visual/compare_frame_budgets.py",
+      "bytes": 6550,
+      "sha256": "fbc6265492b23106dbe7b9681d5cb01e32f48076361cb92d557dff0a1e5996fa"
+    },
+    {
+      "path": "experiments/visual/compare_game_similarity.py",
+      "bytes": 8530,
+      "sha256": "abf318189bbbcd3ac37ed8c60c203fa6f40bbd094e260284e644dd8cb9ebb876"
+    },
+    {
+      "path": "experiments/visual/compare_pooling_methods.py",
+      "bytes": 12665,
+      "sha256": "f34334e1041b0502ee0ff60e4ddb561dbaf477365e97da4321e8961db677f89a"
+    },
+    {
+      "path": "experiments/visual/compare_portal_screening.py",
+      "bytes": 7058,
+      "sha256": "ca381fa1dc3359c4dfab61aa67c6a80843616471c2b3376795a6f613bbb2e3b7"
+    },
+    {
+      "path": "experiments/visual/compare_similarity_stability.py",
+      "bytes": 8934,
+      "sha256": "d6ebc5eef6969581f2c22950f847b3ac43e427a62afea4d2a478b7dfe60bac5a"
+    },
+    {
+      "path": "experiments/visual/compare_snapshot12_15.py",
+      "bytes": 8138,
+      "sha256": "c4c132b7e28d5946d86f8e3320e123c28cc8058c95f7e904340d9a0a703dca7c"
+    },
+    {
+      "path": "experiments/visual/compare_training_game_diversity.py",
+      "bytes": 8792,
+      "sha256": "6242c364e3fc1316371fb3e6ba4d22b61dae1fd7ba11efdba3216f9da85bc62d"
+    },
+    {
+      "path": "experiments/visual/game_diversity_12_games.py",
+      "bytes": 19350,
+      "sha256": "0d98e5ce69326a120afbf1bc9ca08d3601db0ee00eb89bafb38a03c71da346de"
+    },
+    {
+      "path": "experiments/visual/game_weighting_logo.py",
+      "bytes": 15674,
+      "sha256": "60e72356c9463c0b302756a46b404c2baa295e02d3cb269f8c438bebe55bec2b"
+    },
+    {
+      "path": "experiments/visual/game_weighting_snapshot01.json",
+      "bytes": 3218,
+      "sha256": "64b6425690f1ee7d7f371dac18aa5d0f7b543e82a7e4b07dfeb6efd843c4b016"
+    },
+    {
+      "path": "experiments/visual/gameplay_workflow.py",
+      "bytes": 20417,
+      "sha256": "a6d19293199ddb22f639d959218d9bd128f0e8caadcaf73063f3183ddb93e472"
+    },
+    {
+      "path": "experiments/visual/high_budget_curve.py",
+      "bytes": 14457,
+      "sha256": "60ccc7e2fcdddb66b516da240b8310b3129aefc27145091e3effa856aa8585aa"
+    },
+    {
+      "path": "experiments/visual/nested_game_calibration.py",
+      "bytes": 14974,
+      "sha256": "1ed5909b65528a36ec253407dd43e7641711fc7cf02da1e7b3b3d453b35eb8e0"
+    },
+    {
+      "path": "experiments/visual/process_gameplay_batch.py",
+      "bytes": 12780,
+      "sha256": "216c2eee5469fbbda5d7150a2dc5ece5c578b031de8d7f00bfdb8838ecf61cab"
+    },
+    {
+      "path": "extract_features.py",
+      "bytes": 585,
+      "sha256": "176f7fbfbf4392dac836ef14670d29c3b65c1d753eddaaaf837218fec27e751d"
+    },
+    {
+      "path": "extract_frames.py",
+      "bytes": 579,
+      "sha256": "d810df9b147e607fd517c11996622797fe07cb692f178f14d842cf48f4b34fb1"
+    },
+    {
+      "path": "handoff/VALIDATION_STATUS_V03.md",
+      "bytes": 1996,
+      "sha256": "e7747923b093d4d13986fd2ba4716dea8a519e1c1ab70d0731be9d5ea83a98ea"
+    },
+    {
+      "path": "handoff/check_distribution.py",
+      "bytes": 2762,
+      "sha256": "7c688ac5cdb1523547b093ddff50cc4663a819f83e95be6df580528e8fc4b6ed"
+    },
+    {
+      "path": "handoff/compare_cached.py",
+      "bytes": 935,
+      "sha256": "8edcadd8e0e7010c4e639b5ff296ee3c9fb1a816c30c67844ffb460ca538a18e"
+    },
+    {
+      "path": "handoff/compare_metadata_evidence.py",
+      "bytes": 1335,
+      "sha256": "e055430828d445d0c456341731d18ada2022c0537a102b6a2e5ce072de32657e"
+    },
+    {
+      "path": "handoff/metadata_reproduction_exact_v03.json",
+      "bytes": 3218,
+      "sha256": "aff614a580cddd97129a7b5dd74e5f1cea346e768445d68e2341ed2327eb5961"
+    },
+    {
+      "path": "handoff/missing_historical_files_v02.csv",
+      "bytes": 36111,
+      "sha256": "6b3c3944417b7bfa9bcd8866c59f2e06cbf193fb88f3286fe59af5a8a9e24e59"
+    },
+    {
+      "path": "handoff/recovered_inputs_v02.json",
+      "bytes": 2081,
+      "sha256": "78f77ac0cc03a16abbc37ae294d31122bdb1a21946ba61dfe867210c4a5ecf23"
+    },
+    {
+      "path": "handoff/transfer_report.json",
+      "bytes": 48083,
+      "sha256": "b319eb8fefcd878beaf8f5833826c9a4d57d8326aa13f85e74c5e6544b6f20b3"
+    },
+    {
+      "path": "handoff/validate_cached_inputs.py",
+      "bytes": 3326,
+      "sha256": "8cb21220bca67c4c133bcc0d1bca55aa6b62d83eb6e7a1f4348e6561b1896ed5"
+    },
+    {
+      "path": "handoff/validate_recovered_v02.py",
+      "bytes": 462,
+      "sha256": "9a3a7eb66e9b33ea66005a31e79c7adb551ffd05a9a44b6d4ef69ac414f8f163"
+    },
+    {
+      "path": "merge_annotation_batch.py",
+      "bytes": 603,
+      "sha256": "716fa47c396b671c5645b357fd8f22f2e38b8e16d629d1a8af2f0fe3a21329fc"
+    },
+    {
+      "path": "migrate_annotations.py",
+      "bytes": 594,
+      "sha256": "69520972038c17314d68916c8eb3955b82f3c3a82d725ffdd4e9e875e72f9ea0"
+    },
+    {
+      "path": "pack_annotation_batches.py",
+      "bytes": 606,
+      "sha256": "cf863ae3f930fa975f6735ef7beff8e457bed856ce033fd1bfa73ccbfa9bcf54"
+    },
+    {
+      "path": "pipeline/__init__.py",
+      "bytes": 43,
+      "sha256": "f361eaff00c40caf783c8ceea581a64a49777a9ca5d229b6f4f5a8466af9ae61"
+    },
+    {
+      "path": "pipeline/aggregate.py",
+      "bytes": 3246,
+      "sha256": "9c1a851e9be93367ce7668098ef271a9f2206578ea9232b36b27fb83b3157248"
+    },
+    {
+      "path": "pipeline/annotation_batches.py",
+      "bytes": 7780,
+      "sha256": "360f6febe9eb47b82945a58fba266ad5e417ed0dfc07a05656fa4c9e4d774d99"
+    },
+    {
+      "path": "pipeline/annotation_template.py",
+      "bytes": 1379,
+      "sha256": "e4314bed2bd28af30a6f7de547d0c588f70861290e0b3ca5b9be2c00841e635c"
+    },
+    {
+      "path": "pipeline/clip_backend.py",
+      "bytes": 1420,
+      "sha256": "10ee168e82ac36521f1619d2c3747512f9f9885d989bd42711a816c810aa25a9"
+    },
+    {
+      "path": "pipeline/data_io.py",
+      "bytes": 4201,
+      "sha256": "805b3c891ade3ec45a6830933c282e42bda849a2b2febf78fc9d3e709cde36aa"
+    },
+    {
+      "path": "pipeline/evaluate.py",
+      "bytes": 2647,
+      "sha256": "19825c489f95f59e1c5ceb41dc8db39dc20ed468ee5589cb8551cddfb1acfb7b"
+    },
+    {
+      "path": "pipeline/extract_features.py",
+      "bytes": 1819,
+      "sha256": "0c8465a72de7a302d74501d05b4dd89f2fcb878d3b7d8c1cfd89121a292fa5ba"
+    },
+    {
+      "path": "pipeline/extract_frames.py",
+      "bytes": 4125,
+      "sha256": "b72d3ea6c9f90880b9333050b5af01eaa3e4006b9df92638c621a0838ef4571c"
+    },
+    {
+      "path": "pipeline/merge_annotation_batch.py",
+      "bytes": 2733,
+      "sha256": "20ab8085bc7ec532a1ac7a53bde06c66bac40c598ee5c4f93cce7b00abcb62f5"
+    },
+    {
+      "path": "pipeline/migrate_annotations.py",
+      "bytes": 4542,
+      "sha256": "06bd99f0d3838595bb91f77ee951da071c045c1ba18d3098a525bca7eea594eb"
+    },
+    {
+      "path": "pipeline/pack_annotation_batches.py",
+      "bytes": 10715,
+      "sha256": "6cc55d8c02fd89b8d6219d9c53d96e1bcb3bb6d804eddd768a164e9ba30dab22"
+    },
+    {
+      "path": "pipeline/predict.py",
+      "bytes": 1531,
+      "sha256": "9f0ef736fcb520e67384715f0c57b611cfd2a26ef591b6cef48c975468981e94"
+    },
+    {
+      "path": "pipeline/refresh_prompts.py",
+      "bytes": 899,
+      "sha256": "0ee488f9c3c1e89b9ef40575ef335123f6dd6f3ff85caae4eb6080e9872ff909"
+    },
+    {
+      "path": "pipeline/schema.py",
+      "bytes": 10050,
+      "sha256": "ebe9d797eebb62037070d2c5653c02bf41ea934a0fbca247d0c2798156558ea0"
+    },
+    {
+      "path": "pipeline/train_classifier.py",
+      "bytes": 5178,
+      "sha256": "4fcb29eafd5860c60cc5ac191b39239fd92105c13ad049f432612f16a7a8a2b1"
+    },
+    {
+      "path": "predict.py",
+      "bytes": 558,
+      "sha256": "fbce985ca67e4507f7f9f3fcea221dff73b9cac10fd3f392fc02f8d233b827c9"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 449,
+      "sha256": "412503e467d24d6d67aa5c080baeb874ef68ccf01349f33c5cb9dfe76b21f281"
+    },
+    {
+      "path": "recommender/__init__.py",
+      "bytes": 43,
+      "sha256": "f361eaff00c40caf783c8ceea581a64a49777a9ca5d229b6f4f5a8466af9ae61"
+    },
+    {
+      "path": "recommender/baselines/__init__.py",
+      "bytes": 43,
+      "sha256": "f361eaff00c40caf783c8ceea581a64a49777a9ca5d229b6f4f5a8466af9ae61"
+    },
+    {
+      "path": "recommender/baselines/xavier/__init__.py",
+      "bytes": 43,
+      "sha256": "f361eaff00c40caf783c8ceea581a64a49777a9ca5d229b6f4f5a8466af9ae61"
+    },
+    {
+      "path": "recommender/baselines/xavier/knn_model.py",
+      "bytes": 4077,
+      "sha256": "8fc708392a8f5bc793b6e3ea8f2a7534dbb802c87f9eccecb843542a6c14016b"
+    },
+    {
+      "path": "refresh_prompts.py",
+      "bytes": 582,
+      "sha256": "feb525916ecf64bb1c44f26a61d6162ac44200f21240fd7914254b82fbe58eaa"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 110,
+      "sha256": "f74689690bd30bf0442c860e853c3a3ddc8498b827a87f153046c94cee68e9a3"
+    },
+    {
+      "path": "schema.py",
+      "bytes": 555,
+      "sha256": "5dc3db485c8adc07295611e638be2074824de0761aeaecced3ec8a9ca5f09f4e"
+    },
+    {
+      "path": "self_test.py",
+      "bytes": 555,
+      "sha256": "95032e0f993443a73fd0eeefb810894beb7e42e1c36fd9c4a24391179f500f44"
+    },
+    {
+      "path": "test_experiment_update.py",
+      "bytes": 594,
+      "sha256": "1f30be419de1a0b86fba951a523dc0ef6ca2fa238a2859bf631672c507f2565f"
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 43,
+      "sha256": "f361eaff00c40caf783c8ceea581a64a49777a9ca5d229b6f4f5a8466af9ae61"
+    },
+    {
+      "path": "tests/self_test.py",
+      "bytes": 2868,
+      "sha256": "aaefd3e061c5ec01af170858c5332e4a25c11543869976113f65b88eefce6302"
+    },
+    {
+      "path": "tests/test_experiment_update.py",
+      "bytes": 4478,
+      "sha256": "f9935218c3766c660f650d215d1cf7366b42d286d06e146e7aca0efcabbee38c"
+    },
+    {
+      "path": "tools/export_consolidated_profiles.py",
+      "bytes": 10588,
+      "sha256": "c9ecfbe6fbc2d2aa3c8022e08be979cf672b7ed510a21282e06b1bb8850bdd29"
+    },
+    {
+      "path": "tools/export_screened_representative_profiles.py",
+      "bytes": 10872,
+      "sha256": "d000c262d7f02f96141453b1cd3c549441c7eb5bab8367bf811d1523d6d204d6"
+    },
+    {
+      "path": "tools/freeze_dataset_snapshot_15.py",
+      "bytes": 8074,
+      "sha256": "53c1f533fd37e449d7058f7773d648aaaa29800fdb54e1712f1e178788a006a5"
+    },
+    {
+      "path": "tools/representative_inventory.py",
+      "bytes": 10305,
+      "sha256": "1635a2b4aee5d78212019979e47557cf5c8ab66c09df4bd4f5905cf384f856a1"
+    },
+    {
+      "path": "train_classifier.py",
+      "bytes": 585,
+      "sha256": "747abc4e6b80ffd657fa674860761221118dd89803f9ab99e62cd8a542b47af5"
+    },
+    {
+      "path": "uv.lock",
+      "bytes": 90566,
+      "sha256": "6671ffed63dfeb358a782fb5d4d3a908afc9a2b39d0399ce5d364f565b27fc80"
+    },
+    {
+      "path": "workflow.py",
+      "bytes": 990,
+      "sha256": "c8f2ae5ff95fdada80db4e264a73f4fb900ba22244b934ea15b67a7323bfe6a3"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "source": {
+    "hashes": {
+      "annotations/doom_eternal.csv": "bc7ebe06d4d943af304a61775c57ac7b4ee74c850202a0f76a59883ce161c31d",
+      "annotations/fez.csv": "e5cd1a0bcadead001717db75833e98a6d4b79a5f0ecadfae9a59124521e33854",
+      "annotations/hollow_knight.csv": "d149d0134a552ae065f1cbb388b70d42f487b0db947724b2fa4967e19877ba13",
+      "annotations/junk_runner_64.csv": "4b845f98d4ef35fc13960b50516e99ddf6175561f5e4ae29d8c1433901e7898c",
+      "annotations/minecraft.csv": "80c6da8050de9442c7dd4cae4df0499df30c84b14e7de08e3dea5d1970c5b9ff",
+      "annotations/nightreign.csv": "68b8f243150aca3c4f787c49b078e42bb504f1995fa778ea60c38f70dbe5fb5e",
+      "annotations/stardew_valley.csv": "3d6ee6c7c6b9b47bb291503cc8a90473b99aab015be31da3f559304017f7dc91",
+      "annotations/supertux.csv": "2cc4946e19b8129fac141bfca4cb812b7cb02d6dc23ca74bfc4076ec82ac7bfd",
+      "annotations/terraria.csv": "f178305a971d6a223ca4e6028d70bb1b451f187de743e4fc0f8c30649e59e9f2",
+      "annotations/veloren.csv": "4dfcdd4c617f5f3dd2fde85204689504810d05c77e2ab56610fd3244cd7c64e1",
+      "annotations/xonotic.csv": "6f5ba3d187b7d84c0717ea98a7478fe4bfebaba9e5377066efc2d4bf66776b72",
+      "annotations/zero_ad.csv": "ebfd468bdfb64055a30dfd99488e4d62cfdb1123d40bb176d2560185c532f57c",
+      "features/doom_eternal.npz": "b16ff0d81b2f811f08787c1def64ff2e75d52a9cece95773a83db5bba1f219ad",
+      "features/fez.npz": "91bc4e96cc6d4584f9ad78b7a349d5c98a3bc7bebbd2040431b9208020ae08a3",
+      "features/hollow_knight.npz": "7c74a5fff84a912dc86e173cb8bbc6afa4af8f1e0721753249ff5d5bdd85bb78",
+      "features/junk_runner_64.npz": "8d21b49a1db692f7bddbd4901b8541fd1f7cfcf913cdf48e185b7f07c0667f16",
+      "features/minecraft.npz": "558f013473f8436f7b326e932d1488c1171356b762501ae5c347fa465d3097b6",
+      "features/nightreign.npz": "e34de8a2d928a92c05f94a9348782b98fdf6bc61f6c0ea6b57eb2fddf030f7d9",
+      "features/stardew_valley.npz": "206e84d4ce48b2fcc7ff309e6715ee7ea90782bfe29df7a12bd9a34298fd3093",
+      "features/supertux.npz": "80feaf9287bd439f390634d84cc0ce24dbd2df8433bb2fe57290f1216b82d9e8",
+      "features/terraria.npz": "89c2d6a2eac9e3e14921e8729d3a1e8978b357fcfd3f914e37455f021f3fd045",
+      "features/veloren.npz": "a651378870989fcc4efcb2c09f1c427471377172f08aba2c1f47269f5777e5a1",
+      "features/xonotic.npz": "91f677a6c14dfc0298e984f74ca78a22e0d1b856316a1adb112f91f27eb4d44f",
+      "features/zero_ad.npz": "724f58a65e3f6aaf8ed131c7017faaad95fa68c70da38ca3351e9f90c0d00b32",
+      "artifacts/models/iteration_03/classifier.joblib": "f82632cc77e1476931e60c73bd4828c2fb6d4e4983fdfca1d73e76bd4ba9f80e",
+      "artifacts/models/iteration_03_mlp/classifier.joblib": "e608b48e1517b742f6b38a3bdbe6c3d19ad821cb5c1c34b00f12df0e01f55390",
+      "artifacts/references/annotation_free_iteration_03/reference_mean.npy": "fbfcdb892528b27c88f7cc4f4bb0a020095de0608adadcb6c7237ad90808299c"
+    },
+    "counts": {
+      "doom_eternal": 1958,
+      "hollow_knight": 99,
+      "minecraft": 334,
+      "nightreign": 65,
+      "stardew_valley": 1051,
+      "terraria": 72,
+      "supertux": 40,
+      "veloren": 40,
+      "junk_runner_64": 38,
+      "zero_ad": 19,
+      "xonotic": 39,
+      "fez": 35
+    },
+    "encoder": "openai/clip-vit-base-patch32",
+    "schema_id": "a00b36842d731a310dd81eb9c8ee30b96f260d34bb63578f24fdda4b560fb1bb"
+  },
+  "source_membership_sha256": "6370a11efdd740cc2b04478c7e4e643f15eea40bdb48631b3c61a067128fce52",
+  "membership_sha256": "06825df423cb98351cd61e114ed650d49226fe55ad1860ab9c2a4e0b38dbf9a5",
+  "image_manifest_sha256": "300b38e325935323a41de83668e9819601511f7c3ac059d4b6b8d04414e38f6f",
+  "image_policy": "Original images stay under project samples; validated against historical hashes or batch receipts; verify before use."
+}

@@ -1,0 +1,194 @@
+{
+  "snapshot_id": "dataset_snapshot_15_games_01",
+  "parent_snapshot": "artifacts/experiments/visual/dataset_snapshot_12_games_01",
+  "parent_snapshot_sha256": "36524a16a52ae5d17561c4f4ebb8840f1a12885f0d130657b5d79fd795e13b2e",
+  "source_report_sha256": "3260966add6a93df076cba443193d7df1af30242c0220c190fca6e0595a80eb7",
+  "encoder": "openai/clip-vit-base-patch32",
+  "schema_id": "a00b36842d731a310dd81eb9c8ee30b96f260d34bb63578f24fdda4b560fb1bb",
+  "counts": {
+    "age_of_empires_iv": 58,
+    "doom_eternal": 1958,
+    "fez": 35,
+    "hollow_knight": 99,
+    "junk_runner_64": 38,
+    "minecraft": 334,
+    "nightreign": 65,
+    "red_eclipse": 24,
+    "stardew_valley": 1051,
+    "supertux": 40,
+    "terraria": 72,
+    "the_witcher_3": 22,
+    "veloren": 40,
+    "xonotic": 39,
+    "zero_ad": 53
+  },
+  "frames": 3928,
+  "sessions": 16,
+  "membership_sha256": "b3cb6a10d4c7528f3110fb951b0c024b8788fbdf00ae3b0c58f607963d804058",
+  "image_manifest_sha256": "46fe5b48f3744d94a3d7c290c101b9396aa0fb2a4cc385122a903e4874057cff",
+  "session_inputs": [
+    {
+      "game_id": "doom_eternal",
+      "session_id": "run01",
+      "annotation_path": "annotations/doom_eternal.csv",
+      "feature_path": "features/doom_eternal.npz",
+      "source": "parent_snapshot"
+    },
+    {
+      "game_id": "fez",
+      "session_id": "run01",
+      "annotation_path": "annotations/fez.csv",
+      "feature_path": "features/fez.npz",
+      "source": "parent_snapshot"
+    },
+    {
+      "game_id": "hollow_knight",
+      "session_id": "run01",
+      "annotation_path": "annotations/hollow_knight.csv",
+      "feature_path": "features/hollow_knight.npz",
+      "source": "parent_snapshot"
+    },
+    {
+      "game_id": "junk_runner_64",
+      "session_id": "run01",
+      "annotation_path": "annotations/junk_runner_64.csv",
+      "feature_path": "features/junk_runner_64.npz",
+      "source": "parent_snapshot"
+    },
+    {
+      "game_id": "minecraft",
+      "session_id": "run01",
+      "annotation_path": "annotations/minecraft.csv",
+      "feature_path": "features/minecraft.npz",
+      "source": "parent_snapshot"
+    },
+    {
+      "game_id": "nightreign",
+      "session_id": "run01",
+      "annotation_path": "annotations/nightreign.csv",
+      "feature_path": "features/nightreign.npz",
+      "source": "parent_snapshot"
+    },
+    {
+      "game_id": "stardew_valley",
+      "session_id": "run01",
+      "annotation_path": "annotations/stardew_valley.csv",
+      "feature_path": "features/stardew_valley.npz",
+      "source": "parent_snapshot"
+    },
+    {
+      "game_id": "supertux",
+      "session_id": "run01",
+      "annotation_path": "annotations/supertux.csv",
+      "feature_path": "features/supertux.npz",
+      "source": "parent_snapshot"
+    },
+    {
+      "game_id": "terraria",
+      "session_id": "run01",
+      "annotation_path": "annotations/terraria.csv",
+      "feature_path": "features/terraria.npz",
+      "source": "parent_snapshot"
+    },
+    {
+      "game_id": "veloren",
+      "session_id": "run01",
+      "annotation_path": "annotations/veloren.csv",
+      "feature_path": "features/veloren.npz",
+      "source": "parent_snapshot"
+    },
+    {
+      "game_id": "xonotic",
+      "session_id": "run01",
+      "annotation_path": "annotations/xonotic.csv",
+      "feature_path": "features/xonotic.npz",
+      "source": "parent_snapshot"
+    },
+    {
+      "game_id": "zero_ad",
+      "session_id": "run01",
+      "annotation_path": "annotations/zero_ad.csv",
+      "feature_path": "features/zero_ad.npz",
+      "source": "parent_snapshot"
+    },
+    {
+      "game_id": "age_of_empires_iv",
+      "session_id": "run01",
+      "annotation_path": "annotations/age_of_empires_iv_run01_full.csv",
+      "feature_path": "features/age_of_empires_iv_run01_full.npz",
+      "cache_receipt": "cache_receipts/age_of_empires_iv_run01_full.json",
+      "source": "supplemental_session"
+    },
+    {
+      "game_id": "zero_ad",
+      "session_id": "run02",
+      "annotation_path": "annotations/zero_ad_run02_full.csv",
+      "feature_path": "features/zero_ad_run02_full.npz",
+      "cache_receipt": "cache_receipts/zero_ad_run02_full.json",
+      "source": "supplemental_session"
+    },
+    {
+      "game_id": "the_witcher_3",
+      "session_id": "run01",
+      "annotation_path": "annotations/the_witcher_3_run01_full.csv",
+      "feature_path": "features/the_witcher_3_run01_full.npz",
+      "cache_receipt": "cache_receipts/the_witcher_3_run01_full.json",
+      "source": "supplemental_session"
+    },
+    {
+      "game_id": "red_eclipse",
+      "session_id": "run01",
+      "annotation_path": "annotations/red_eclipse_run01_full.csv",
+      "feature_path": "features/red_eclipse_run01_full.npz",
+      "cache_receipt": "cache_receipts/red_eclipse_run01_full.json",
+      "source": "supplemental_session"
+    }
+  ],
+  "hashes": {
+    "development_frames.csv": "b3cb6a10d4c7528f3110fb951b0c024b8788fbdf00ae3b0c58f607963d804058",
+    "image_manifest.csv": "46fe5b48f3744d94a3d7c290c101b9396aa0fb2a4cc385122a903e4874057cff",
+    "README.md": "040cba4607601fa659a01a5cda9883dfd76719f95be3d7ddde080aed90c83c72",
+    "annotations/age_of_empires_iv_run01_full.csv": "7a7be769e464e61f2abec0ea469f8435ecb1e3fba4c1e5d05cb5bbb943e579d4",
+    "annotations/doom_eternal.csv": "bc7ebe06d4d943af304a61775c57ac7b4ee74c850202a0f76a59883ce161c31d",
+    "annotations/fez.csv": "e5cd1a0bcadead001717db75833e98a6d4b79a5f0ecadfae9a59124521e33854",
+    "annotations/hollow_knight.csv": "d149d0134a552ae065f1cbb388b70d42f487b0db947724b2fa4967e19877ba13",
+    "annotations/junk_runner_64.csv": "4b845f98d4ef35fc13960b50516e99ddf6175561f5e4ae29d8c1433901e7898c",
+    "annotations/minecraft.csv": "80c6da8050de9442c7dd4cae4df0499df30c84b14e7de08e3dea5d1970c5b9ff",
+    "annotations/nightreign.csv": "68b8f243150aca3c4f787c49b078e42bb504f1995fa778ea60c38f70dbe5fb5e",
+    "annotations/red_eclipse_run01_full.csv": "ae6f4217817a1532bc6ec32c02483f01590ef96b4b894d800a61afc03bcb6516",
+    "annotations/stardew_valley.csv": "3d6ee6c7c6b9b47bb291503cc8a90473b99aab015be31da3f559304017f7dc91",
+    "annotations/supertux.csv": "2cc4946e19b8129fac141bfca4cb812b7cb02d6dc23ca74bfc4076ec82ac7bfd",
+    "annotations/terraria.csv": "f178305a971d6a223ca4e6028d70bb1b451f187de743e4fc0f8c30649e59e9f2",
+    "annotations/the_witcher_3_run01_full.csv": "bbb71f6746ac83709c3ff7f527c5c54d0d86a260ae92758c10f64e63f2dc7f4c",
+    "annotations/veloren.csv": "4dfcdd4c617f5f3dd2fde85204689504810d05c77e2ab56610fd3244cd7c64e1",
+    "annotations/xonotic.csv": "6f5ba3d187b7d84c0717ea98a7478fe4bfebaba9e5377066efc2d4bf66776b72",
+    "annotations/zero_ad.csv": "ebfd468bdfb64055a30dfd99488e4d62cfdb1123d40bb176d2560185c532f57c",
+    "annotations/zero_ad_run02_full.csv": "f85a71e78441cceb516a9ce1d2306af8ad001e05c518861e5ca3b7daf7ee0414",
+    "cache_receipts/age_of_empires_iv_run01_full.json": "1d122fc2b8483f8fcd60123e32bdaa794b3492e20363499a7f00bac65c5ce015",
+    "cache_receipts/red_eclipse_run01_full.json": "e853d9d470e640e2431a2026de5d4da3e7b30228a96b4d9da446c9b06aea72b3",
+    "cache_receipts/the_witcher_3_run01_full.json": "5fded599430995f71a47bd03f0a91b7df5804a0bc9fa4456a4af5d81c4565d02",
+    "cache_receipts/zero_ad_run02_full.json": "f716c32b7488bd71f602daeaf5b574652c5deacdd1413091df1d9974dd02ed26",
+    "features/age_of_empires_iv_run01_full.npz": "b2bcee0d933c1b2772d230ddfe1530defa7557bfcdc89321537c3e8bcc9d68cc",
+    "features/doom_eternal.npz": "b16ff0d81b2f811f08787c1def64ff2e75d52a9cece95773a83db5bba1f219ad",
+    "features/fez.npz": "91bc4e96cc6d4584f9ad78b7a349d5c98a3bc7bebbd2040431b9208020ae08a3",
+    "features/hollow_knight.npz": "7c74a5fff84a912dc86e173cb8bbc6afa4af8f1e0721753249ff5d5bdd85bb78",
+    "features/junk_runner_64.npz": "8d21b49a1db692f7bddbd4901b8541fd1f7cfcf913cdf48e185b7f07c0667f16",
+    "features/minecraft.npz": "558f013473f8436f7b326e932d1488c1171356b762501ae5c347fa465d3097b6",
+    "features/nightreign.npz": "e34de8a2d928a92c05f94a9348782b98fdf6bc61f6c0ea6b57eb2fddf030f7d9",
+    "features/red_eclipse_run01_full.npz": "058b47fbed92dd9556340fadc648d187962399b8edf07f7eb242880a296630f8",
+    "features/stardew_valley.npz": "206e84d4ce48b2fcc7ff309e6715ee7ea90782bfe29df7a12bd9a34298fd3093",
+    "features/supertux.npz": "80feaf9287bd439f390634d84cc0ce24dbd2df8433bb2fe57290f1216b82d9e8",
+    "features/terraria.npz": "89c2d6a2eac9e3e14921e8729d3a1e8978b357fcfd3f914e37455f021f3fd045",
+    "features/the_witcher_3_run01_full.npz": "47ff3efe23791ef42fc2920be6cb57b58879820deb05a276c5f9dd91182c1a14",
+    "features/veloren.npz": "a651378870989fcc4efcb2c09f1c427471377172f08aba2c1f47269f5777e5a1",
+    "features/xonotic.npz": "91f677a6c14dfc0298e984f74ca78a22e0d1b856316a1adb112f91f27eb4d44f",
+    "features/zero_ad.npz": "724f58a65e3f6aaf8ed131c7017faaad95fa68c70da38ca3351e9f90c0d00b32",
+    "features/zero_ad_run02_full.npz": "593f47c1111dfb25e1f2c219678a63556de9749b80fc8dbed6deba6a3bce0138",
+    "support/class_support_by_game_session.csv": "db957751f2df79abc3cf1b34d45e05bead7aae7909d8b3d9c68728656409ec53",
+    "support/class_support_by_logo_fold.csv": "b81f88edf00ef8b2209c89fb55ef645ec56921778a3e1e4d23d1e0d8ec5b1c72",
+    "support/class_support_summary.csv": "e8ddb437c683eeb8ed72ef7722c8463282f4dc086ea9b27587a692cb170a422e",
+    "support/report.json": "3260966add6a93df076cba443193d7df1af30242c0220c190fca6e0595a80eb7"
+  },
+  "grouping": "game_id",
+  "representative_profile_eligible": false
+}

@@ -1,0 +1,56 @@
+{
+  "catalog_sha256": "5bdb73de3e246b7b2b827241ca454ca3df9f95676e1c56d1ecf3250fe1123bb7",
+  "profiles_sha256": "e6e9271bd78690bced1669c10f1ca13e708f9a24470fa2423d9e56d0ac28abfd",
+  "k": 5,
+  "targets": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "configs": [
+    [
+      "weighted",
+      0
+    ],
+    [
+      "weighted",
+      0.15
+    ],
+    [
+      "weighted",
+      0.35
+    ],
+    [
+      "weighted",
+      0.5
+    ],
+    [
+      "weighted",
+      0.75
+    ],
+    [
+      "constrained",
+      0.35
+    ],
+    [
+      "constrained",
+      0.5
+    ],
+    [
+      "diversified",
+      0.0
+    ],
+    [
+      "diversified",
+      0.35
+    ]
+  ],
+  "representations": [
+    "combined_original_tfidf",
+    "tags_uniform",
+    "tags_sqrt_idf"
+  ],
+  "candidate_pool": 200,
+  "constrained_pool_unique_titles": 20,
+  "limitations": "Synthetic hidden-tag relevance; review counts and niche score are catalog proxies, not actual exposure. Excludes favorite titles, no dislikes, fixed ID tie break differs from upstream numpy argsort. Weighted mode reproduces backend formula, not full API. Diversified mode uses max-sim candidate pool and greedy marginal coverage. Macro by interest triple; no independent human evaluation."
+}

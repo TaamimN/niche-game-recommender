@@ -1,0 +1,17 @@
+{
+  "classifier_sha256": "f82632cc77e1476931e60c73bd4828c2fb6d4e4983fdfca1d73e76bd4ba9f80e",
+  "reference_sha256": "fbfcdb892528b27c88f7cc4f4bb0a020095de0608adadcb6c7237ad90808299c",
+  "model": "openai/clip-vit-base-patch32",
+  "schema_id": "a00b36842d731a310dd81eb9c8ee30b96f260d34bb63578f24fdda4b560fb1bb",
+  "selected_games": [
+    "doom_eternal",
+    "hollow_knight",
+    "minecraft",
+    "nightreign",
+    "portal_2",
+    "stardew_valley",
+    "terraria"
+  ],
+  "target_frames": 150,
+  "min_interval": 10
+}

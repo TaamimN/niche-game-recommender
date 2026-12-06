@@ -1,0 +1,41 @@
+{
+  "catalog_sha256": "bbe4dc5e19e217544b379f0abfcb996c0ed1c02fcf1ea8ec72801628148080a8",
+  "profiles_sha256": "e6e9271bd78690bced1669c10f1ca13e708f9a24470fa2423d9e56d0ac28abfd",
+  "n_profiles": 180,
+  "n_games": 1621,
+  "k": 5,
+  "rounds": 3,
+  "seed": 42,
+  "targets": [
+    0.5,
+    1.0
+  ],
+  "policies": [
+    [
+      "exclude_only",
+      0.0
+    ],
+    [
+      "max_penalty",
+      0.15
+    ],
+    [
+      "max_penalty",
+      0.35
+    ],
+    [
+      "contrastive",
+      0.35
+    ]
+  ],
+  "scenarios": [
+    "skip_only",
+    "oracle_dislike",
+    "noisy_dislike"
+  ],
+  "niche_weight": 0.15,
+  "representation": "tags_sqrt_idf",
+  "candidate_pool": 200,
+  "noise_probability": 0.25,
+  "limitations": "Exploratory synthetic tag relevance; oracle dislikes intentionally unrealistically informative; noisy dislikes can include proxy-relevant games. No positive feedback update. All displayed titles excluded from future rounds regardless of feedback. Closed-loop trajectories differ after round one. No independent users or real-world feedback. Fixed initial favorites and development profiles; no production changes."
+}

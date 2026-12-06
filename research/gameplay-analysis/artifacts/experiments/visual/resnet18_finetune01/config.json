@@ -1,0 +1,20 @@
+{
+  "baseline_code_sha256": "fb16129149c5e43e4d2fb21b46a617482130ec120842f8aca8ceeaa9eff2e0f6",
+  "batch": 16,
+  "epochs": 3,
+  "folds": [
+    "minecraft",
+    "doom_eternal"
+  ],
+  "head_lr": 0.001,
+  "pilot_code_sha256": "a3f3ec454c6d839cb2aebc79ff7466fcf5f951e1062e8e92d31d09ec48414f6d",
+  "protocol": "fixed epoch paired development pilot; no historical predictions; frozen BN running stats; no augmentation",
+  "seed": 42,
+  "snapshot_manifest_sha256": "b9c9d25c4ae96d146999ae2510a609357bc7fc09292feabe51c2f5fd943a3190",
+  "tail_lr": 1e-05,
+  "threads": 2,
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "weight_decay": 0.0001,
+  "weights": "IMAGENET1K_V1"
+}

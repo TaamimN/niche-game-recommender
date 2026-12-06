@@ -1,0 +1,61 @@
+game_id,session_id,frame_id,timestamp_s,include,review_status,camera_first_person,camera_third_person_3d,camera_side_view,camera_overhead,style_pixel_art,style_realistic_3d,style_stylized_nonpixel,combat_present,noncombat_traversal,construction_activity,resource_gathering_activity,vehicle_operation,tactical_command_interface,dialogue_interaction,close_range_attack,ranged_projectile_attack,boss_or_elite_encounter,supernatural_visual_effects,environment_outdoor,environment_enclosed,large_map_interface,inventory_management_interface,party_or_teammate_evidence,notes
+veloren,run01,frame_00000.jpg,0,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00004.jpg,4,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00008.jpg,8,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft).
+veloren,run01,frame_00012.jpg,12,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Visible NPC speech bubble.
+veloren,run01,frame_00016.jpg,16,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00020.jpg,20,1,provisional,0,1,0,0,1,0,0,,,0,0,0,0,,0,0,0,0,1,0,0,0,0,"Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Talk/trade prompt or trade request, conversation unclear. Damage number or nearby NPC interaction; no clear fight."
+veloren,run01,frame_00024.jpg,24,1,provisional,0,1,0,0,1,0,0,,,0,0,0,0,0,,,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Red low-health/damage vignette; no clear hostile action.
+veloren,run01,frame_00028.jpg,28,1,provisional,0,1,0,0,1,0,0,,0,0,0,0,0,0,,,0,0,1,0,0,1,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Red low-health/damage vignette; no clear hostile action.
+veloren,run01,frame_00032.jpg,32,1,provisional,0,1,0,0,1,0,0,,0,0,0,0,0,0,,,0,0,1,0,0,1,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Red low-health/damage vignette; no clear hostile action.
+veloren,run01,frame_00036.jpg,36,1,provisional,0,1,0,0,1,0,0,,0,0,0,0,0,0,,,0,0,1,0,0,1,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Red low-health/damage vignette; no clear hostile action.
+veloren,run01,frame_00040.jpg,40,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00044.jpg,44,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00048.jpg,48,1,provisional,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft).
+veloren,run01,frame_00052.jpg,52,1,provisional,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft).
+veloren,run01,frame_00056.jpg,56,1,provisional,0,1,0,0,1,0,0,,,0,0,0,0,0,,0,0,,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Bright effect and numbers; healing/attack uncertain.
+veloren,run01,frame_00060.jpg,60,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00064.jpg,64,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00068.jpg,68,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,,0,0,0,0,0,1,0,0,0,"Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Talk/trade prompt or trade request, conversation unclear."
+veloren,run01,frame_00072.jpg,72,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00076.jpg,76,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,,0,0,0,0,1,0,0,0,0,"Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Talk/trade prompt or trade request, conversation unclear."
+veloren,run01,frame_00080.jpg,80,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft).
+veloren,run01,frame_00084.jpg,84,1,provisional,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Apparent running/jumping pose.
+veloren,run01,frame_00088.jpg,88,1,provisional,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Apparent running/jumping pose.
+veloren,run01,frame_00092.jpg,92,1,provisional,0,,0,,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Apparent running/jumping pose. Steep elevated following camera; overhead boundary unclear.
+veloren,run01,frame_00096.jpg,96,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Visible NPC speech bubble.
+veloren,run01,frame_00100.jpg,100,1,provisional,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Apparent running/jumping pose.
+veloren,run01,frame_00104.jpg,104,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00108.jpg,108,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft).
+veloren,run01,frame_00112.jpg,112,1,provisional,0,1,0,0,1,0,0,0,1,0,,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Apparent running/jumping pose. Pickup text alone does not establish extraction.
+veloren,run01,frame_00116.jpg,116,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00120.jpg,120,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00124.jpg,124,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Visible NPC speech bubble.
+veloren,run01,frame_00128.jpg,128,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00132.jpg,132,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft).
+veloren,run01,frame_00136.jpg,136,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00140.jpg,140,1,provisional,0,,0,,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Steep elevated following camera; overhead boundary unclear.
+veloren,run01,frame_00144.jpg,144,1,provisional,0,1,0,0,1,0,0,,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Damage number or nearby NPC interaction; no clear fight.
+veloren,run01,frame_00148.jpg,148,1,provisional,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft).
+veloren,run01,frame_00152.jpg,152,1,provisional,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Apparent running/jumping pose.
+veloren,run01,frame_00156.jpg,156,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00160.jpg,160,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft).
+veloren,run01,frame_00164.jpg,164,1,provisional,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Apparent running/jumping pose.
+veloren,run01,frame_00168.jpg,168,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00172.jpg,172,1,provisional,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Apparent running/jumping pose.
+veloren,run01,frame_00176.jpg,176,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft).
+veloren,run01,frame_00180.jpg,180,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft).
+veloren,run01,frame_00184.jpg,184,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00188.jpg,188,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft).
+veloren,run01,frame_00192.jpg,192,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft).
+veloren,run01,frame_00196.jpg,196,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00200.jpg,200,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00204.jpg,204,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,,0,0,0,0,1,0,0,0,0,"Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Talk/trade prompt or trade request, conversation unclear."
+veloren,run01,frame_00208.jpg,208,1,provisional,,,,,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Close view of another named character; controlled viewpoint unclear.
+veloren,run01,frame_00212.jpg,212,1,provisional,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Apparent running/jumping pose.
+veloren,run01,frame_00216.jpg,216,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00220.jpg,220,1,provisional,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Apparent running/jumping pose.
+veloren,run01,frame_00224.jpg,224,1,provisional,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,,,0,1,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Open-sided roofed area.
+veloren,run01,frame_00228.jpg,228,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,,,,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Open-sided roofed area. Fire/particles at workstation; magical nature uncertain.
+veloren,run01,frame_00232.jpg,232,1,unreviewed,,,,,,,,,,,,,,,,,,,,,,,,
+veloren,run01,frame_00236.jpg,236,1,provisional,0,1,0,0,1,0,0,0,,0,0,0,0,0,0,0,0,,,,0,0,0,Deliberate voxel/pixel-textured rendering (same convention as Minecraft). Open-sided roofed area. Fire/particles at workstation; magical nature uncertain.

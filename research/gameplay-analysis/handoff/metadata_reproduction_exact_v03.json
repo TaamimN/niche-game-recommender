@@ -1,0 +1,103 @@
+{
+  "scope": "Selected metadata benchmark summaries and configuration/profile artifacts only",
+  "input_archive": "lodestone_metadata_reproduction_evidence_v02_20261205_205533_141.zip",
+  "results": {
+    "metadata_baseline_01": {
+      "rows": 6,
+      "metric_columns": 6,
+      "max_absolute_difference": 0.0,
+      "exact_numeric": true,
+      "byte_identical": true,
+      "keys": [
+        "method"
+      ],
+      "per_metric_max": {
+        "n_families": 0.0,
+        "auc": 0.0,
+        "average_precision": 0.0,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "ndcg_at_k": 0.0
+      }
+    },
+    "multi_interest_01": {
+      "rows": 15,
+      "metric_columns": 6,
+      "max_absolute_difference": 0.0,
+      "exact_numeric": true,
+      "byte_identical": true,
+      "keys": [
+        "representation",
+        "method"
+      ],
+      "per_metric_max": {
+        "precision_at_k": 0.0,
+        "ndcg_at_k": 0.0,
+        "interest_coverage": 0.0,
+        "all_interests_hit": 0.0,
+        "min_interest_hits": 0.0,
+        "mean_interest_recall": 0.0
+      }
+    },
+    "feedback_01": {
+      "rows": 24,
+      "metric_columns": 10,
+      "max_absolute_difference": 0.0,
+      "exact_numeric": true,
+      "byte_identical": true,
+      "keys": [
+        "target",
+        "scenario",
+        "policy",
+        "penalty_weight"
+      ],
+      "per_metric_max": {
+        "later_precision": 0.0,
+        "later_ndcg": 0.0,
+        "later_interest_coverage": 0.0,
+        "later_target_error": 0.0,
+        "later_median_reviews": 0.0,
+        "total_relevant": 0.0,
+        "total_unique_titles": 0.0,
+        "final_interest_coverage": 0.0,
+        "total_dislikes": 0.0,
+        "proxy_relevant_disliked": 0.0
+      }
+    }
+  },
+  "artifacts": {
+    "metadata_baseline_01/summary.csv": {
+      "sha256": "8bbcb619ce1fd5ac6d0152e21b5c6a829184ecbc96b608e6c92853110960f6f7",
+      "bytes": 790,
+      "matches_historical_bytes": true
+    },
+    "multi_interest_01/summary.csv": {
+      "sha256": "756d84848b29817eb44a78197488cb82f454ebb1f6a3e627343663fa5218dc6d",
+      "bytes": 2217,
+      "matches_historical_bytes": true
+    },
+    "feedback_01/summary.csv": {
+      "sha256": "92cbeb6e96fe9467f8adc1a79f5022082df74b6ab8e8e2108c3e8f0a9acbdca3",
+      "bytes": 4798,
+      "matches_historical_bytes": true
+    },
+    "multi_interest_01/config.json": {
+      "sha256": "89b7ef626ad61cd37e410ff90422c8e183c16051bf1a44b0505937be91e7bf8e",
+      "bytes": 1327,
+      "matches_historical_bytes": true
+    },
+    "feedback_01/config.json": {
+      "sha256": "dc051972f0e54a9f4d5a454fd4ac6788b684ef3256f9b696b048b685f7574e87",
+      "bytes": 1165,
+      "matches_historical_bytes": true
+    },
+    "multi_interest_01/profiles.csv": {
+      "sha256": "e6e9271bd78690bced1669c10f1ca13e708f9a24470fa2423d9e56d0ac28abfd",
+      "bytes": 37107,
+      "matches_historical_bytes": true
+    }
+  },
+  "metric_values_compared": 366,
+  "all_six_files_byte_identical": true,
+  "note": "Original Windows runner had two false-negative comparison assertions; unquoted comma-separated batch arguments are the likely cause, not independently reproduced on CMD. Other per-profile or per-round outputs not compared."
+}

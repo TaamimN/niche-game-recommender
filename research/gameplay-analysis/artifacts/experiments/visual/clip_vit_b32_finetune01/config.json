@@ -1,0 +1,21 @@
+{
+  "baseline_code_sha256": "fb16129149c5e43e4d2fb21b46a617482130ec120842f8aca8ceeaa9eff2e0f6",
+  "batch": 16,
+  "epochs": 3,
+  "folds": [
+    "minecraft",
+    "doom_eternal"
+  ],
+  "head_lr": 0.001,
+  "pillow": "13.0.0",
+  "pilot_code_sha256": "2284875c5295f881e447f4f2b34ce9dc44cad673462d9742410bc1b3236339bc",
+  "protocol": "fixed epoch paired development pilot; no historical predictions; frozen post-LN and projection; only final vision block trainable; historical CLIP processor; no augmentation",
+  "seed": 42,
+  "snapshot_manifest_sha256": "b9c9d25c4ae96d146999ae2510a609357bc7fc09292feabe51c2f5fd943a3190",
+  "tail_lr": 1e-05,
+  "threads": 2,
+  "torch": "2.15.0+cpu",
+  "transformers": "5.24.1",
+  "weight_decay": 0.0001,
+  "weights": "openai/clip-vit-base-patch32"
+}

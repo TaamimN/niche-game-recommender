@@ -1,0 +1,1092 @@
+game_id,session_id,frame_id,timestamp_s,include,review_status,camera_first_person,camera_third_person_3d,camera_side_view,camera_overhead,style_pixel_art,style_realistic_3d,style_stylized_nonpixel,combat_present,noncombat_traversal,construction_activity,resource_gathering_activity,vehicle_operation,tactical_command_interface,dialogue_interaction,close_range_attack,ranged_projectile_attack,boss_or_elite_encounter,supernatural_visual_effects,environment_outdoor,environment_enclosed,large_map_interface,inventory_management_interface,party_or_teammate_evidence,notes
+stardew_valley,run01,frame_00000.jpg,0,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Opening landscape splash
+stardew_valley,run01,frame_00030.jpg,30,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Title menu
+stardew_valley,run01,frame_00060.jpg,60,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Character creation
+stardew_valley,run01,frame_00090.jpg,90,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Character creation
+stardew_valley,run01,frame_00120.jpg,120,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Character creation
+stardew_valley,run01,frame_00150.jpg,150,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Blue transition screen
+stardew_valley,run01,frame_00180.jpg,180,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Opening cinematic with grandfather
+stardew_valley,run01,frame_00210.jpg,210,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Opening cinematic with grandfather
+stardew_valley,run01,frame_00240.jpg,240,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Opening office cinematic
+stardew_valley,run01,frame_00270.jpg,270,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Opening office cinematic
+stardew_valley,run01,frame_00300.jpg,300,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Introductory letter page
+stardew_valley,run01,frame_00330.jpg,330,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Introductory letter page
+stardew_valley,run01,frame_00360.jpg,360,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Bus journey cinematic; no vehicle operation
+stardew_valley,run01,frame_00390.jpg,390,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Scripted arrival dialogue before regular play
+stardew_valley,run01,frame_00420.jpg,420,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Scripted farm introduction
+stardew_valley,run01,frame_00450.jpg,450,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Scripted farm introduction
+stardew_valley,run01,frame_00480.jpg,480,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Scripted farm introduction
+stardew_valley,run01,frame_00510.jpg,510,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Scripted farm introduction speech
+stardew_valley,run01,frame_00540.jpg,540,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Scripted introductory conversation before regular play
+stardew_valley,run01,frame_00570.jpg,570,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,Inside farmhouse with movement tutorial; motion unclear
+stardew_valley,run01,frame_00600.jpg,600,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Standing at television
+stardew_valley,run01,frame_00630.jpg,630,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"Television advice text, not NPC dialogue"
+stardew_valley,run01,frame_00660.jpg,660,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Inventory and scythe tooltip open
+stardew_valley,run01,frame_00690.jpg,690,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Fiber pickup toast; actual cutting unclear
+stardew_valley,run01,frame_00720.jpg,720,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Tool action beside vegetation with fiber pickup
+stardew_valley,run01,frame_00750.jpg,750,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Stone pickup toast; mining motion unclear
+stardew_valley,run01,frame_00780.jpg,780,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Pickaxe raised over debris and wood/stone on ground
+stardew_valley,run01,frame_00810.jpg,810,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Watering or tending planted rows; no extraction visible
+stardew_valley,run01,frame_00840.jpg,840,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"Social relationships panel, not an inventory or tactical panel"
+stardew_valley,run01,frame_00870.jpg,870,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,Large world map open
+stardew_valley,run01,frame_00900.jpg,900,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,"Crafting recipes and inventory panel, no building placement"
+stardew_valley,run01,frame_00930.jpg,930,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Audio settings panel
+stardew_valley,run01,frame_00960.jpg,960,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Key binding settings panel
+stardew_valley,run01,frame_00990.jpg,990,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"Quest journal, not inventory"
+stardew_valley,run01,frame_01020.jpg,1020,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Character in walking pose on path
+stardew_valley,run01,frame_01050.jpg,1050,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Visible axe swing at tree with sap and wood pickups
+stardew_valley,run01,frame_01080.jpg,1080,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Chest and player inventory open
+stardew_valley,run01,frame_01110.jpg,1110,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking along path
+stardew_valley,run01,frame_01140.jpg,1140,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,NPC conversation with portrait and text
+stardew_valley,run01,frame_01170.jpg,1170,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"At shop entrance, movement unclear"
+stardew_valley,run01,frame_01200.jpg,1200,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Character walking on town path
+stardew_valley,run01,frame_01230.jpg,1230,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,NPC conversation in store
+stardew_valley,run01,frame_01260.jpg,1260,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Shop catalog open; generic merchant greeting
+stardew_valley,run01,frame_01290.jpg,1290,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Seed shop catalog open
+stardew_valley,run01,frame_01320.jpg,1320,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Character on town steps in walking pose
+stardew_valley,run01,frame_01350.jpg,1350,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Daffodil pickup notification; extraction action unclear
+stardew_valley,run01,frame_01380.jpg,1380,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking north along path
+stardew_valley,run01,frame_01410.jpg,1410,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Carpenter shop catalog open
+stardew_valley,run01,frame_01440.jpg,1440,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,Carpenter interaction choices; no construction placement
+stardew_valley,run01,frame_01470.jpg,1470,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Building purchase catalog, mill preview; no placement or construction underway"
+stardew_valley,run01,frame_01500.jpg,1500,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Building purchase catalog, slime hutch preview; no placement or construction underway"
+stardew_valley,run01,frame_01530.jpg,1530,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,"Interior doorway with character, movement unclear"
+stardew_valley,run01,frame_01560.jpg,1560,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Character by river bridge, motion unclear"
+stardew_valley,run01,frame_01590.jpg,1590,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Wild horseradish pickup toast and tooltip; gathering action unclear
+stardew_valley,run01,frame_01620.jpg,1620,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking along outdoor path
+stardew_valley,run01,frame_01650.jpg,1650,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Standing near tilled rows, current action unclear"
+stardew_valley,run01,frame_01680.jpg,1680,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Hoe raised over soil; crop preparation not resource extraction
+stardew_valley,run01,frame_01710.jpg,1710,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Hoeing or tending cultivated ground; not harvesting
+stardew_valley,run01,frame_01740.jpg,1740,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"Holding green item overhead in field; crop work, no clear extraction"
+stardew_valley,run01,frame_01770.jpg,1770,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"At farmhouse doorstep; exhaustion message, motion unclear"
+stardew_valley,run01,frame_01800.jpg,1800,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"Television program text, not NPC dialogue"
+stardew_valley,run01,frame_01830.jpg,1830,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Reading a letter; no dialogue interaction
+stardew_valley,run01,frame_01860.jpg,1860,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"Tending young crops, no visible harvesting"
+stardew_valley,run01,frame_01890.jpg,1890,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Watering crops with visible watering animation
+stardew_valley,run01,frame_01920.jpg,1920,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Daffodil pickup toast near forage; action unclear
+stardew_valley,run01,frame_01950.jpg,1950,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking on outdoor path
+stardew_valley,run01,frame_01980.jpg,1980,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking in town square
+stardew_valley,run01,frame_02010.jpg,2010,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking near bridge
+stardew_valley,run01,frame_02040.jpg,2040,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,Willy conversation in gameplay view with skip button
+stardew_valley,run01,frame_02070.jpg,2070,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Scripted conversation transition, no visible dialogue or gameplay HUD"
+stardew_valley,run01,frame_02100.jpg,2100,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Standing on dock, motion unclear"
+stardew_valley,run01,frame_02130.jpg,2130,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line and bobber visible
+stardew_valley,run01,frame_02160.jpg,2160,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing minigame and line visible
+stardew_valley,run01,frame_02190.jpg,2190,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Standing on dock with sardine pickup toast; no clear current fishing action
+stardew_valley,run01,frame_02220.jpg,2220,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"At fish shop entrance, movement unclear"
+stardew_valley,run01,frame_02250.jpg,2250,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Outside fish shop, motion unclear"
+stardew_valley,run01,frame_02280.jpg,2280,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Soggy newspaper pickup toast; fishing action unclear
+stardew_valley,run01,frame_02310.jpg,2310,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fish catch result held overhead (flounder)
+stardew_valley,run01,frame_02340.jpg,2340,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,NPC conversation on beach
+stardew_valley,run01,frame_02370.jpg,2370,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Inventory open on beach
+stardew_valley,run01,frame_02400.jpg,2400,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Standing or walking near beach debris, motion unclear"
+stardew_valley,run01,frame_02430.jpg,2430,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Scripted museum encounter transition with exclamation icon, no conversation text"
+stardew_valley,run01,frame_02460.jpg,2460,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,Gunther conversation in gameplay view with skip button
+stardew_valley,run01,frame_02490.jpg,2490,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Museum item selection inventory grid
+stardew_valley,run01,frame_02520.jpg,2520,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,"Character beside bookshelf, movement unclear"
+stardew_valley,run01,frame_02550.jpg,2550,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"Reading farming tips, not dialogue or inventory"
+stardew_valley,run01,frame_02580.jpg,2580,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,"Character near table with NPCs, no dialogue box or clear motion"
+stardew_valley,run01,frame_02610.jpg,2610,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Tool upgrade shop catalog
+stardew_valley,run01,frame_02640.jpg,2640,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"At blacksmith entrance, movement unclear"
+stardew_valley,run01,frame_02670.jpg,2670,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"Standing at store counter, no visible conversation interface"
+stardew_valley,run01,frame_02700.jpg,2700,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,NPC conversation inside supermarket
+stardew_valley,run01,frame_02730.jpg,2730,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"At shop doorway, motion unclear"
+stardew_valley,run01,frame_02760.jpg,2760,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,"Inside store near counter, current action unclear"
+stardew_valley,run01,frame_02790.jpg,2790,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,NPC conversation with Jodi
+stardew_valley,run01,frame_02820.jpg,2820,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,NPC conversation with Marnie
+stardew_valley,run01,frame_02850.jpg,2850,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,"Inside store beside NPC, no clear motion or dialogue"
+stardew_valley,run01,frame_02880.jpg,2880,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,"Inside house at hallway, motion unclear"
+stardew_valley,run01,frame_02910.jpg,2910,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Running pose on outdoor path
+stardew_valley,run01,frame_02940.jpg,2940,1,provisional,,,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,,,0,0,0,Quest journal over dark indoor scene
+stardew_valley,run01,frame_02970.jpg,2970,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing cast power meter visible
+stardew_valley,run01,frame_03000.jpg,3000,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Standing at usual fishing spot; line/action unclear
+stardew_valley,run01,frame_03030.jpg,3030,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line and bobber visible; unrelated item tooltip
+stardew_valley,run01,frame_03060.jpg,3060,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,NPC conversation near river
+stardew_valley,run01,frame_03090.jpg,3090,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing minigame and line visible
+stardew_valley,run01,frame_03120.jpg,3120,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing minigame and line visible
+stardew_valley,run01,frame_03150.jpg,3150,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing minigame and line visible
+stardew_valley,run01,frame_03180.jpg,3180,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,"Fishing cast meter visible, carp pickup notification"
+stardew_valley,run01,frame_03210.jpg,3210,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking at night on outdoor path
+stardew_valley,run01,frame_03240.jpg,3240,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Night farm with inventory full warning; gathering action unclear
+stardew_valley,run01,frame_03270.jpg,3270,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,Entering farmhouse at night; motion unclear
+stardew_valley,run01,frame_03300.jpg,3300,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,End-of-day earnings summary without gameplay view
+stardew_valley,run01,frame_03330.jpg,3330,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Black overnight transition
+stardew_valley,run01,frame_03360.jpg,3360,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Skills and character statistics panel open
+stardew_valley,run01,frame_03390.jpg,3390,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Chest and player inventory open
+stardew_valley,run01,frame_03420.jpg,3420,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"Calendar panel open, not tactical or inventory management"
+stardew_valley,run01,frame_03450.jpg,3450,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking near houses in rain
+stardew_valley,run01,frame_03480.jpg,3480,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking near water in rain
+stardew_valley,run01,frame_03510.jpg,3510,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Character beside river, pose unclear"
+stardew_valley,run01,frame_03540.jpg,3540,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Character near cliff and vegetation, current action unclear"
+stardew_valley,run01,frame_03570.jpg,3570,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking near riverbank in rain
+stardew_valley,run01,frame_03600.jpg,3600,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Character near trees, motion unclear"
+stardew_valley,run01,frame_03630.jpg,3630,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Animal supplies shop catalog
+stardew_valley,run01,frame_03660.jpg,3660,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,NPC conversation in house
+stardew_valley,run01,frame_03690.jpg,3690,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,NPC conversation in house
+stardew_valley,run01,frame_03720.jpg,3720,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,Interior hallway; movement unclear
+stardew_valley,run01,frame_03750.jpg,3750,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,Interior living room; movement unclear
+stardew_valley,run01,frame_03780.jpg,3780,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing minigame visible
+stardew_valley,run01,frame_03810.jpg,3810,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line and bobber visible
+stardew_valley,run01,frame_03840.jpg,3840,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Fish pickup toast near river; current fishing action unclear
+stardew_valley,run01,frame_03870.jpg,3870,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,"Fishing line and bobber visible, item tooltip"
+stardew_valley,run01,frame_03900.jpg,3900,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing HIT and line visible
+stardew_valley,run01,frame_03930.jpg,3930,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing minigame and line visible
+stardew_valley,run01,frame_03960.jpg,3960,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"At beach in rain, movement unclear"
+stardew_valley,run01,frame_03990.jpg,3990,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking on beach in rain
+stardew_valley,run01,frame_04020.jpg,4020,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking near graveyard fence
+stardew_valley,run01,frame_04050.jpg,4050,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Character near riverside building, current motion unclear"
+stardew_valley,run01,frame_04080.jpg,4080,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Black scene transition
+stardew_valley,run01,frame_04110.jpg,4110,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Character beside river, movement unclear"
+stardew_valley,run01,frame_04140.jpg,4140,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line and bobber visible
+stardew_valley,run01,frame_04170.jpg,4170,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,"Item transfer/loot inventory panel open, no active fishing visible"
+stardew_valley,run01,frame_04200.jpg,4200,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,"Fishing line and bobber visible, fish tooltip"
+stardew_valley,run01,frame_04230.jpg,4230,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,"Fishing line and bobber visible, trash tooltip"
+stardew_valley,run01,frame_04260.jpg,4260,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line and bobber visible
+stardew_valley,run01,frame_04290.jpg,4290,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line and bobber visible
+stardew_valley,run01,frame_04320.jpg,4320,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing minigame visible
+stardew_valley,run01,frame_04350.jpg,4350,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing minigame visible
+stardew_valley,run01,frame_04380.jpg,4380,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Very dark transition-like frame, character not discernible"
+stardew_valley,run01,frame_04410.jpg,4410,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Nighttime path with character faintly visible, motion unclear"
+stardew_valley,run01,frame_04440.jpg,4440,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Chest and player inventory panel open
+stardew_valley,run01,frame_04470.jpg,4470,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Level-up screen without gameplay view
+stardew_valley,run01,frame_04500.jpg,4500,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"Television channel selection, not NPC dialogue"
+stardew_valley,run01,frame_04530.jpg,4530,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,Clint conversation in gameplay view with skip button
+stardew_valley,run01,frame_04560.jpg,4560,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Scripted doorstep conversation transition without visible dialogue or gameplay HUD
+stardew_valley,run01,frame_04590.jpg,4590,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,Large world map panel open
+stardew_valley,run01,frame_04620.jpg,4620,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Collections/recipe panel with ingredients and food stats
+stardew_valley,run01,frame_04650.jpg,4650,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Watering crops with visible tool action
+stardew_valley,run01,frame_04680.jpg,4680,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Watering crops with visible tool action
+stardew_valley,run01,frame_04710.jpg,4710,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"Reading letter from NPC, not active conversation"
+stardew_valley,run01,frame_04740.jpg,4740,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Standing near crops, current action unclear"
+stardew_valley,run01,frame_04770.jpg,4770,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"Quest journal open, not inventory"
+stardew_valley,run01,frame_04800.jpg,4800,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Darkened path with character at edge, movement unclear"
+stardew_valley,run01,frame_04830.jpg,4830,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking through town
+stardew_valley,run01,frame_04860.jpg,4860,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking along outdoor path
+stardew_valley,run01,frame_04890.jpg,4890,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Standing beside NPC; quest updated toast, no active dialogue shown"
+stardew_valley,run01,frame_04920.jpg,4920,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking near town buildings
+stardew_valley,run01,frame_04950.jpg,4950,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking beside house
+stardew_valley,run01,frame_04980.jpg,4980,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Standing beside gravestone, motion unclear"
+stardew_valley,run01,frame_05010.jpg,5010,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,Conversation panel opening beside NPC; text not yet rendered
+stardew_valley,run01,frame_05040.jpg,5040,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Standing on beach, motion unclear"
+stardew_valley,run01,frame_05070.jpg,5070,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line and bobber visible
+stardew_valley,run01,frame_05100.jpg,5100,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing cast meter visible
+stardew_valley,run01,frame_05130.jpg,5130,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing minigame and line visible
+stardew_valley,run01,frame_05160.jpg,5160,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Flounder pickup toast, current fishing action unclear"
+stardew_valley,run01,frame_05190.jpg,5190,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing cast meter visible with seaweed pickup toast
+stardew_valley,run01,frame_05220.jpg,5220,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing minigame and line visible
+stardew_valley,run01,frame_05250.jpg,5250,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing minigame and line visible
+stardew_valley,run01,frame_05280.jpg,5280,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line and bobber visible
+stardew_valley,run01,frame_05310.jpg,5310,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line and bobber visible
+stardew_valley,run01,frame_05340.jpg,5340,1,provisional,,,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,,,0,1,0,Fishing supplies shop catalog open; shop scene mostly obscured
+stardew_valley,run01,frame_05370.jpg,5370,1,provisional,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Walking on beach near debris
+stardew_valley,run01,frame_30030.jpg,30030,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line and bobber visible.
+stardew_valley,run01,frame_27960.jpg,27960,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,NPC dialogue box and portrait.
+stardew_valley,run01,frame_11610.jpg,11610,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing minigame and line visible.
+stardew_valley,run01,frame_27300.jpg,27300,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line cast into river.
+stardew_valley,run01,frame_26070.jpg,26070,1,provisional,,,,,,,,0,0,,,,,,,,,,1,0,0,1,0,Chest inventory panel open over outdoor farm; presentation partly obscured.
+stardew_valley,run01,frame_12180.jpg,12180,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line and bobber visible.
+stardew_valley,run01,frame_11460.jpg,11460,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"At shoreline; recent catch/pickup indication, current extraction unclear."
+stardew_valley,run01,frame_19620.jpg,19620,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Player by stairs and fence; motion unclear.
+stardew_valley,run01,frame_13080.jpg,13080,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Plant pickup indication; active harvesting uncertain.
+stardew_valley,run01,frame_29430.jpg,29430,1,provisional,,,,,,,,0,0,,,,,,,,,,,,0,1,0,Crafting menu with recipe tooltip; gameplay hidden.
+stardew_valley,run01,frame_07860.jpg,7860,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,"Fishing from dock, line and bobber visible."
+stardew_valley,run01,frame_12480.jpg,12480,1,provisional,,,,,,,,0,0,,,,,,,,,,1,0,0,1,0,Open inventory/character stats panel over dock.
+stardew_valley,run01,frame_30870.jpg,30870,1,provisional,0,0,0,1,1,0,0,0,,,,0,0,0,0,0,0,0,1,0,0,0,0,Farm and crops visible; current harvesting/placement unclear.
+stardew_valley,run01,frame_12240.jpg,12240,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing charge meter visible by river.
+stardew_valley,run01,frame_28230.jpg,28230,1,provisional,0,0,0,1,1,0,0,,,,,0,0,0,,,,,1,0,0,0,,Dark outdoor farm terrain; player activity difficult to discern.
+stardew_valley,run01,frame_18210.jpg,18210,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,Outdoor dialogue choices.
+stardew_valley,run01,frame_16800.jpg,16800,1,provisional,0,0,0,1,1,0,0,,,0,,0,0,0,,0,0,0,0,1,0,0,0,"Dark mine, character arm/tool extended; action unclear."
+stardew_valley,run01,frame_19590.jpg,19590,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Character among crops; action not clear.
+stardew_valley,run01,frame_30090.jpg,30090,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line extends into river.
+stardew_valley,run01,frame_10980.jpg,10980,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing minigame active at dock.
+stardew_valley,run01,frame_17940.jpg,17940,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing rod and line at riverbank.
+stardew_valley,run01,frame_27000.jpg,27000,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Character by river; no clear casting or movement.
+stardew_valley,run01,frame_16920.jpg,16920,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Dark exterior with sleepy indicator; motion unclear.
+stardew_valley,run01,frame_30900.jpg,30900,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Character on paved path; gait unclear.
+stardew_valley,run01,frame_21060.jpg,21060,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"Character beside pickup truck, not operating it."
+stardew_valley,run01,frame_18540.jpg,18540,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Character outside farmhouse, crops present."
+stardew_valley,run01,frame_17310.jpg,17310,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,NPC dialogue panel over outdoor scene.
+stardew_valley,run01,frame_06360.jpg,6360,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,,0,0,0,0,1,0,0,0,0,Two characters near community center; no dialogue panel.
+stardew_valley,run01,frame_07260.jpg,7260,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Character near planted crops; action unclear.
+stardew_valley,run01,frame_11160.jpg,11160,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Active fishing minigame.
+stardew_valley,run01,frame_24960.jpg,24960,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Wood and sap pickup notices; current gathering action unclear.
+stardew_valley,run01,frame_13950.jpg,13950,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing minigame at night.
+stardew_valley,run01,frame_08550.jpg,8550,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Character in farmhouse beside bed.
+stardew_valley,run01,frame_21720.jpg,21720,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Character near crops; no clear gathering action.
+stardew_valley,run01,frame_25980.jpg,25980,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Storage and inventory panel over river scene.
+stardew_valley,run01,frame_18720.jpg,18720,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Chest and inventory interface over farm.
+stardew_valley,run01,frame_26730.jpg,26730,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing hit prompt and line.
+stardew_valley,run01,frame_30510.jpg,30510,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Chest and inventory panel.
+stardew_valley,run01,frame_13200.jpg,13200,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,,0,0,0,0,0,1,0,0,0,Interior with characters; no visible dialogue panel.
+stardew_valley,run01,frame_29160.jpg,29160,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,"Ice cave and item notification, current mining unclear."
+stardew_valley,run01,frame_25590.jpg,25590,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Active fishing minigame.
+stardew_valley,run01,frame_25710.jpg,25710,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Active fishing minigame.
+stardew_valley,run01,frame_09600.jpg,9600,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Dark farmhouse exterior; current action unclear.
+stardew_valley,run01,frame_10320.jpg,10320,1,provisional,0,0,0,1,1,0,0,,0,0,1,0,0,0,,0,0,0,0,1,0,0,0,Pickaxe/tool strike at ore with copper ore pickup.
+stardew_valley,run01,frame_13500.jpg,13500,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,"Fishing line extends from dock, item tooltip."
+stardew_valley,run01,frame_29910.jpg,29910,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing cast indicator.
+stardew_valley,run01,frame_12990.jpg,12990,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Character among crops, current action unclear."
+stardew_valley,run01,frame_18090.jpg,18090,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Character by farmhouse at night.
+stardew_valley,run01,frame_20220.jpg,20220,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line extends into water.
+stardew_valley,run01,frame_22350.jpg,22350,1,provisional,0,0,0,1,1,0,0,,,0,,0,0,0,,0,0,0,0,1,0,0,0,Very dark cave; actions not assessable.
+stardew_valley,run01,frame_06480.jpg,6480,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,NPC conversation panel indoors.
+stardew_valley,run01,frame_15930.jpg,15930,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Character in planted field; no clear action.
+stardew_valley,run01,frame_09870.jpg,9870,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Geode processing inventory interface indoors.
+stardew_valley,run01,frame_10140.jpg,10140,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,Mine floor and stone pickup message.
+stardew_valley,run01,frame_20880.jpg,20880,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Chest inventory overlay on farm.
+stardew_valley,run01,frame_15330.jpg,15330,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"Sleep confirmation interface, not NPC dialogue."
+stardew_valley,run01,frame_25230.jpg,25230,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,NPC dialogue panel in house.
+stardew_valley,run01,frame_13110.jpg,13110,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Character near tree, tool action unclear."
+stardew_valley,run01,frame_16350.jpg,16350,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Fishing in enclosed underground pool.
+stardew_valley,run01,frame_11070.jpg,11070,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Character on grass beside path.
+stardew_valley,run01,frame_25410.jpg,25410,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Character with raised hands near fishing spot, line unclear."
+stardew_valley,run01,frame_15360.jpg,15360,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"Character outside farmhouse, copper pickup notice."
+stardew_valley,run01,frame_23940.jpg,23940,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Nighttime town exterior; current motion unclear.
+stardew_valley,run01,frame_29280.jpg,29280,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Very dark exterior; motion unclear.
+stardew_valley,run01,frame_13620.jpg,13620,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,,0,0,0,0,1,0,0,0,0,Town characters outdoors; no conversation interface.
+stardew_valley,run01,frame_29790.jpg,29790,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Overgrown farm and wood notification; tool action not clear.
+stardew_valley,run01,frame_32100.jpg,32100,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Chest and inventory panel on farm.
+stardew_valley,run01,frame_13890.jpg,13890,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line extends into river at night.
+stardew_valley,run01,frame_18870.jpg,18870,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Geode processing panel with inventory slots.
+stardew_valley,run01,frame_30000.jpg,30000,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line visible at river.
+stardew_valley,run01,frame_10560.jpg,10560,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"Rainy exterior, motion unclear."
+stardew_valley,run01,frame_24630.jpg,24630,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Crafting menu with inventory over outdoor path.
+stardew_valley,run01,frame_24540.jpg,24540,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,NPC conversation with choices.
+stardew_valley,run01,frame_12450.jpg,12450,1,provisional,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line at rainy dock.
+stardew_valley,run01,frame_17220.jpg,17220,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Chest and inventory panel.
+stardew_valley,run01,frame_09780.jpg,9780,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Character by river bridge; no line visible.
+stardew_valley,run01,frame_20640.jpg,20640,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"Character on nighttime path, gait unclear."
+stardew_valley,run01,frame_30270.jpg,30270,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_26130.jpg,26130,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_22110.jpg,22110,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_06780.jpg,6780,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_32400.jpg,32400,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_16140.jpg,16140,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_24090.jpg,24090,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_29880.jpg,29880,1,provisional,0,0,0,1,1,0,0,0,,1,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_15090.jpg,15090,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_31200.jpg,31200,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_16590.jpg,16590,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_16560.jpg,16560,1,provisional,0,0,0,1,1,0,0,,,0,,0,0,0,,,,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_31770.jpg,31770,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_24600.jpg,24600,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_09150.jpg,9150,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_14580.jpg,14580,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_06210.jpg,6210,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_32280.jpg,32280,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_19110.jpg,19110,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_08430.jpg,8430,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_26430.jpg,26430,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_28410.jpg,28410,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_28710.jpg,28710,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_20760.jpg,20760,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,QC: Black transition screen.
+stardew_valley,run01,frame_11550.jpg,11550,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_09420.jpg,9420,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_23460.jpg,23460,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_13770.jpg,13770,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_28770.jpg,28770,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_22320.jpg,22320,1,provisional,0,0,0,1,1,0,0,,,0,,0,0,0,,,,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_21630.jpg,21630,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_08040.jpg,8040,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_18810.jpg,18810,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_08310.jpg,8310,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_07830.jpg,7830,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_20130.jpg,20130,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_16650.jpg,16650,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_12330.jpg,12330,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_22470.jpg,22470,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_15240.jpg,15240,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_14250.jpg,14250,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_19830.jpg,19830,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_15570.jpg,15570,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_28860.jpg,28860,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_20970.jpg,20970,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_11730.jpg,11730,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_31620.jpg,31620,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_12840.jpg,12840,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_07530.jpg,7530,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_13170.jpg,13170,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_13320.jpg,13320,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: visible movement not established; traversal unknown.
+stardew_valley,run01,frame_28620.jpg,28620,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,"Barn purchase interface, no placement yet."
+stardew_valley,run01,frame_25200.jpg,25200,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: visible movement not established; traversal unknown.
+stardew_valley,run01,frame_06420.jpg,6420,1,provisional,0,0,0,1,1,0,0,,,0,0,0,0,0,,,,0,1,0,0,0,0,"Darkened view of town, action unclear."
+stardew_valley,run01,frame_18180.jpg,18180,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25470.jpg,25470,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27480.jpg,27480,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_08460.jpg,8460,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09360.jpg,9360,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26400.jpg,26400,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_16020.jpg,16020,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_06120.jpg,6120,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_16680.jpg,16680,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_20850.jpg,20850,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_12030.jpg,12030,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_26970.jpg,26970,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26940.jpg,26940,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_18780.jpg,18780,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_07050.jpg,7050,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_15660.jpg,15660,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: visible movement not established; traversal unknown.
+stardew_valley,run01,frame_22530.jpg,22530,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_16110.jpg,16110,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21840.jpg,21840,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Black transition.
+stardew_valley,run01,frame_18270.jpg,18270,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23670.jpg,23670,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_07950.jpg,7950,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21360.jpg,21360,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Object inspection text rather than NPC dialogue.
+stardew_valley,run01,frame_24060.jpg,24060,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20430.jpg,20430,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_13020.jpg,13020,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21000.jpg,21000,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_28740.jpg,28740,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_12270.jpg,12270,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_28590.jpg,28590,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Quest board rather than inventory.
+stardew_valley,run01,frame_23250.jpg,23250,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_32070.jpg,32070,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_18570.jpg,18570,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_30150.jpg,30150,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_32340.jpg,32340,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29190.jpg,29190,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_17370.jpg,17370,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: visible movement not established; traversal unknown.
+stardew_valley,run01,frame_10830.jpg,10830,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_06000.jpg,6000,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"Letter interface, not dialogue or inventory."
+stardew_valley,run01,frame_18450.jpg,18450,1,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Level-up notification, gameplay view hidden."
+stardew_valley,run01,frame_09090.jpg,9090,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"Quest journal open, no inventory panel."
+stardew_valley,run01,frame_28980.jpg,28980,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_07470.jpg,7470,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: visible movement not established; traversal unknown.
+stardew_valley,run01,frame_29010.jpg,29010,1,provisional,0,0,0,1,1,0,0,1,0,0,0,0,0,0,,,,0,0,1,0,0,0,
+stardew_valley,run01,frame_08820.jpg,8820,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_24930.jpg,24930,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_07380.jpg,7380,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20100.jpg,20100,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25170.jpg,25170,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26880.jpg,26880,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_16380.jpg,16380,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_31680.jpg,31680,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_22860.jpg,22860,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09450.jpg,9450,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_05550.jpg,5550,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25080.jpg,25080,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20730.jpg,20730,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_29940.jpg,29940,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27030.jpg,27030,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31740.jpg,31740,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_23430.jpg,23430,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26340.jpg,26340,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21750.jpg,21750,1,provisional,0,0,0,1,1,0,0,0,,,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24120.jpg,24120,1,provisional,0,0,0,1,1,0,0,0,,,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24270.jpg,24270,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_16890.jpg,16890,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27060.jpg,27060,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25860.jpg,25860,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25440.jpg,25440,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14400.jpg,14400,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_31110.jpg,31110,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_16950.jpg,16950,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"Television information, not conversation."
+stardew_valley,run01,frame_27660.jpg,27660,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17010.jpg,17010,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31020.jpg,31020,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_05790.jpg,5790,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_12570.jpg,12570,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_28530.jpg,28530,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_18690.jpg,18690,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_05640.jpg,5640,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23610.jpg,23610,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27810.jpg,27810,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17340.jpg,17340,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,"Fade transition, no clear gameplay."
+stardew_valley,run01,frame_19230.jpg,19230,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_23970.jpg,23970,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29670.jpg,29670,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20340.jpg,20340,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14160.jpg,14160,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_20670.jpg,20670,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_05850.jpg,5850,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_32490.jpg,32490,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14370.jpg,14370,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_22140.jpg,22140,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_30720.jpg,30720,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_10530.jpg,10530,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_08250.jpg,8250,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_30750.jpg,30750,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_11520.jpg,11520,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29310.jpg,29310,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26190.jpg,26190,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"Letter interface, not NPC conversation."
+stardew_valley,run01,frame_16710.jpg,16710,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_16620.jpg,16620,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_14790.jpg,14790,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_11220.jpg,11220,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_12000.jpg,12000,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_07410.jpg,7410,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_19650.jpg,19650,1,provisional,,,,,,,,0,,0,,0,0,0,0,0,0,0,,,0,1,0,Community Center bundle screen.
+stardew_valley,run01,frame_17790.jpg,17790,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_08910.jpg,8910,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17820.jpg,17820,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_26700.jpg,26700,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_15210.jpg,15210,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_18150.jpg,18150,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25350.jpg,25350,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_19380.jpg,19380,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_11040.jpg,11040,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_11010.jpg,11010,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_15120.jpg,15120,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_13740.jpg,13740,1,provisional,,,,,,,,0,,0,,0,0,,0,0,0,0,,,0,1,0,Bundle screen open.
+stardew_valley,run01,frame_08400.jpg,8400,1,provisional,,,,,,,,0,,0,,0,0,,0,0,0,0,,,0,1,0,Bundle screen open.
+stardew_valley,run01,frame_28350.jpg,28350,1,provisional,,,,,,,,0,,0,,0,0,,0,0,0,0,,,0,1,0,Chest/inventory screen open.
+stardew_valley,run01,frame_13410.jpg,13410,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_12900.jpg,12900,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,1,0,0,0,0,0,1,0,0,0,Dialogue box visible.
+stardew_valley,run01,frame_07230.jpg,7230,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,"QC: Written letter, not a conversation."
+stardew_valley,run01,frame_11400.jpg,11400,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_27240.jpg,27240,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_08070.jpg,8070,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_21600.jpg,21600,1,provisional,,,,,,,,0,,0,,0,0,,0,0,0,0,,,0,1,0,Character/inventory screen open.
+stardew_valley,run01,frame_31710.jpg,31710,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25320.jpg,25320,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_28560.jpg,28560,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_15690.jpg,15690,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,Festival dialogue box visible.
+stardew_valley,run01,frame_08610.jpg,8610,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21390.jpg,21390,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,,,0,0,0,Scene too dark to assess environment.
+stardew_valley,run01,frame_21030.jpg,21030,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_30120.jpg,30120,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_07320.jpg,7320,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24900.jpg,24900,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27720.jpg,27720,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14730.jpg,14730,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_17040.jpg,17040,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_18750.jpg,18750,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29640.jpg,29640,1,provisional,,,,,,,,0,,0,,0,0,,0,0,0,0,,,0,0,0,"QC: Item pickup notifications, not an open inventory panel."
+stardew_valley,run01,frame_32430.jpg,32430,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_30480.jpg,30480,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_08490.jpg,8490,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10440.jpg,10440,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,QC: Pickaxe visibly swung against rock.
+stardew_valley,run01,frame_22500.jpg,22500,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_23310.jpg,23310,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_12120.jpg,12120,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_24330.jpg,24330,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26220.jpg,26220,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27330.jpg,27330,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_24030.jpg,24030,1,provisional,,,,,,,,0,,0,,0,0,,0,0,0,0,,,0,1,0,Inventory/chest interface open.
+stardew_valley,run01,frame_17400.jpg,17400,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_06990.jpg,6990,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_28830.jpg,28830,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_23850.jpg,23850,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_29760.jpg,29760,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_22020.jpg,22020,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,0,0,Dialogue box visible.
+stardew_valley,run01,frame_10230.jpg,10230,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"QC: Food consumption confirmation, not NPC dialogue."
+stardew_valley,run01,frame_22800.jpg,22800,1,provisional,,,,,,,,0,,0,,0,0,,0,0,0,0,,,0,1,0,Inventory/chest interface open.
+stardew_valley,run01,frame_24300.jpg,24300,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_19530.jpg,19530,1,provisional,,,,,,,,0,,0,,0,0,,0,0,0,0,,,0,1,0,Inventory/chest interface open.
+stardew_valley,run01,frame_09030.jpg,9030,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_12360.jpg,12360,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_29070.jpg,29070,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_31950.jpg,31950,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29520.jpg,29520,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_12210.jpg,12210,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing visible.
+stardew_valley,run01,frame_15420.jpg,15420,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31590.jpg,31590,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_13230.jpg,13230,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31560.jpg,31560,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Foraged berries visible in cave.
+stardew_valley,run01,frame_06390.jpg,6390,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,Festival dialogue box visible.
+stardew_valley,run01,frame_12420.jpg,12420,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Clam pickup at dock.
+stardew_valley,run01,frame_19350.jpg,19350,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_25680.jpg,25680,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23760.jpg,23760,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_07500.jpg,7500,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_05430.jpg,5430,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09510.jpg,9510,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24750.jpg,24750,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27180.jpg,27180,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_30420.jpg,30420,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_11880.jpg,11880,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_16440.jpg,16440,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_15510.jpg,15510,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: visible movement not established; traversal unknown.
+stardew_valley,run01,frame_12390.jpg,12390,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_28500.jpg,28500,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: visible movement not established; traversal unknown.
+stardew_valley,run01,frame_17700.jpg,17700,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_16200.jpg,16200,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10680.jpg,10680,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20190.jpg,20190,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: visible movement not established; traversal unknown.
+stardew_valley,run01,frame_10200.jpg,10200,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_11640.jpg,11640,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25620.jpg,25620,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_18330.jpg,18330,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_11190.jpg,11190,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17490.jpg,17490,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_06870.jpg,6870,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_30060.jpg,30060,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27570.jpg,27570,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Loading or transition screen.
+stardew_valley,run01,frame_08010.jpg,8010,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,1,0,1,0,0,0,
+stardew_valley,run01,frame_19050.jpg,19050,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_08730.jpg,8730,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_32460.jpg,32460,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_28470.jpg,28470,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23220.jpg,23220,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_23520.jpg,23520,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31080.jpg,31080,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_05460.jpg,5460,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_15810.jpg,15810,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_28920.jpg,28920,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_30630.jpg,30630,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_08520.jpg,8520,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10740.jpg,10740,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20010.jpg,20010,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14940.jpg,14940,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_24390.jpg,24390,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29490.jpg,29490,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23040.jpg,23040,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31500.jpg,31500,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24000.jpg,24000,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_07140.jpg,7140,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_16470.jpg,16470,1,provisional,0,0,0,1,1,0,0,1,0,0,0,0,0,0,1,,,0,0,1,0,0,0,
+stardew_valley,run01,frame_07440.jpg,7440,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Loading or transition screen.
+stardew_valley,run01,frame_20820.jpg,20820,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_19020.jpg,19020,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27600.jpg,27600,1,provisional,,,,,,,,0,,,,,,,0,0,0,,,,,,,Interface obscures gameplay perspective.
+stardew_valley,run01,frame_09120.jpg,9120,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17550.jpg,17550,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17100.jpg,17100,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26460.jpg,26460,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_11340.jpg,11340,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21330.jpg,21330,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17760.jpg,17760,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25740.jpg,25740,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_18510.jpg,18510,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_10380.jpg,10380,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_25650.jpg,25650,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25950.jpg,25950,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_30990.jpg,30990,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_22710.jpg,22710,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_18060.jpg,18060,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_06030.jpg,6030,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: visible movement not established; traversal unknown.
+stardew_valley,run01,frame_28140.jpg,28140,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17160.jpg,17160,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_19680.jpg,19680,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_13260.jpg,13260,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: visible movement not established; traversal unknown.
+stardew_valley,run01,frame_25920.jpg,25920,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23130.jpg,23130,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_32700.jpg,32700,1,provisional,,,,,,,,0,,,,,,,0,0,0,,,,,,,Interface obscures gameplay perspective.
+stardew_valley,run01,frame_09690.jpg,9690,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_21120.jpg,21120,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_13860.jpg,13860,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21510.jpg,21510,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23820.jpg,23820,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24840.jpg,24840,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23070.jpg,23070,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_09810.jpg,9810,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23580.jpg,23580,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_30570.jpg,30570,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_11580.jpg,11580,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_30690.jpg,30690,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26100.jpg,26100,1,provisional,,,,,,,,0,,,,,,,0,0,0,,,,,,,Interface obscures gameplay perspective.
+stardew_valley,run01,frame_11910.jpg,11910,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_15990.jpg,15990,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21930.jpg,21930,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_07560.jpg,7560,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10350.jpg,10350,1,provisional,0,0,0,1,1,0,0,,,0,0,0,0,0,,,,0,0,1,0,0,0,
+stardew_valley,run01,frame_26010.jpg,26010,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_05760.jpg,5760,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29820.jpg,29820,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_16980.jpg,16980,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_13050.jpg,13050,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_28380.jpg,28380,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_32550.jpg,32550,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10050.jpg,10050,1,provisional,0,0,0,1,1,0,0,,,0,0,0,0,0,,,,0,0,1,0,0,0,
+stardew_valley,run01,frame_22260.jpg,22260,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_18360.jpg,18360,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_08160.jpg,8160,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,1,0,1,0,0,0,
+stardew_valley,run01,frame_23910.jpg,23910,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_07740.jpg,7740,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27750.jpg,27750,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_24420.jpg,24420,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17190.jpg,17190,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_16770.jpg,16770,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_27090.jpg,27090,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_32220.jpg,32220,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_30960.jpg,30960,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_20910.jpg,20910,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: visible movement not established; traversal unknown.
+stardew_valley,run01,frame_19560.jpg,19560,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_15840.jpg,15840,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_32610.jpg,32610,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20040.jpg,20040,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: visible movement not established; traversal unknown.
+stardew_valley,run01,frame_14550.jpg,14550,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_14490.jpg,14490,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_12660.jpg,12660,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_22590.jpg,22590,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_24660.jpg,24660,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: visible movement not established; traversal unknown.
+stardew_valley,run01,frame_21780.jpg,21780,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_28950.jpg,28950,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_26580.jpg,26580,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_07650.jpg,7650,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09570.jpg,9570,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_05880.jpg,5880,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Loading or transition screen.
+stardew_valley,run01,frame_15540.jpg,15540,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_20790.jpg,20790,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_28890.jpg,28890,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_13710.jpg,13710,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_10080.jpg,10080,1,provisional,0,0,0,1,1,0,0,1,0,0,0,0,0,0,1,,,0,0,1,0,0,0,
+stardew_valley,run01,frame_32190.jpg,32190,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24210.jpg,24210,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_19260.jpg,19260,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_18990.jpg,18990,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_16290.jpg,16290,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_12510.jpg,12510,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_05400.jpg,5400,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_05520.jpg,5520,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_15030.jpg,15030,1,provisional,0,0,0,1,1,0,0,,,0,0,0,0,0,,,,0,0,1,0,0,0,
+stardew_valley,run01,frame_21090.jpg,21090,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_14850.jpg,14850,1,provisional,0,0,0,1,1,0,0,1,0,0,0,0,0,0,1,,,0,0,1,0,0,0,
+stardew_valley,run01,frame_07620.jpg,7620,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_12750.jpg,12750,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26820.jpg,26820,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27900.jpg,27900,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_06300.jpg,6300,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24150.jpg,24150,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_30300.jpg,30300,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26310.jpg,26310,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_14340.jpg,14340,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21900.jpg,21900,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_19200.jpg,19200,1,provisional,0,0,0,1,1,0,0,,,0,0,0,0,0,,,,0,0,1,0,0,0,
+stardew_valley,run01,frame_08760.jpg,8760,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20070.jpg,20070,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_18930.jpg,18930,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_11760.jpg,11760,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_11430.jpg,11430,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,QC: Fish pickup notification alone; no active fishing action visible.
+stardew_valley,run01,frame_12150.jpg,12150,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_15720.jpg,15720,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20610.jpg,20610,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_05670.jpg,5670,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29340.jpg,29340,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_25770.jpg,25770,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_22380.jpg,22380,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_24240.jpg,24240,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09540.jpg,9540,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_15180.jpg,15180,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_15270.jpg,15270,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_25800.jpg,25800,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31380.jpg,31380,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20490.jpg,20490,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_05610.jpg,5610,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21150.jpg,21150,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17280.jpg,17280,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24870.jpg,24870,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_30390.jpg,30390,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_14520.jpg,14520,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_14460.jpg,14460,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Black / insufficient gameplay visible.
+stardew_valley,run01,frame_32520.jpg,32520,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_11490.jpg,11490,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17130.jpg,17130,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23550.jpg,23550,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_08220.jpg,8220,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_28080.jpg,28080,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24480.jpg,24480,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_07170.jpg,7170,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_07980.jpg,7980,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21810.jpg,21810,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10920.jpg,10920,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_05580.jpg,5580,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31320.jpg,31320,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_11130.jpg,11130,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_15870.jpg,15870,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_10770.jpg,10770,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31860.jpg,31860,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_14280.jpg,14280,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14700.jpg,14700,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_29100.jpg,29100,1,provisional,0,0,0,1,1,0,0,1,0,0,0,0,0,0,1,,,0,0,1,0,0,0,
+stardew_valley,run01,frame_12300.jpg,12300,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09000.jpg,9000,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_29220.jpg,29220,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_06510.jpg,6510,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_12960.jpg,12960,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_22740.jpg,22740,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_18480.jpg,18480,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_27690.jpg,27690,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_30660.jpg,30660,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_18660.jpg,18660,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21960.jpg,21960,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_23880.jpg,23880,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_06240.jpg,6240,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_07200.jpg,7200,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Black / insufficient gameplay visible.
+stardew_valley,run01,frame_16080.jpg,16080,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_13290.jpg,13290,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_13590.jpg,13590,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_22050.jpg,22050,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26280.jpg,26280,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27780.jpg,27780,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21240.jpg,21240,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_28260.jpg,28260,1,provisional,,,,,,,,0,,,,,,,0,0,0,,,,,,,Interface obscures gameplay perspective.
+stardew_valley,run01,frame_30540.jpg,30540,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29850.jpg,29850,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31410.jpg,31410,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_15630.jpg,15630,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_22290.jpg,22290,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_09210.jpg,9210,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_06570.jpg,6570,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_06660.jpg,6660,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_28650.jpg,28650,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_15600.jpg,15600,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_15480.jpg,15480,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_05490.jpg,5490,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_08130.jpg,8130,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_12720.jpg,12720,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_06960.jpg,6960,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_16740.jpg,16740,1,provisional,0,0,0,1,1,0,0,1,0,0,0,0,0,0,,,,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_28170.jpg,28170,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_17640.jpg,17640,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_12690.jpg,12690,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_26040.jpg,26040,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_19800.jpg,19800,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_28800.jpg,28800,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_18300.jpg,18300,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_06810.jpg,6810,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_25890.jpg,25890,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_10800.jpg,10800,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_22170.jpg,22170,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_31050.jpg,31050,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_16860.jpg,16860,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_12810.jpg,12810,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_13800.jpg,13800,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_25050.jpg,25050,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_22770.jpg,22770,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_11700.jpg,11700,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_19710.jpg,19710,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_12780.jpg,12780,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_15060.jpg,15060,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_17670.jpg,17670,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,QC: full visual re-review; ambiguous activities/presentation left unknown.
+stardew_valley,run01,frame_11820.jpg,11820,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_11280.jpg,11280,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_06180.jpg,6180,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_16230.jpg,16230,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line extends into water.
+stardew_valley,run01,frame_06840.jpg,6840,1,provisional,0,0,0,1,1,0,0,,,0,,0,0,0,,,,0,0,1,0,0,0,Mine scene; pickup notification does not establish gathering.
+stardew_valley,run01,frame_15000.jpg,15000,1,provisional,0,0,0,1,1,0,0,,,0,,0,0,0,,,,0,0,1,0,0,0,Mine scene and healing notification; action unclear.
+stardew_valley,run01,frame_07020.jpg,7020,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_11100.jpg,11100,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26760.jpg,26760,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,Fishing-like meter visible; extraction uncertain at this scale.
+stardew_valley,run01,frame_10020.jpg,10020,1,provisional,0,0,0,1,1,0,0,,,0,,0,0,0,,,,0,0,1,0,0,0,Mine scene with possible slime; encounter unclear.
+stardew_valley,run01,frame_17580.jpg,17580,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23400.jpg,23400,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Fishing line visible.
+stardew_valley,run01,frame_19080.jpg,19080,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_15960.jpg,15960,1,provisional,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_19500.jpg,19500,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"Indoor scene, no clear motion."
+stardew_valley,run01,frame_09300.jpg,9300,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_11850.jpg,11850,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_27510.jpg,27510,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_19920.jpg,19920,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_13560.jpg,13560,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29250.jpg,29250,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_13920.jpg,13920,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_08100.jpg,8100,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_14760.jpg,14760,1,provisional,0,0,0,1,1,0,0,1,0,0,0,0,0,0,,,,0,0,1,0,0,0,
+stardew_valley,run01,frame_06270.jpg,6270,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25560.jpg,25560,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24990.jpg,24990,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_32250.jpg,32250,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14610.jpg,14610,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20580.jpg,20580,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_18390.jpg,18390,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09330.jpg,9330,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09390.jpg,9390,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_11970.jpg,11970,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_15300.jpg,15300,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_08850.jpg,8850,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_08340.jpg,8340,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17730.jpg,17730,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_32580.jpg,32580,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31980.jpg,31980,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27360.jpg,27360,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_16530.jpg,16530,1,provisional,0,0,0,1,1,0,0,,,0,,0,0,0,,,,0,0,1,0,0,0,
+stardew_valley,run01,frame_14130.jpg,14130,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_08790.jpg,8790,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_32130.jpg,32130,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_06600.jpg,6600,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29040.jpg,29040,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_25020.jpg,25020,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_05940.jpg,5940,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14640.jpg,14640,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_05910.jpg,5910,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26790.jpg,26790,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_28320.jpg,28320,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_31350.jpg,31350,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29700.jpg,29700,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_07890.jpg,7890,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20520.jpg,20520,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_18000.jpg,18000,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09930.jpg,9930,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21990.jpg,21990,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09480.jpg,9480,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14910.jpg,14910,1,provisional,0,0,0,1,1,0,0,1,0,0,0,0,0,0,,,,0,0,1,0,0,0,
+stardew_valley,run01,frame_22890.jpg,22890,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_12930.jpg,12930,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_08370.jpg,8370,1,provisional,,,,,,,,0,0,0,0,0,0,0,0,0,0,,,,0,,0,Interface obscures gameplay perspective.
+stardew_valley,run01,frame_19770.jpg,19770,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27210.jpg,27210,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10260.jpg,10260,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_09750.jpg,9750,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_32670.jpg,32670,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_29970.jpg,29970,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23700.jpg,23700,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_15750.jpg,15750,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31920.jpg,31920,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_13140.jpg,13140,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_22830.jpg,22830,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_22680.jpg,22680,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20250.jpg,20250,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_11310.jpg,11310,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21300.jpg,21300,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25530.jpg,25530,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17850.jpg,17850,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14970.jpg,14970,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_29730.jpg,29730,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_10170.jpg,10170,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_24690.jpg,24690,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_19890.jpg,19890,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10110.jpg,10110,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_06930.jpg,6930,1,provisional,0,0,0,1,1,0,0,1,0,0,0,0,0,0,1,,,0,0,1,0,0,0,
+stardew_valley,run01,frame_08190.jpg,8190,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Non-gameplay or insufficient visible gameplay.
+stardew_valley,run01,frame_29400.jpg,29400,1,provisional,,,,,,,,0,0,0,0,0,0,0,0,0,0,,,,0,1,0,Interface obscures gameplay perspective.
+stardew_valley,run01,frame_24780.jpg,24780,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_11940.jpg,11940,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_18960.jpg,18960,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10650.jpg,10650,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_24720.jpg,24720,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_13350.jpg,13350,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29130.jpg,29130,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_22080.jpg,22080,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_30840.jpg,30840,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_07590.jpg,7590,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09630.jpg,9630,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_31830.jpg,31830,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,,0,
+stardew_valley,run01,frame_21480.jpg,21480,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_06540.jpg,6540,1,provisional,,,,,,,,0,0,0,0,0,0,0,0,0,0,,,,0,0,0,Interface obscures gameplay perspective.
+stardew_valley,run01,frame_12870.jpg,12870,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_17430.jpg,17430,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_06090.jpg,6090,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_05970.jpg,5970,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_07770.jpg,7770,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09990.jpg,9990,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_30240.jpg,30240,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_26850.jpg,26850,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17250.jpg,17250,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_19470.jpg,19470,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_08670.jpg,8670,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_07290.jpg,7290,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_32640.jpg,32640,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_22230.jpg,22230,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_10710.jpg,10710,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_11370.jpg,11370,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_22620.jpg,22620,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_14670.jpg,14670,1,provisional,0,0,0,1,1,0,0,1,0,0,0,0,0,0,,,,0,0,1,0,0,0,
+stardew_valley,run01,frame_27150.jpg,27150,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31170.jpg,31170,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_26670.jpg,26670,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25260.jpg,25260,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25290.jpg,25290,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_19980.jpg,19980,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_12540.jpg,12540,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20550.jpg,20550,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_07080.jpg,7080,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_28200.jpg,28200,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_32310.jpg,32310,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24510.jpg,24510,1,provisional,0,0,0,1,1,0,0,0,,1,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21570.jpg,21570,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_27420.jpg,27420,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_16260.jpg,16260,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_11790.jpg,11790,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Non-gameplay or insufficient visible gameplay.
+stardew_valley,run01,frame_30360.jpg,30360,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_23160.jpg,23160,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_08640.jpg,8640,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_08880.jpg,8880,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21180.jpg,21180,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_30450.jpg,30450,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Non-gameplay or insufficient visible gameplay.
+stardew_valley,run01,frame_30930.jpg,30930,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_09060.jpg,9060,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17070.jpg,17070,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_07680.jpg,7680,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31470.jpg,31470,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24570.jpg,24570,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_06720.jpg,6720,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_07710.jpg,7710,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_15900.jpg,15900,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_23730.jpg,23730,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_13380.jpg,13380,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09240.jpg,9240,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_20310.jpg,20310,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_06690.jpg,6690,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_23640.jpg,23640,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_19950.jpg,19950,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_19410.jpg,19410,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_09840.jpg,9840,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_11670.jpg,11670,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_16410.jpg,16410,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_21450.jpg,21450,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10500.jpg,10500,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_19320.jpg,19320,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_09270.jpg,9270,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_18630.jpg,18630,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_22410.jpg,22410,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_18240.jpg,18240,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27990.jpg,27990,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_16830.jpg,16830,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_18030.jpg,18030,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_12060.jpg,12060,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_28110.jpg,28110,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Non-gameplay or insufficient visible gameplay.
+stardew_valley,run01,frame_26490.jpg,26490,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_09960.jpg,9960,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_06330.jpg,6330,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_05730.jpg,5730,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25110.jpg,25110,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_07800.jpg,7800,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_13680.jpg,13680,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_08970.jpg,8970,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21420.jpg,21420,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_15150.jpg,15150,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_10290.jpg,10290,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_14820.jpg,14820,1,provisional,0,0,0,1,1,0,0,1,0,0,0,0,0,0,1,,,0,0,1,0,0,0,
+stardew_valley,run01,frame_08580.jpg,8580,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_05700.jpg,5700,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_19740.jpg,19740,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_22950.jpg,22950,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23100.jpg,23100,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_12600.jpg,12600,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_16170.jpg,16170,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_26250.jpg,26250,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_20460.jpg,20460,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24360.jpg,24360,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10590.jpg,10590,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_18120.jpg,18120,1,provisional,,,,,,,,0,,,,,,,,,,,1,0,0,1,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_32010.jpg,32010,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14100.jpg,14100,1,provisional,,,,,,,,0,,,,,,,,,,,1,0,0,1,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_09720.jpg,9720,1,provisional,,,,,,,,0,,,,,,,,,,,1,0,0,1,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_21870.jpg,21870,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25830.jpg,25830,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20370.jpg,20370,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27840.jpg,27840,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20700.jpg,20700,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09180.jpg,9180,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_30330.jpg,30330,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25140.jpg,25140,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23010.jpg,23010,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_18840.jpg,18840,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23340.jpg,23340,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31140.jpg,31140,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10470.jpg,10470,1,provisional,0,0,0,1,1,0,0,,,0,,0,0,0,,,,0,0,1,0,0,0,Activity unclear in still frame.
+stardew_valley,run01,frame_12090.jpg,12090,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_26610.jpg,26610,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_13830.jpg,13830,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_22200.jpg,22200,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_23790.jpg,23790,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31650.jpg,31650,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20400.jpg,20400,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10950.jpg,10950,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14430.jpg,14430,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_19290.jpg,19290,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_32370.jpg,32370,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_08700.jpg,8700,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14070.jpg,14070,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_28050.jpg,28050,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27390.jpg,27390,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_30810.jpg,30810,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10860.jpg,10860,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_18900.jpg,18900,1,provisional,,,,,,,,0,,,,,,,,,,,0,1,0,1,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_26520.jpg,26520,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10410.jpg,10410,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_06150.jpg,6150,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23370.jpg,23370,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21270.jpg,21270,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26160.jpg,26160,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21210.jpg,21210,1,provisional,0,0,0,1,1,0,0,0,,1,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_13440.jpg,13440,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_08940.jpg,8940,1,provisional,,,,,,,,0,,,,,,,,,,,,,0,1,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_28020.jpg,28020,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_07110.jpg,7110,1,provisional,,,,,,,,0,,,,,,,,,,,1,0,0,1,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_22920.jpg,22920,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_06450.jpg,6450,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_27630.jpg,27630,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26550.jpg,26550,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31890.jpg,31890,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_21540.jpg,21540,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27540.jpg,27540,1,provisional,,,,,,,,0,,,,,,,,,,,1,0,0,1,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_17880.jpg,17880,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31260.jpg,31260,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31530.jpg,31530,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25380.jpg,25380,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_16500.jpg,16500,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_16320.jpg,16320,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24450.jpg,24450,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_31230.jpg,31230,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_06630.jpg,6630,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_32160.jpg,32160,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24810.jpg,24810,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09660.jpg,9660,0,provisional,,,,,,,,,,,,,,,,,,,,,,,,Loading or transition screen
+stardew_valley,run01,frame_30180.jpg,30180,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_13470.jpg,13470,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_06060.jpg,6060,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_15780.jpg,15780,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20280.jpg,20280,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27270.jpg,27270,1,provisional,,,,,,,,0,,,,,,,,,,,1,0,0,1,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_31290.jpg,31290,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_22980.jpg,22980,1,provisional,,,,,,,,0,,,,,,,,,,,0,1,0,1,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_13530.jpg,13530,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_23490.jpg,23490,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_28680.jpg,28680,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_18420.jpg,18420,1,provisional,,,,,,,,0,,,,,,,,,,,1,0,0,1,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_19170.jpg,19170,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_26640.jpg,26640,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_14880.jpg,14880,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_21690.jpg,21690,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_30210.jpg,30210,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14190.jpg,14190,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10890.jpg,10890,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27870.jpg,27870,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_07350.jpg,7350,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17910.jpg,17910,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29460.jpg,29460,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27450.jpg,27450,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_15450.jpg,15450,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29580.jpg,29580,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_10620.jpg,10620,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_17460.jpg,17460,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_24180.jpg,24180,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_23190.jpg,23190,1,provisional,,,,,,,,0,,,,,,,,,,,,,0,1,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_26370.jpg,26370,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_08280.jpg,8280,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_15390.jpg,15390,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29550.jpg,29550,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_32040.jpg,32040,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_16050.jpg,16050,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20160.jpg,20160,1,provisional,,,,,,,,0,,,,,,,,,,,,,0,1,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_12630.jpg,12630,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_30600.jpg,30600,1,provisional,,,,,,,,0,,,,,,,,,,,,,0,1,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_31800.jpg,31800,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_17610.jpg,17610,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_13650.jpg,13650,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_28440.jpg,28440,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14220.jpg,14220,1,provisional,,,,,,,,0,,,,,,,,,,,,,0,0,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_07920.jpg,7920,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_18600.jpg,18600,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14310.jpg,14310,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_22440.jpg,22440,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_22650.jpg,22650,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_26910.jpg,26910,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_17970.jpg,17970,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,1,0,
+stardew_valley,run01,frame_05820.jpg,5820,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_11250.jpg,11250,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_25500.jpg,25500,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_19140.jpg,19140,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_20940.jpg,20940,1,provisional,,,,,,,,0,,,,,,,,,,,,,0,1,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_17520.jpg,17520,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_06900.jpg,6900,1,provisional,,,,,,,,0,,,,,,,,,,,,,0,0,,Interface obscures gameplay presentation.
+stardew_valley,run01,frame_29610.jpg,29610,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_09900.jpg,9900,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,1,0,
+stardew_valley,run01,frame_06750.jpg,6750,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_21660.jpg,21660,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_31440.jpg,31440,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_19440.jpg,19440,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14040.jpg,14040,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27120.jpg,27120,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_27930.jpg,27930,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_14010.jpg,14010,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_29370.jpg,29370,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_28290.jpg,28290,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_23280.jpg,23280,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_22560.jpg,22560,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,0,1,0,0,0,
+stardew_valley,run01,frame_13980.jpg,13980,1,provisional,0,0,0,1,1,0,0,0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_30780.jpg,30780,1,provisional,0,0,0,1,1,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,
+stardew_valley,run01,frame_19860.jpg,19860,1,provisional,0,0,0,1,1,0,0,0,,0,,0,0,0,0,0,0,0,1,0,0,0,0,

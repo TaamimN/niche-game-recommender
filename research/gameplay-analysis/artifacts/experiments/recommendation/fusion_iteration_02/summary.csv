@@ -1,0 +1,76 @@
+query,method,visual_weight,eligible_candidates,moved_candidates,top_overlap_metadata,top_overlap_fused,top_k_set_changes
+terraria,raw_clip,0.0,2,0,Stardew Valley,Stardew Valley,0
+terraria,raw_clip,0.25,2,0,Stardew Valley,Stardew Valley,0
+terraria,raw_clip,0.5,2,0,Stardew Valley,Stardew Valley,0
+terraria,raw_clip,0.75,2,2,Stardew Valley,Hollow Knight,1
+terraria,raw_clip,1.0,2,2,Stardew Valley,Hollow Knight,1
+terraria,logistic,0.0,2,0,Stardew Valley,Stardew Valley,0
+terraria,logistic,0.25,2,0,Stardew Valley,Stardew Valley,0
+terraria,logistic,0.5,2,0,Stardew Valley,Stardew Valley,0
+terraria,logistic,0.75,2,2,Stardew Valley,Hollow Knight,1
+terraria,logistic,1.0,2,2,Stardew Valley,Hollow Knight,1
+terraria,zero_shot,0.0,2,0,Stardew Valley,Stardew Valley,0
+terraria,zero_shot,0.25,2,0,Stardew Valley,Stardew Valley,0
+terraria,zero_shot,0.5,2,0,Stardew Valley,Stardew Valley,0
+terraria,zero_shot,0.75,2,2,Stardew Valley,Hollow Knight,1
+terraria,zero_shot,1.0,2,2,Stardew Valley,Hollow Knight,1
+terraria,centered_clip,0.0,2,0,Stardew Valley,Stardew Valley,0
+terraria,centered_clip,0.25,2,0,Stardew Valley,Stardew Valley,0
+terraria,centered_clip,0.5,2,0,Stardew Valley,Stardew Valley,0
+terraria,centered_clip,0.75,2,2,Stardew Valley,Hollow Knight,1
+terraria,centered_clip,1.0,2,2,Stardew Valley,Hollow Knight,1
+terraria,centered_plus_logistic,0.0,2,0,Stardew Valley,Stardew Valley,0
+terraria,centered_plus_logistic,0.25,2,0,Stardew Valley,Stardew Valley,0
+terraria,centered_plus_logistic,0.5,2,0,Stardew Valley,Stardew Valley,0
+terraria,centered_plus_logistic,0.75,2,2,Stardew Valley,Hollow Knight,1
+terraria,centered_plus_logistic,1.0,2,2,Stardew Valley,Hollow Knight,1
+hollow_knight,raw_clip,0.0,2,0,Terraria,Terraria,0
+hollow_knight,raw_clip,0.25,2,0,Terraria,Terraria,0
+hollow_knight,raw_clip,0.5,2,0,Terraria,Terraria,0
+hollow_knight,raw_clip,0.75,2,0,Terraria,Terraria,0
+hollow_knight,raw_clip,1.0,2,0,Terraria,Terraria,0
+hollow_knight,logistic,0.0,2,0,Terraria,Terraria,0
+hollow_knight,logistic,0.25,2,0,Terraria,Terraria,0
+hollow_knight,logistic,0.5,2,0,Terraria,Terraria,0
+hollow_knight,logistic,0.75,2,0,Terraria,Terraria,0
+hollow_knight,logistic,1.0,2,0,Terraria,Terraria,0
+hollow_knight,zero_shot,0.0,2,0,Terraria,Terraria,0
+hollow_knight,zero_shot,0.25,2,0,Terraria,Terraria,0
+hollow_knight,zero_shot,0.5,2,0,Terraria,Terraria,0
+hollow_knight,zero_shot,0.75,2,0,Terraria,Terraria,0
+hollow_knight,zero_shot,1.0,2,0,Terraria,Terraria,0
+hollow_knight,centered_clip,0.0,2,0,Terraria,Terraria,0
+hollow_knight,centered_clip,0.25,2,0,Terraria,Terraria,0
+hollow_knight,centered_clip,0.5,2,0,Terraria,Terraria,0
+hollow_knight,centered_clip,0.75,2,0,Terraria,Terraria,0
+hollow_knight,centered_clip,1.0,2,0,Terraria,Terraria,0
+hollow_knight,centered_plus_logistic,0.0,2,0,Terraria,Terraria,0
+hollow_knight,centered_plus_logistic,0.25,2,0,Terraria,Terraria,0
+hollow_knight,centered_plus_logistic,0.5,2,0,Terraria,Terraria,0
+hollow_knight,centered_plus_logistic,0.75,2,0,Terraria,Terraria,0
+hollow_knight,centered_plus_logistic,1.0,2,0,Terraria,Terraria,0
+stardew_valley,raw_clip,0.0,2,0,Terraria,Terraria,0
+stardew_valley,raw_clip,0.25,2,0,Terraria,Terraria,0
+stardew_valley,raw_clip,0.5,2,0,Terraria,Terraria,0
+stardew_valley,raw_clip,0.75,2,0,Terraria,Terraria,0
+stardew_valley,raw_clip,1.0,2,0,Terraria,Terraria,0
+stardew_valley,logistic,0.0,2,0,Terraria,Terraria,0
+stardew_valley,logistic,0.25,2,0,Terraria,Terraria,0
+stardew_valley,logistic,0.5,2,0,Terraria,Terraria,0
+stardew_valley,logistic,0.75,2,0,Terraria,Terraria,0
+stardew_valley,logistic,1.0,2,0,Terraria,Terraria,0
+stardew_valley,zero_shot,0.0,2,0,Terraria,Terraria,0
+stardew_valley,zero_shot,0.25,2,0,Terraria,Terraria,0
+stardew_valley,zero_shot,0.5,2,0,Terraria,Terraria,0
+stardew_valley,zero_shot,0.75,2,0,Terraria,Terraria,0
+stardew_valley,zero_shot,1.0,2,0,Terraria,Terraria,0
+stardew_valley,centered_clip,0.0,2,0,Terraria,Terraria,0
+stardew_valley,centered_clip,0.25,2,0,Terraria,Terraria,0
+stardew_valley,centered_clip,0.5,2,0,Terraria,Terraria,0
+stardew_valley,centered_clip,0.75,2,2,Terraria,Hollow Knight,1
+stardew_valley,centered_clip,1.0,2,2,Terraria,Hollow Knight,1
+stardew_valley,centered_plus_logistic,0.0,2,0,Terraria,Terraria,0
+stardew_valley,centered_plus_logistic,0.25,2,0,Terraria,Terraria,0
+stardew_valley,centered_plus_logistic,0.5,2,0,Terraria,Terraria,0
+stardew_valley,centered_plus_logistic,0.75,2,0,Terraria,Terraria,0
+stardew_valley,centered_plus_logistic,1.0,2,0,Terraria,Terraria,0
