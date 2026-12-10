@@ -4,9 +4,9 @@ Lodestone recommends games using a **k-nearest neighbors (KNN) model** built on 
 You pick up to 5 games you like. The model finds the games whose tags line up most closely with yours
 and hands the top 200 to the ranking step, which pushes smaller "hidden gem" games up.
 
-- Model code: [`model/knn_model.py`](../../model/knn_model.py)
-- Checks and numbers: [`model/evaluate.py`](../../model/evaluate.py)
-- Data: [`data/cleaned_games.csv`](../../data/cleaned_games.csv) (1,614 Steam games)
+- Model code: [`model/knn_model.py`](../../../model/knn_model.py)
+- Checks and numbers: [`model/evaluate.py`](../../../model/evaluate.py)
+- Data: [`data/cleaned_games.csv`](../../../data/cleaned_games.csv) (1,614 Steam games)
 
 > The step-by-step pictures use a **simplified example**: 4 games and 8 of the 2,727 tags the real model uses.
 > The method is the same; the real scores are smaller because real games share fewer of their many tags.
@@ -18,7 +18,7 @@ and hands the top 200 to the ranking step, which pushes smaller "hidden gem" gam
 Picture every game as a dot on a map, where games with similar tags sit close together.
 KNN means: give it the games you love, and it returns the **k nearest** dots. We keep k = 200.
 
-![Map of all 1,614 games. A souls-like player's picks are orange; the model's top matches are green.](images/game-map.png)
+![Map of all 1,614 games. A souls-like player's picks are orange; the model's top matches are green.](game-map.png)
 
 *Real map of our dataset. Orange = a player's picks (Dark Souls III, Elden Ring, Sekiro, Hollow Knight, Dark Souls II). Green = the model's top matches. Only nearness on the map means something; the directions don't.*
 
@@ -30,23 +30,23 @@ There is **no training**. The model just measures how close games are, so adding
 
 **Step 1 · Every game is a list of tags.** The model never looks at pictures, prices, or reviews.
 
-![Step 1: games as tag lists](images/01-tags.png)
+![Step 1: games as tag lists](01-tags.png)
 
 **Step 2 · Yes/no grid.** One column per tag: 1 = the game has it, 0 = it doesn't. Each row is that game's *vector* (a list of numbers in a fixed order).
 
-![Step 2: yes/no grid](images/02-yes-no-grid.png)
+![Step 2: yes/no grid](02-yes-no-grid.png)
 
 **Step 3 · TF-IDF weights.** Rare tags count more than common ones, and each row is scaled to the same size. (Section 4 shows exactly how.)
 
-![Step 3: TF-IDF weights](images/03-tfidf-weights.png)
+![Step 3: TF-IDF weights](03-tfidf-weights.png)
 
 **Step 4 · Compare.** Multiply two games tag by tag, then add it up. That total is the match score.
 
-![Step 4: compare with cosine similarity](images/04-compare.png)
+![Step 4: compare with cosine similarity](04-compare.png)
 
 **Step 5 · Keep the nearest.** Sort every game by score and keep the top k.
 
-![Step 5: nearest neighbors](images/05-nearest.png)
+![Step 5: nearest neighbors](05-nearest.png)
 
 ---
 
@@ -87,8 +87,8 @@ Its size is √(4.75² + 4.17² + 2.70² + 5.30² + 1.26²) = **8.77**.
 Dividing each weight by 8.77 gives **0.54, 0.48, 0.31, 0.60, 0.14**, the numbers in step 3.
 Scaling stops a game with 40 tags from winning just because it has more tags.
 
-![How one cell (0.54) was calculated](images/03b-weight-detail.png)
-![The weight math in full](images/06-math-weights.png)
+![How one cell (0.54) was calculated](03b-weight-detail.png)
+![The weight math in full](06-math-weights.png)
 
 ### 4c. Match score (cosine similarity)
 
@@ -103,7 +103,7 @@ Dark Souls III vs Wo Long:
 With several picks, the model scores each pick and takes the **average**.
 Real example: Wo Long scores 0.40, 0.51, 0.33, 0.22, 0.38 against the five souls-like picks, which averages to **0.368**, the #1 result.
 
-![How the 0.80 score was added up](images/04b-score-detail.png)
+![How the 0.80 score was added up](04b-score-detail.png)
 
 ### 4d. The "Match strength %" on the site
 
@@ -116,7 +116,7 @@ match strength  = 50 + 50 × √(final score), capped at 99%
 
 So 85% means "a strong final score," not "85% of tags shared."
 
-![From multiply-and-add to a match score](images/07-math-match-score.png)
+![From multiply-and-add to a match score](07-math-match-score.png)
 
 ---
 
@@ -152,7 +152,7 @@ Our goal is surfacing games few people have played, so the model has to work **w
 | Logistic regression, decision tree, random forest | Labeled yes/no answers | Only with labels | Partly | Yes; answers yes/no, not "most alike" |
 | Neural network | Lots of data and computing | Not with 1,614 games | Hard (black box) | Heavy |
 
-![Why KNN](images/08-why-knn.png)
+![Why KNN](08-why-knn.png)
 
 ---
 
@@ -170,7 +170,7 @@ Our goal is surfacing games few people have played, so the model has to work **w
 - **Doesn't learn taste.** Why: it never sees what players click, keep, or finish.
 - **A data bug hurts small games.** Why: when tags, genres, and features were combined, they were joined with spaces instead of commas, creating "glued" junk tags (e.g. `remote play on tv souls-like dark fantasy lore-rich`) that can't match anything.
 
-![Strengths and weaknesses](images/09-strengths-weaknesses.png)
+![Strengths and weaknesses](09-strengths-weaknesses.png)
 
 ---
 
@@ -181,7 +181,7 @@ Our goal is surfacing games few people have played, so the model has to work **w
 3. **Add tags from gameplay footage (CLIP)**, giving small games more tags.
 4. **Learn from player feedback** (approve / reject clicks) once there's enough data.
 
-![How to improve](images/10-how-to-improve.png)
+![How to improve](10-how-to-improve.png)
 
 ---
 

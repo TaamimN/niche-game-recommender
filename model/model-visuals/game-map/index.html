@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lodestone Game Map</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+/* VOICE: a field tool for exploring our catalog; short labels, plain words.
+   IDEA: a survey map of the cave: every game a rock sample, its neighbors lit like a vein.
+   PICTURE: the map itself, large, with the chosen game and its nearest games connected.
+   COLOUR and TYPE: Lodestone cave dark and copper; aqua for neighbors. Fraunces + DM Sans.
+   LAYOUT: search on top, map left, nearest-games list right; stacks on phones. */
+:root{color-scheme:dark;--bg:#111411;--bg2:#181c18;--line:#2a302a;--ink:#ece9e2;--dim:#a19e95;--cu:#e76624;--aq:#00a888;--gr:#4a514a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1{font-family:Fraunces,Georgia,serif;font-size:clamp(28px,4vw,40px);line-height:1.08;margin:0 0 6px}
+p{margin:0;max-width:72ch}.dim{color:var(--dim)}.small{font-size:13.5px;color:var(--dim)}
+button,select{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--cu);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:24px max(4vw,16px) 12px;max-width:1400px;margin:0 auto}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.srch{position:relative;flex:1 1 300px;max-width:420px}
+#q{width:100%;font:16px "DM Sans",sans-serif;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+#sugg{list-style:none;margin:4px 0 0;padding:4px;position:absolute;left:0;right:0;top:100%;z-index:5;background:#0b0d0b;border:1px solid var(--line);border-radius:10px;display:none;max-height:320px;overflow:auto}
+#sugg li{padding:9px 10px;border-radius:6px;cursor:pointer}
+#sugg li[aria-selected=true],#sugg li:hover{background:#2a1a10}
+</style>
+<header>
+ <h1>Lodestone game map</h1>
+ <p class="dim">All <span id="ng">1,614</span> games in our dataset. Games with similar tags sit close together. Search or click a game to see its nearest games, the same ones our model would recommend if you picked only that game.</p>
+ <div class="ctrl">
+  <div class="srch"><input id="q" autocomplete="off" placeholder="Search a game, e.g. hollow knight" aria-label="Search a game" role="combobox" aria-expanded="false" aria-controls="sugg"><ul id="sugg" role="listbox"></ul></div>
+  <label class="small" for="k">Show</label>
+  <select id="k"><option value="5">5 nearest</option><option value="10" selected>10 nearest</option><option value="20">20 nearest</option></select>
+ </div>
+</header>
+
+<style>
+main{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;padding:8px max(4vw,16px) 32px;max-width:1400px;margin:0 auto}
+.mapbox{position:relative;background:radial-gradient(ellipse at 50% 40%,#1b211b,#0c0f0c 75%);border:1px solid var(--line);border-radius:14px;aspect-ratio:1/0.8;width:100%}
+.mapbox canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
+.mapbox canvas.drag{cursor:grabbing}
+#tip{position:absolute;pointer-events:none;background:#0b0d0b;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13.5px;max-width:240px;display:none;z-index:2;line-height:1.4}
+.zoom{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px;z-index:3}
+.zoom button{width:44px;padding:0;font-size:20px;background:rgba(17,20,17,.9)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--dim);margin-top:10px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+ <section>
+  <div class="mapbox" id="fig"><canvas id="map" aria-label="Map of all games; similar games sit close together"></canvas><div id="tip"></div>
+   <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button><button id="zre" aria-label="Reset view" style="font-size:15px">&#8634;</button></div>
+  </div>
+  <div class="legend"><span><i style="background:var(--cu)"></i>Selected game</span><span><i style="background:var(--aq)"></i>Its nearest games</span><span><i style="background:var(--gr)"></i>Every other game</span></div>
+  <p class="small" style="margin-top:8px">Scroll or pinch to zoom, drag to move. The map squeezes each game’s ~2,700 tag numbers into 2 so it can be drawn (t-SNE). Only nearness means something; left/right and up/down don’t. The list on the right uses the full numbers, so it’s the exact answer.</p>
+ </section>
+
+<style>
+.panel{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:18px}
+.sel h2{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.15;margin:4px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chips span{border:1px solid var(--line);border-radius:6px;padding:2px 8px;font-size:13.5px}
+.chips span.on{border-color:var(--aq);color:#bff0e2}
+.nlist{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.nlist li{border-top:1px solid var(--line);padding-top:10px}
+.nlist button{all:unset;cursor:pointer;display:block;width:100%;border-radius:8px}
+.nlist button:focus-visible{outline:2px solid var(--cu);outline-offset:2px}
+.row1{display:flex;gap:10px;align-items:baseline}
+.row1 b{font-weight:500;flex:1}
+.score{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{height:8px;background:#1d221d;border-radius:4px;margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--aq);border-radius:4px}
+a{color:#f2a172}
+</style>
+ <aside class="panel" aria-live="polite">
+  <div class="sel" id="sel"><p class="dim">Loading the game map…</p></div>
+  <ol class="nlist" id="list"></ol>
+  <p class="small" style="margin-top:14px">Score = cosine similarity from <code>model/knn_model.py</code>, from 0 (no shared tags) to 1 (identical). Tags in green are shared with the selected game.</p>
+ </aside>
+</main>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/[™®©]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+let D=null,sel=-1,K=10,hover=-1,NN=[];
+const cv=$('#map'),fig=$('#fig'),tip=$('#tip');
+let W=0,H=0,V={k:1,x:0,y:0};
+const base=(i)=>[18+D.pts[i][0]*(W-36),18+(1-D.pts[i][1])*(H-36)];
+const P=(i)=>{const[b,c]=base(i);return[b*V.k+V.x,c*V.k+V.y]};
+function draw(){
+  if(!D)return;W=fig.clientWidth;H=fig.clientHeight;const dpr=window.devicePixelRatio||1;
+  cv.width=W*dpr;cv.height=H*dpr;const c=cv.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,H);
+  const nb=sel>=0?D.pts[sel][6].slice(0,K):[],nbs=new Set(nb),r=(W<520?2:2.6)*Math.min(1.8,Math.sqrt(V.k));
+  c.fillStyle='#4a514a';
+  for(let i=0;i<D.n;i++){if(i===sel||nbs.has(i))continue;const[x,y]=P(i);if(x<-5||y<-5||x>W+5||y>H+5)continue;c.beginPath();c.arc(x,y,r,0,7);c.fill();}
+  if(sel>=0){const[sx,sy]=P(sel);c.strokeStyle='rgba(0,168,136,.5)';c.lineWidth=1.2;
+    nb.forEach(j=>{const[x,y]=P(j);c.beginPath();c.moveTo(sx,sy);c.lineTo(x,y);c.stroke();});
+    const dot=(i,col,rad)=>{const[x,y]=P(i);c.beginPath();c.arc(x,y,rad+2,0,7);c.fillStyle='#0c0f0c';c.fill();c.beginPath();c.arc(x,y,rad,0,7);c.fillStyle=col;c.fill();};
+    nb.forEach(j=>dot(j,'#00a888',r+2.4));dot(sel,'#e76624',r+4);
+    c.font='500 13px "DM Sans",sans-serif';c.textBaseline='middle';const t=D.pts[sel][2].replace(/[™®]/g,'').slice(0,30),w=c.measureText(t).width,lx=sx+w+16>W?sx-w-12:sx+11;
+    c.fillStyle='rgba(12,15,12,.88)';c.fillRect(lx-4,sy-10,w+8,20);c.fillStyle='#ece9e2';c.fillText(t,lx,sy);}
+  if(hover>=0){const[x,y]=P(hover);c.beginPath();c.arc(x,y,7,0,7);c.strokeStyle='#ece9e2';c.lineWidth=1.5;c.stroke();}
+}
+const ro=new ResizeObserver(draw);ro.observe(fig);
+function zoomAt(f,cx,cy){const k=Math.min(14,Math.max(1,V.k*f)),q=k/V.k;V.x=cx-(cx-V.x)*q;V.y=cy-(cy-V.y)*q;V.k=k;if(k===1)V={k:1,x:0,y:0};draw();}
+function centerOn(i){const k=Math.max(V.k,2.5),[bx,by]=base(i);V={k,x:W/2-bx*k,y:H/2-by*k};}
+function panel(){
+  const p=D.pts[sel],mine=new Set(p[5]);
+  $('#sel').innerHTML=`<p class="small">Selected game</p><h2>${esc(p[2])}</h2><p class="small">${p[4].toLocaleString('en-US')} reviews · <a href="https://store.steampowered.com/app/${p[3]}/" target="_blank" rel="noopener">Steam page</a></p><div class="chips">${p[5].map(t=>`<span>${esc(D.tags[t])}</span>`).join('')}</div>`;
+  const top=p[7][0]||1;
+  $('#list').innerHTML=p[6].slice(0,K).map((j,k)=>{const q=D.pts[j],shared=q[5].filter(t=>mine.has(t));
+    return `<li><button data-i="${j}"><div class="row1"><span class="dim">${k+1}</span><b>${esc(q[2])}</b><span class="score">${p[7][k].toFixed(3)}</span></div><div class="bar"><i style="width:${(p[7][k]/top*100).toFixed(0)}%"></i></div><div class="chips">${shared.slice(0,6).map(t=>`<span class="on">${esc(D.tags[t])}</span>`).join('')}${shared.length>6?`<span>+${shared.length-6} more</span>`:''}</div></button></li>`;}).join('');
+  $('#list').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>pick(+b.dataset.i,true)));
+}
+function pick(i,center){sel=i;if(center)centerOn(i);$('#q').value=D.pts[i][2];panel();draw();}
+function nearest(ev){const b=cv.getBoundingClientRect(),mx=ev.clientX-b.left,my=ev.clientY-b.top;let best=-1,bd=196;for(let i=0;i<D.n;i++){const[x,y]=P(i),d=(x-mx)**2+(y-my)**2;if(d<bd){bd=d;best=i}}return[best,mx,my];}
+cv.addEventListener('mousemove',ev=>{if(!D)return;const[i,mx,my]=nearest(ev);if(i!==hover){hover=i;draw();}
+  if(i<0){tip.style.display='none';return}const p=D.pts[i];tip.innerHTML=`<b>${esc(p[2])}</b><br>${p[4].toLocaleString('en-US')} reviews<br><span class="dim">${p[5].slice(0,4).map(t=>esc(D.tags[t])).join(', ')}</span>`;
+  tip.style.display='block';tip.style.left=Math.min(mx+14,W-250)+'px';tip.style.top=(my+14>H-90?my-90:my+14)+'px';});
+cv.addEventListener('mouseleave',()=>{hover=-1;tip.style.display='none';draw();});
+const ptrs=new Map();let moved=0,pinch=0;
+cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,[e.clientX,e.clientY]);moved=0;if(ptrs.size===2){const[a,b]=[...ptrs.values()];pinch=Math.hypot(a[0]-b[0],a[1]-b[1]);}});
+cv.addEventListener('pointermove',e=>{if(!ptrs.has(e.pointerId))return;const o=ptrs.get(e.pointerId);ptrs.set(e.pointerId,[e.clientX,e.clientY]);
+  if(ptrs.size===2){const[a,b]=[...ptrs.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]),r=cv.getBoundingClientRect();if(pinch)zoomAt(d/pinch,(a[0]+b[0])/2-r.left,(a[1]+b[1])/2-r.top);pinch=d;moved=99;return;}
+  const dx=e.clientX-o[0],dy=e.clientY-o[1];moved+=Math.abs(dx)+Math.abs(dy);if(V.k>1&&moved>4){cv.classList.add('drag');V.x+=dx;V.y+=dy;draw();}});
+const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=0;cv.classList.remove('drag');};
+cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('click',ev=>{if(!D||moved>4)return;const[i]=nearest(ev);if(i>=0)pick(i,false);});
+cv.addEventListener('wheel',e=>{if(!D)return;e.preventDefault();const b=cv.getBoundingClientRect();zoomAt(e.deltaY<0?1.25:0.8,e.clientX-b.left,e.clientY-b.top);},{passive:false});
+$('#zin').addEventListener('click',()=>zoomAt(1.5,W/2,H/2));$('#zout').addEventListener('click',()=>zoomAt(1/1.5,W/2,H/2));$('#zre').addEventListener('click',()=>{V={k:1,x:0,y:0};draw();});
+$('#k').addEventListener('change',e=>{K=+e.target.value;if(sel>=0){panel();draw();}});
+const qi=$('#q'),su=$('#sugg');let hits=[],hs=-1;
+function show(){const q=norm(qi.value);if(!D||!q){su.style.display='none';qi.setAttribute('aria-expanded','false');return}
+  const w=q.split(' ');hits=[];NN.forEach((n,i)=>{if(w.every(x=>n.includes(x)))hits.push([n.startsWith(q)?0:n.includes(q)?1:2,D.pts[i][4],i])});
+  hits.sort((a,b)=>a[0]-b[0]||b[1]-a[1]);hits=hits.slice(0,8).map(h=>h[2]);hs=hits.length?0:-1;
+  su.innerHTML=hits.length?hits.map((i,k)=>`<li role="option" data-i="${i}" aria-selected="${k===hs}">${esc(D.pts[i][2])}</li>`).join(''):'<li aria-disabled="true" class="dim">No game matches that</li>';
+  su.style.display='block';qi.setAttribute('aria-expanded','true');}
+qi.addEventListener('input',show);qi.addEventListener('focus',()=>{qi.select();show();});
+qi.addEventListener('keydown',e=>{if(su.style.display!=='block')return;
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!hits.length)return;hs=(hs+(e.key==='ArrowDown'?1:-1)+hits.length)%hits.length;su.querySelectorAll('li').forEach((li,k)=>li.setAttribute('aria-selected',String(k===hs)));}
+  else if(e.key==='Enter'){e.preventDefault();if(hs>=0){su.style.display='none';pick(hits[hs],true);}}else if(e.key==='Escape')su.style.display='none';});
+su.addEventListener('mousedown',e=>{const li=e.target.closest('li[data-i]');if(li){e.preventDefault();su.style.display='none';pick(+li.dataset.i,true);}});
+qi.addEventListener('blur',()=>setTimeout(()=>{su.style.display='none'},150));
+fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;NN=d.pts.map(p=>norm(p[2]));$('#ng').textContent=d.n.toLocaleString('en-US');
+  const start=d.pts.findIndex(p=>p[2]==='DARK SOULS™ III');pick(start>=0?start:0,false);
+}).catch(()=>{$('#sel').innerHTML='<p>Couldn’t load <code>data.json</code>. Open this page through a local server (see README.md in this folder), not by double-clicking it.</p>';});
+}
+</script>
+</body>
+</html>
