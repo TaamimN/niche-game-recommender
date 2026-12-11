@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState, type WheelEvent } from "react";
 import { AdditionPanel } from "./components/AdditionPanel";
 import { GameSearch } from "./components/GameSearch";
 import { HowItWorks } from "./components/HowItWorks";
@@ -9,6 +9,12 @@ import { demoDetails, demoGames, demoRecommendations } from "./data/demoData";
 import type { GameDetails, GameSummary, Recommendation } from "./types/game";
 
 const displayMatchStrength = (score: number) => Math.min(99, Math.round(50 + 50 * Math.sqrt(Math.max(0, score))));
+const landingDepths = [
+  { label: "Above Ground", recommendationIndex: 0 },
+  { label: "Caverns", recommendationIndex: 2 },
+  { label: "Buried Treasure", recommendationIndex: 4 },
+];
+const landingFavorites = [demoGames[0], demoGames[2], demoGames[4]];
 
 export default function App() {
   const [step, setStep] = useState(0);
@@ -27,10 +33,23 @@ export default function App() {
   const [demoMode, setDemoMode] = useState(false);
   const [demoNotice, setDemoNotice] = useState(false);
   const [showHow, setShowHow] = useState(false);
+  const [landingDepth, setLandingDepth] = useState(1);
+  const depthWheelLocked = useRef(false);
 
   const startReal = () => { setDemoMode(false); setDemoNotice(false); setSelected([]); setRecommendations([]); setActiveGame(null); setStep(1); setShowHow(false); };
   const startDemo = () => { setDemoMode(true); setDemoNotice(false); setSelected(demoGames); setRecommendations([]); setActiveGame(null); setStep(1); };
   const blockDemoEdit = () => { setDemoNotice(true); };
+  const selectLandingDepth = (index: number) => {
+    setLandingDepth(index);
+    setDepth(landingDepths[index].recommendationIndex);
+  };
+  const changeDepthWithWheel = (event: WheelEvent<HTMLElement>) => {
+    event.preventDefault();
+    if (depthWheelLocked.current || Math.abs(event.deltaY) <= Math.abs(event.deltaX) || Math.abs(event.deltaY) < 8) return;
+    depthWheelLocked.current = true;
+    setDepth((current) => Math.max(0, Math.min(levels.length - 1, current + (event.deltaY > 0 ? 1 : -1))));
+    window.setTimeout(() => { depthWheelLocked.current = false; }, 220);
+  };
 
   const addGame = (game: GameSummary) => {
     if (demoMode) { blockDemoEdit(); return; }
@@ -83,14 +102,21 @@ export default function App() {
     <main className="slide-viewport">
       <div className="slide-track" style={{ transform: `translateX(-${step * 100}vw)` }}>
         <section className="slide landing-slide" aria-hidden={step !== 0}>
-          <div className="slide-inner landing-inner"><span className="eyebrow">Independent game discovery</span><h1><strong>Lodestone</strong><small>Niche Game Finder</small></h1><p>Pick your current favorites and find your next ones.</p><div className="landing-actions"><button className="primary slide-cta" type="button" onClick={startReal}>Start exploring</button><button className="secondary-button" type="button" onClick={startDemo}>Try the demo</button><button className="secondary-button how-button" type="button" onClick={() => setShowHow(true)}>How this works</button></div></div>
+          <div className="slide-inner landing-inner">
+            <div className="landing-copy"><span className="eyebrow">Independent Game Discovery</span><h1><strong>Lodestone</strong><small>Niche Game Finder</small></h1><p>Pick your current favorites and find your next ones.</p><div className="landing-actions"><button className="primary slide-cta" type="button" onClick={startReal}>Start Exploring</button><button className="secondary-button" type="button" onClick={startDemo}>Try the Demo</button><button className="secondary-button how-button" type="button" onClick={() => setShowHow(true)}>How It Works</button></div></div>
+            <aside className="landing-preview" aria-label="Quick recommendation preview">
+              <div className="preview-inputs"><div className="preview-heading"><span>Fixed Favorites</span></div><div className="preview-favorites">{landingFavorites.map((game) => <div className="preview-favorite" key={game.steam_app_id}><img src={steamHeaderUrl(game.steam_app_id)} alt="" /><strong>{game.name}</strong></div>)}</div></div>
+              <div className="preview-depth"><span>Depth</span>{landingDepths.map((option, index) => <button type="button" className={landingDepth === index ? "active" : ""} aria-pressed={landingDepth === index} onClick={() => selectLandingDepth(index)} key={option.label}><i>{String(index + 1).padStart(2, "0")}</i><strong>{option.label}</strong></button>)}</div>
+              <div className="preview-results" key={landingDepth}><div className="preview-heading"><span>Recommendations</span></div><div className="preview-result-list">{demoRecommendations[landingDepths[landingDepth].recommendationIndex].slice(0, 3).map((game, index) => <a href={`https://store.steampowered.com/app/${game.steam_app_id}/`} target="_blank" rel="noopener noreferrer" key={game.steam_app_id}><b>{String(index + 1).padStart(2, "0")}</b><img src={steamHeaderUrl(game.steam_app_id)} alt="" /><span><strong>{game.name}</strong><small>{displayMatchStrength(game.score)}% match · {Math.round(game.positive_ratio * 100)}% positive</small></span></a>)}</div></div>
+            </aside>
+          </div>
         </section>
 
         <section className="slide selection-slide" aria-hidden={step !== 1}>
           <div className="slide-inner stage-layout"><div className="stage-copy"><span className="eyebrow">01 · Your games</span><h2>Top 5 all-timers<br />(on Steam)</h2><p>{demoMode ? "This fixed roguelike lineup keeps the presentation demo consistent and completely offline." : "Choose up to five games. We use them as the starting point for your search."}</p>{demoMode && <span className="demo-label">Demo lineup</span>}</div><div className="stage-control"><div className="demo-search-wrap"><GameSearch selected={selected} onSelect={addGame} onRequest={openRequest} disabled={demoMode} />{demoMode && <button className="demo-search-lock" type="button" onClick={blockDemoEdit} aria-label="Demo games are locked. Show full experience option." />}</div><div className="favorite-slots" aria-live="polite">{Array.from({ length: 5 }, (_, index) => { const game = selected[index]; return game ? <div className={`favorite-slot filled ${removingGameId === game.steam_app_id ? "removing" : ""}`} key={game.steam_app_id}><img src={steamHeaderUrl(game.steam_app_id)} alt="" onError={(event) => { event.currentTarget.style.display = "none"; }} /><span className="selected-shade" aria-hidden="true" /><strong>{game.name}</strong><button type="button" disabled={removingGameId !== null} aria-label={`Remove ${game.name}`} onClick={() => removeGame(game.steam_app_id)}>×</button></div> : <div className="favorite-slot empty" key={`empty-${index}`} aria-label={`Empty favorite slot ${index + 1}`}><span>{String(index + 1).padStart(2, "0")}</span><small>Empty slot</small></div>; })}</div>{demoNotice && <div className="demo-notice" role="status"><span>This lineup is fixed for the offline demo. Interested in choosing your own games?</span><button className="text-button" type="button" onClick={startReal}>Try the real thing</button></div>}{error && <p className="error" role="alert">{error}</p>}<div className="slide-actions"><button className="text-button" type="button" onClick={() => setStep(0)}>Back</button><button className="primary" type="button" disabled={!selected.length} onClick={() => { setError(""); setStep(2); }}>Choose depth</button></div></div></div>
         </section>
 
-        <section className="slide depth-slide" aria-hidden={step !== 2}>
+        <section className="slide depth-slide" aria-hidden={step !== 2} onWheel={changeDepthWithWheel}>
           <div className="slide-inner stage-layout"><div className="stage-copy"><span className="eyebrow">02 · Depth</span><h2>How deep would you like to dig?</h2><p>Find favorites or the next big thing.</p></div><div className="stage-control depth-control"><NicheScale index={depth} onChange={setDepth} /><div className="slide-actions"><button className="text-button" type="button" onClick={() => setStep(1)}>Back</button><button className="primary" type="button" disabled={loading} onClick={generate}>{loading ? "Calculating…" : "Calculate report"}</button></div>{error && <p className="error" role="alert">{error}</p>}</div></div>
         </section>
 

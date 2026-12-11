@@ -455,6 +455,55 @@ footer { justify-content:flex-start; }
 .landing-actions .slide-cta { margin:0; }
 .secondary-button { min-height:50px; padding:14px 24px; color:var(--ink); border:1px solid color-mix(in srgb,var(--gem-primary) 55%,var(--line)); background:rgba(255,255,255,.025); cursor:pointer; font-weight:600; }
 .secondary-button:hover { color:#111; background:var(--gem-primary); border-color:var(--gem-primary); }
+.landing-actions:has(.secondary-button:is(:hover,:focus-visible)) .slide-cta { color:var(--ink); background:rgba(255,255,255,.025); border-color:color-mix(in srgb,var(--gem-primary) 55%,var(--line)); box-shadow:none; }
+
+/* Landing-page recommendation preview */
+.landing-inner { display:grid; grid-template-columns:minmax(390px,.8fr) minmax(570px,1.2fr); gap:clamp(34px,4.5vw,76px); align-items:center; padding:30px 0 46px; }
+.landing-copy { min-width:0; }
+.landing-copy>p { color:var(--muted); font-size:1.08rem; line-height:1.6; max-width:520px; margin:28px 0; }
+.landing-copy h1 strong { font-size:clamp(4rem,6.7vw,7rem); }
+.landing-preview { align-self:center; height:min(580px,calc(100dvh - 144px)); min-height:470px; display:grid; grid-template-columns:minmax(0,1fr) 132px; grid-template-rows:minmax(0,.94fr) minmax(0,1.06fr); gap:10px; }
+.preview-inputs,.preview-depth,.preview-results { border:1px solid color-mix(in srgb,var(--gem-primary) 35%,var(--line)); background:color-mix(in srgb,var(--panel) 90%,transparent); }
+.preview-inputs { min-width:0; padding:18px; }
+.preview-depth { grid-column:2; grid-row:1; padding:16px 9px; display:flex; flex-direction:column; gap:8px; }
+.preview-results { grid-column:1/3; grid-row:2; min-width:0; padding:16px 18px; animation:preview-swap .28s ease both; }
+.preview-heading { display:flex; justify-content:space-between; align-items:baseline; gap:14px; }
+.preview-heading span,.preview-depth>span { color:var(--gem-primary); font-size:.68rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+.preview-heading small { color:var(--muted); font-size:.72rem; white-space:nowrap; }
+.preview-favorites { height:calc(100% - 30px); margin-top:13px; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+.preview-favorite { position:relative; min-width:0; overflow:hidden; display:flex; align-items:flex-end; padding:10px; border:1px solid rgba(255,255,255,.12); background:var(--panel); }
+.preview-favorite img,.preview-result-list img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.preview-favorite img { opacity:.62; }
+.preview-favorite::after,.preview-result-list a::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,transparent 20%,rgba(6,7,8,.92) 100%); }
+.preview-favorite strong { position:relative; z-index:1; font-size:.78rem; line-height:1.2; }
+.preview-depth button { flex:1; min-height:0; padding:9px; border:1px solid var(--line); background:rgba(255,255,255,.02); color:var(--muted); text-align:left; cursor:pointer; transition:background .18s ease,border-color .18s ease,color .18s ease; }
+.preview-depth button:hover,.preview-depth button:focus-visible { border-color:var(--gem-secondary); color:var(--ink); }
+.preview-depth button.active { border-color:var(--gem-primary); color:var(--ink); background:color-mix(in srgb,var(--gem-primary) 16%,transparent); }
+.preview-depth i { display:block; margin-bottom:3px; color:var(--gem-primary); font-size:.58rem; font-style:normal; letter-spacing:.12em; }
+.preview-depth strong { display:block; font-size:.7rem; line-height:1.12; }
+.preview-result-list { height:calc(100% - 28px); margin-top:11px; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+.preview-result-list a { position:relative; min-width:0; overflow:hidden; display:grid; grid-template-columns:auto 1fr; align-content:end; gap:7px; padding:11px; border:1px solid rgba(255,255,255,.12); color:var(--ink); text-decoration:none; background:var(--panel); transition:transform .18s ease,border-color .18s ease; }
+.preview-result-list a:hover,.preview-result-list a:focus-visible { z-index:2; transform:translateY(-3px); border-color:var(--gem-primary); }
+.preview-result-list a>b,.preview-result-list a>span { position:relative; z-index:1; }
+.preview-result-list a>b { align-self:end; color:var(--gem-primary); font-size:.68rem; }
+.preview-result-list a>span { min-width:0; }
+.preview-result-list a strong { display:block; overflow:hidden; font-size:.82rem; line-height:1.15; text-overflow:ellipsis; white-space:nowrap; }
+.preview-result-list a small { display:block; margin-top:4px; color:rgba(255,255,255,.7); font-size:.61rem; line-height:1.2; }
+@keyframes preview-swap { from { opacity:.4; transform:translateY(6px); } to { opacity:1; transform:none; } }
+
+@media (max-width:1100px) and (min-width:801px) {
+  .landing-inner { grid-template-columns:minmax(330px,.75fr) minmax(500px,1.25fr); gap:28px; }
+  .landing-actions { gap:8px; }
+  .landing-actions button { padding-inline:16px; }
+  .landing-preview { grid-template-columns:minmax(0,1fr) 116px; }
+}
+
+@media (max-width:800px) {
+  .landing-slide { overflow-y:auto; }
+  .landing-inner { display:block; padding:46px 0 64px; }
+  .landing-preview { height:540px; min-height:0; margin-top:42px; grid-template-columns:minmax(0,1fr) 112px; }
+  .preview-heading small { white-space:normal; text-align:right; }
+}
 .demo-badge { position:absolute; right:clamp(170px,14vw,220px); color:var(--gem-primary); border:1px solid color-mix(in srgb,var(--gem-primary) 45%,transparent); padding:6px 9px; text-transform:uppercase; letter-spacing:.12em; font-size:.65rem; }
 .demo-label { display:inline-block; margin-top:14px; padding:7px 10px; color:var(--gem-primary); border:1px solid color-mix(in srgb,var(--gem-primary) 45%,var(--line)); text-transform:uppercase; letter-spacing:.12em; font-size:.68rem; }
 .demo-mode .favorite-slot button { cursor:not-allowed; }
@@ -464,6 +513,10 @@ footer { justify-content:flex-start; }
 .demo-notice { display:flex; align-items:center; justify-content:space-between; gap:20px; min-height:40px; margin:-4px 0 10px; padding:8px 12px; color:var(--muted); border-left:2px solid var(--gem-primary); background:color-mix(in srgb,var(--gem-primary) 7%,transparent); font-size:.78rem; }
 .demo-notice .text-button { white-space:nowrap; }
 .recommendation-card .card-meta { flex-wrap:wrap; row-gap:5px; }
+
+/* The depth stage is viewport-contained; wheel input changes the selected level. */
+.depth-slide { overflow:hidden; }
+.depth-slide .stage-layout { height:100%; min-height:0; padding:clamp(24px,4vh,44px) 0; }
 
 /* Long metadata remains reachable without making the artwork column scroll. */
 .detail-copy { justify-content:flex-start; overflow-y:auto; overscroll-behavior:contain; padding-top:clamp(54px,8vh,90px); }
@@ -600,3 +653,234 @@ footer { justify-content:flex-start; }
 .clip-figure { display:block; }.clip-figure .frame-stack rect { fill:color-mix(in srgb,var(--gem-primary) 10%,var(--depth-bg)); stroke:var(--gem-primary); stroke-width:2; }.clip-figure .frame-stack text { fill:var(--muted); font-size:11px; font-weight:400; }.clip-figure .clip-node circle { fill:color-mix(in srgb,var(--gem-secondary) 10%,var(--depth-bg)); stroke:var(--gem-secondary); stroke-width:3; filter:drop-shadow(0 0 8px color-mix(in srgb,var(--gem-secondary) 45%,transparent)); }.clip-figure .profile rect { fill:color-mix(in srgb,var(--gem-third) 8%,var(--depth-bg)); stroke:var(--gem-third); stroke-width:2; }.clip-figure .profile text.tag { fill:var(--muted); font-size:10px; font-weight:400; }.clip-figure .clip-edge { fill:none;stroke:var(--gem-secondary);stroke-width:2;marker-end:url(#clip-arrow) }.clip-figure .fusion { fill:none;stroke:var(--gem-primary);stroke-width:2;marker-end:url(#clip-arrow) }.clip-figure .fusion-label { fill:var(--gem-primary);font-size:11px;font-weight:500 }
 
 @media (max-width:1200px) { .how-heading h1 { white-space:normal; } .motivation-screen { grid-template-columns:280px 1fr; gap:35px; }.motivation-cards article { padding:16px; } }
+
+/* Presentation fit and diagram pass. Keep every desktop section inside one viewport. */
+.how-screen { padding-top:clamp(18px,2.5vh,30px); gap:clamp(12px,2vh,22px); }
+.how-heading { max-width:none; }
+.how-heading h1 { font-size:clamp(2.15rem,3.35vw,3.7rem); line-height:.94; }
+.how-heading>p { margin-top:10px; line-height:1.4; }
+.how-copy { overflow:visible; }
+.compact-copy p { margin-bottom:11px; font-size:clamp(.74rem,.84vw,.88rem); line-height:1.43; }
+.compact-copy aside { margin:11px 0 0; padding:11px 0; font-size:.78rem; }
+.compact-copy .formula { margin:12px 0; padding:11px 15px; }
+.how-visual-grid { grid-template-columns:minmax(420px,1.05fr) minmax(390px,.95fr); gap:clamp(28px,4vw,64px); }
+
+/* Slide 1: a normal top-left heading followed by three equal, centered tiles. */
+.motivation-screen { grid-template-columns:1fr; grid-template-rows:auto minmax(0,1fr); align-items:stretch; gap:16px; }
+.motivation-screen .how-heading { align-self:start; }
+.motivation-cards { width:min(1060px,88vw); justify-self:center; align-self:center; grid-auto-rows:1fr; gap:18px; }
+.motivation-cards article { min-width:0; min-height:0; height:clamp(285px,43vh,365px); padding:18px 22px; }
+.motivation-cards h2 { margin:11px 0 8px; font-size:clamp(1.25rem,1.75vw,1.75rem); text-transform:none; }
+.motivation-cards p { margin:0; font-size:.8rem; line-height:1.42; }
+.motivation-icon { height:82px; margin-top:8px; }
+/* Launch competition as a bar chart: eight small releases beside one blockbuster. */
+.developer-icon { display:flex; align-items:flex-end; justify-content:center; gap:7px; padding-bottom:4px; border-bottom:1px solid color-mix(in srgb,var(--gem-primary) 36%,transparent); }
+.developer-icon i { position:static; width:9px; height:18px!important; border:0; background:var(--gem-primary); opacity:.72; }
+.developer-icon i:nth-child(2),.developer-icon i:nth-child(5){height:25px!important}.developer-icon i:nth-child(3),.developer-icon i:nth-child(7){height:13px!important}.developer-icon i:nth-child(6){height:21px!important}.developer-icon i:nth-child(8){height:29px!important}
+.developer-icon i:nth-child(9) { position:static; width:22px; height:76px!important; background:var(--gem-secondary); border:0; box-shadow:0 0 18px color-mix(in srgb,var(--gem-secondary) 55%,transparent); opacity:1; }
+.community-icon { height:82px; }
+.player-icon { box-sizing:border-box; width:76px; height:76px; margin-top:8px; aspect-ratio:1; border-radius:50%; }
+.player-icon i:nth-child(1)::before,.player-icon i:nth-child(1)::after { top:25px; }
+.player-icon i:nth-child(1)::before { left:21px; }.player-icon i:nth-child(1)::after { left:46px; }
+.player-icon i:nth-child(2) { left:53px; top:38px; }
+.player-icon::before { display:none; }
+
+/* Dataset pipeline with representative source and output rows. */
+.dataset-figure { display:grid; grid-template-columns:1fr 28px 1fr; align-items:center; gap:12px; }
+.dataset-figure>div { padding:17px; border:1px solid color-mix(in srgb,var(--gem-primary) 40%,var(--line)); background:color-mix(in srgb,var(--gem-primary) 7%,transparent); }
+.dataset-figure strong,.dataset-figure code,.dataset-figure small { display:block; }
+.dataset-figure code,.dataset-figure small { margin-top:9px; color:var(--muted); font-size:.68rem; line-height:1.55; }
+.dataset-figure>i { color:var(--gem-secondary); text-align:center; font-size:1.5rem; font-style:normal; animation:diagram-flow 1.8s ease-in-out infinite; }
+.dataset-figure .dataset-clean { grid-column:1 / 3; border-color:color-mix(in srgb,var(--gem-secondary) 50%,var(--line)); }
+.dataset-figure .dataset-output { grid-column:3; grid-row:2; border-color:color-mix(in srgb,var(--gem-third) 55%,var(--line)); }
+
+/* Use the model team's generated game-map artifact without cropping its labels. */
+.game-map-figure { min-width:0; margin:0; text-align:center; }
+.game-map-figure img { display:block; width:100%; max-height:42vh; object-fit:contain; border:1px solid color-mix(in srgb,var(--gem-primary) 35%,var(--line)); background:rgba(5,5,6,.28); }
+.game-map-figure figcaption { margin-top:7px; color:var(--muted); font-size:.68rem; }
+
+/* Explicit architecture and research-flow labels. */
+.system-figure { min-height:0; }
+.system-figure svg,.clip-figure svg { max-height:43vh; }
+.system-figure .labels text { paint-order:stroke; stroke:var(--depth-bg); stroke-width:4px; stroke-linejoin:round; }
+.clip-figure .clip-box rect { fill:color-mix(in srgb,var(--depth-bg) 82%,#080808); stroke:var(--gem-primary); stroke-width:2; }
+.clip-figure .fusion-box rect { stroke:var(--gem-third); }
+.clip-figure .edge-label { fill:var(--muted); font-size:10px; font-weight:400; paint-order:stroke; stroke:var(--depth-bg); stroke-width:4px; }
+
+@media (max-height:760px) and (min-width:901px) {
+  .how-header { height:64px; }.how-viewport { height:calc(100dvh - 126px); }.how-controls { height:62px; }
+  .how-heading h1 { font-size:2.35rem; }.how-heading>p { font-size:.8rem; }
+  .motivation-cards article { height:285px; }.motivation-icon { height:68px; }
+  .compact-copy p { font-size:.72rem; }.system-figure svg,.clip-figure svg,.game-map-figure img { max-height:38vh; }
+}
+
+@media (max-width:1200px) and (min-width:901px) {
+  .motivation-screen { grid-template-columns:1fr; gap:12px; }
+  .motivation-cards { width:94vw; }.motivation-cards article { padding:14px; }
+  .how-visual-grid { grid-template-columns:1fr 1fr; gap:25px; }
+}
+
+/* Readability pass: preserve presentation detail instead of miniaturizing it. */
+.how-heading>p,.how-copy p,.how-copy aside span,.game-map-figure figcaption { color:var(--ink); }
+.how-heading>p { font-size:clamp(.92rem,1.05vw,1.08rem); }
+.how-copy p { font-size:clamp(.86rem,.96vw,1rem); line-height:1.52; margin-bottom:14px; }
+.how-copy aside { font-size:clamp(.84rem,.92vw,.96rem); }
+.how-copy code { font-size:.9em; }
+.how-visual-grid { align-items:center; }
+.dataset-layout { grid-template-columns:minmax(520px,1.15fr) minmax(390px,.85fr); }
+.model-slide-layout { grid-template-columns:minmax(600px,1.42fr) minmax(360px,.72fr); gap:clamp(24px,3vw,48px); }
+.system-slide-layout { grid-template-columns:minmax(620px,1.42fr) minmax(360px,.72fr); gap:clamp(22px,3vw,46px); }
+.research-slide-layout { grid-template-columns:minmax(640px,1.45fr) minmax(350px,.7fr); gap:clamp(20px,2.7vw,42px); }
+
+/* The lens sits over the face's right eye, with the eye visible through it. */
+.player-icon i:nth-child(2) { left:34px; top:12px; width:31px; height:31px; border-width:4px; z-index:2; }
+.player-icon i:nth-child(2)::after { width:31px; height:4px; right:-25px; bottom:-15px; }
+
+/* Converging, directional dataset pipeline. */
+.dataset-figure { display:block; }
+.dataset-figure svg { width:100%; height:auto; max-height:48vh; overflow:visible; }
+.dataset-figure .data-box rect { fill:color-mix(in srgb,var(--depth-bg) 76%,#050505); stroke:var(--gem-primary); stroke-width:2; }
+.dataset-figure .process-box rect { stroke:var(--gem-secondary); }
+.dataset-figure .output-box rect { stroke:var(--gem-third); }
+.dataset-figure text { fill:#fff; text-anchor:middle; font:600 15px "DM Sans",sans-serif; }
+.dataset-figure text.row { font:500 11px ui-monospace,SFMono-Regular,Consolas,monospace; }
+.dataset-figure text.note { fill:#fff; opacity:.78; font-size:10px; font-weight:400; }
+.dataset-figure .data-edge { fill:none; stroke:var(--gem-secondary); stroke-width:2.5; marker-end:url(#dataset-arrow); }
+.dataset-figure marker path { fill:var(--gem-secondary); }
+.dataset-figure .edge-label { fill:#fff; font-size:10px; font-weight:500; paint-order:stroke; stroke:var(--depth-bg); stroke-width:5px; }
+
+/* Different slides intentionally devote different proportions to their figures. */
+.game-map-figure img { max-height:52vh; }
+.game-map-figure figcaption { font-size:.78rem; }
+.system-figure svg { max-height:51vh; }
+.clip-figure svg { max-height:52vh; }
+.system-figure text,.clip-figure text,.system-figure text.sub,.clip-figure text.sub,
+.system-figure .labels text,.clip-figure .edge-label { fill:#fff; }
+.system-figure text,.clip-figure text { font-size:16px; }
+.system-figure text.sub,.clip-figure text.sub { font-size:12px; opacity:.9; }
+.system-figure .labels text,.clip-figure .edge-label { font-size:11px; font-weight:500; opacity:1; }
+.system-figure .labels text { stroke:var(--depth-bg); stroke-width:5px; }
+.clip-figure .edge-label { stroke:var(--depth-bg); stroke-width:5px; }
+
+@media (max-width:1350px) and (min-width:901px) {
+  .dataset-layout,.model-slide-layout,.system-slide-layout,.research-slide-layout { grid-template-columns:minmax(500px,1.15fr) minmax(340px,.85fr); gap:24px; }
+  .how-copy p { font-size:.88rem; line-height:1.45; }
+}
+
+/* Large-format presentation typography and slide-specific composition. */
+.how-heading h1 { font-size:clamp(2.65rem,3.75vw,4.2rem); }
+.how-heading>p { font-size:clamp(1.05rem,1.18vw,1.22rem); }
+.how-copy p { color:#fff; font-size:clamp(1rem,1.08vw,1.12rem); line-height:1.48; }
+.how-copy aside { font-size:clamp(.95rem,1.02vw,1.06rem); }
+.motivation-cards p { color:#fff; font-size:clamp(.88rem,.95vw,1rem); line-height:1.48; }
+.motivation-cards h2 { font-size:clamp(1.5rem,2vw,2rem); }
+.formula b { font-size:clamp(.9rem,1vw,1.05rem); }
+
+/* Supporting releases recede while the blockbuster dominates the chart. */
+.developer-icon i:not(:nth-child(9)) { background:color-mix(in srgb,var(--depth-bg) 72%,#a7b2bd); filter:saturate(.2); opacity:.48; box-shadow:none; }
+.developer-icon i:nth-child(9) { filter:saturate(1.35); }
+
+.field-reasons { display:grid; grid-template-columns:repeat(3,1fr); gap:7px; margin:12px 0; }
+.field-reasons span { padding:9px 10px; border:1px solid color-mix(in srgb,var(--gem-primary) 30%,var(--line)); color:#fff; font-size:.78rem; line-height:1.35; }
+.field-reasons b { display:block; margin-bottom:3px; color:var(--gem-primary); text-transform:uppercase; letter-spacing:.08em; font-size:.62rem; }
+
+/* The model map gets the broad right side shown in the presentation sketch. */
+.model-slide-layout { grid-template-columns:minmax(330px,.62fr) minmax(620px,1.38fr); align-items:center; gap:clamp(26px,3vw,52px); }
+.model-copy { max-width:470px; }
+.game-map-figure { display:flex; flex-direction:column; align-items:center; justify-content:center; }
+.game-map-figure img { width:auto; height:min(51vh,570px); max-width:100%; max-height:none; object-fit:contain; }
+.game-map-figure figcaption { color:#fff; font-size:.9rem; }
+
+.system-slide-layout { grid-template-columns:minmax(650px,1.35fr) minmax(390px,.75fr); }
+.system-figure svg { width:100%; max-height:55vh; }
+.system-figure text,.clip-figure text { fill:#fff; font-size:18px; }
+.system-figure text.sub,.clip-figure text.sub { fill:#fff; font-size:13px; }
+.system-figure .labels text,.clip-figure .edge-label { fill:#fff; font-size:13px; }
+.ranking-formula { margin-block:16px; }
+.ranking-formula b { display:block; color:#fff; font-size:1.08rem; }
+
+.research-slide-layout { grid-template-columns:minmax(660px,1.35fr) minmax(380px,.75fr); }
+.clip-figure svg { width:100%; max-height:55vh; }
+
+@media (max-width:1350px) and (min-width:901px) {
+  .how-copy p { font-size:1rem; line-height:1.4; }
+  .model-slide-layout { grid-template-columns:minmax(310px,.7fr) minmax(510px,1.3fr); }
+  .system-slide-layout,.research-slide-layout { grid-template-columns:minmax(540px,1.25fr) minmax(330px,.75fr); }
+  .game-map-figure img { height:min(47vh,510px); }
+}
+
+/* Final presentation composition: frame content around each figure. */
+.how-controls { width:100%; max-width:none; margin:0; }
+.dataset-figure text { font-size:18px; }
+.dataset-figure text.row { font-size:13px; }
+.dataset-figure text.note { font-size:12px; }
+.dataset-figure .edge-label { font-size:13px; }
+
+.model-screen { grid-template-columns:minmax(330px,.58fr) minmax(650px,1.42fr); grid-template-rows:auto minmax(0,1fr); column-gap:clamp(32px,4vw,70px); row-gap:18px; }
+.model-screen .how-heading { grid-column:1; grid-row:1; align-self:start; }
+.model-screen .model-copy { grid-column:1; grid-row:2; align-self:start; max-width:none; }
+.model-screen .game-map-figure { grid-column:2; grid-row:1 / 3; align-self:stretch; min-height:0; height:100%; }
+.model-screen .game-map-figure img { width:100%; height:calc(100% - 28px); max-width:100%; max-height:100%; object-fit:contain; }
+
+/* System and research retain large type but use their vertical space deliberately. */
+.system-screen,.research-screen { gap:12px; }
+.system-screen .how-heading h1,.research-screen .how-heading h1 { font-size:clamp(2.7rem,3.35vw,3.75rem); }
+.system-screen .how-heading>p,.research-screen .how-heading>p { margin-top:7px; font-size:1.05rem; }
+.system-screen .how-visual-grid,.research-screen .how-visual-grid { height:100%; min-height:0; align-items:center; }
+.system-screen .how-copy p,.research-screen .how-copy p { margin-bottom:10px; font-size:clamp(.94rem,1vw,1.04rem); line-height:1.4; }
+.system-screen .formula { margin-block:11px; padding-block:11px; }
+.system-screen .system-figure,.research-screen .clip-figure { height:100%; min-height:0; display:flex; align-items:center; }
+.system-screen .system-figure svg,.research-screen .clip-figure svg { width:100%; height:auto; max-height:100%; }
+
+@media (max-width:1350px) and (min-width:901px) {
+  .model-screen { grid-template-columns:minmax(300px,.65fr) minmax(530px,1.35fr); column-gap:28px; }
+  .model-screen .how-copy p { font-size:.94rem; }
+  .system-screen .how-copy p,.research-screen .how-copy p { font-size:.9rem; line-height:1.34; }
+}
+
+@media (max-width:900px) {
+  .model-screen { display:block; overflow-y:auto; }
+  .model-screen .game-map-figure { height:auto; margin-top:28px; }
+  .model-screen .game-map-figure img { width:100%; height:auto; }
+}
+
+/* Diagram cleanup: page typography and diagram typography serve different jobs. */
+.model-screen .game-map-figure img { width:auto; height:calc(100% - 28px); max-width:100%; border:0; background:transparent; }
+.system-screen .how-heading h1,.research-screen .how-heading h1 { font-size:clamp(2.65rem,3.75vw,4.2rem); }
+.system-screen .how-heading>p,.research-screen .how-heading>p { margin-top:10px; font-size:clamp(1.05rem,1.18vw,1.22rem); }
+.system-screen .how-copy p,.research-screen .how-copy p { margin-bottom:12px; font-size:clamp(1rem,1.08vw,1.12rem); line-height:1.44; }
+
+.dataset-figure text,.system-figure text { font-size:15px; }
+.clip-figure text { font-size:14px; }
+.dataset-figure text.row,.system-figure text.sub,.clip-figure text.sub { font-size:11px; }
+.dataset-figure text.note { font-size:10px; }
+.dataset-figure .edge-label,.system-figure .labels text,.clip-figure .edge-label { font-size:10px; font-weight:500; stroke-width:3px; }
+.system-figure .labels text.label-start { text-anchor:start; }
+.system-figure .labels text.label-end { text-anchor:end; }
+
+/* Visually shared diagram scale, compensated for each SVG's viewBox/render ratio. */
+.dataset-figure { --diagram-title-size:21px; --diagram-detail-size:15.5px; --diagram-arrow-size:14.4px; }
+.system-figure { --diagram-title-size:13px; --diagram-detail-size:9.5px; --diagram-arrow-size:9px; }
+.clip-figure { --diagram-title-size:14px; --diagram-detail-size:10.3px; --diagram-arrow-size:9.5px; }
+:is(.dataset-figure,.system-figure,.clip-figure) text { font-size:var(--diagram-title-size); }
+.dataset-figure text.row,.dataset-figure text.note,
+.system-figure text.sub,.clip-figure text.sub { font-size:var(--diagram-detail-size); }
+.dataset-figure .edge-label,.system-figure .labels text,.clip-figure .edge-label { font-size:var(--diagram-arrow-size); }
+
+@media (max-width:1350px) and (min-width:901px) {
+  .system-screen .how-copy p,.research-screen .how-copy p { font-size:.96rem; line-height:1.38; }
+}
+
+@media (max-width:900px) {
+  .model-screen .game-map-figure img { width:100%; height:auto; }
+}
+
+/* Crop the map's baked-in rounded frame without adding another visible container. */
+.game-map-crop { height:calc(100% - 30px); max-width:100%; aspect-ratio:1300 / 1066; overflow:hidden; background:transparent; }
+.model-screen .game-map-crop img { display:block; width:100%; height:100%; max-width:none; max-height:none; object-fit:cover; transform:scale(1.04); border:0; border-radius:0; outline:0; box-shadow:none; background:transparent; }
+.system-screen .how-heading>p { max-width:none; white-space:nowrap; }
+
+@media (max-width:900px) {
+  .game-map-crop { width:100%; height:auto; aspect-ratio:1300 / 1066; }
+  .system-screen .how-heading>p { white-space:normal; }
+}
