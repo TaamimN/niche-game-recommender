@@ -1,20 +1,35 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import gameMap from "../../../model/model-visuals/game-map.png";
+import { AmbientParticles } from "./AmbientParticles";
 
 const pages = ["Motivation", "Dataset", "Model", "System", "Research"];
 
 export function HowItWorks({ onBack, onStart }: { onBack: () => void; onStart: () => void }) {
   const [page, setPage] = useState(0);
-  const move = (next: number) => setPage(Math.max(0, Math.min(pages.length - 1, next)));
+  const [previousPage, setPreviousPage] = useState(0);
+  const [paletteTransitioning, setPaletteTransitioning] = useState(false);
+  const [particleSweep, setParticleSweep] = useState({ id: 0, direction: "left" as "left" | "right" });
+  const paletteTimer = useRef<number | null>(null);
+  const move = (next: number) => {
+    const boundedPage = Math.max(0, Math.min(pages.length - 1, next));
+    if (boundedPage === page) return;
+    setParticleSweep((current) => ({ id: current.id + 1, direction: boundedPage > page ? "left" : "right" }));
+    setPreviousPage(page);
+    setPage(boundedPage);
+    setPaletteTransitioning(true);
+    if (paletteTimer.current !== null) window.clearTimeout(paletteTimer.current);
+    paletteTimer.current = window.setTimeout(() => setPaletteTransitioning(false), 650);
+  };
 
-  return <div className={`how-page palette-${page}`}>
-    <div className="ambient-particles" aria-hidden="true">{Array.from({ length: 18 }, (_, index) => <i key={index} />)}</div>
+  return <div className={`how-page palette-${page} ${paletteTransitioning ? "palette-transitioning" : ""}`}>
+    {paletteTransitioning && <div className={`how-palette-transition from-palette-${previousPage}`} aria-hidden="true" />}
+    <AmbientParticles sweepId={particleSweep.id} direction={particleSweep.direction} />
     <header className="how-header">
       <button className="wordmark wordmark-button" type="button" onClick={onBack}>LODESTONE<span /></button>
-      <nav className="how-progress" aria-label="How Lodestone Works">{pages.map((label, index) => <button type="button" className={index === page ? "active" : ""} onClick={() => setPage(index)} aria-current={index === page ? "step" : undefined} key={label}><i>{String(index + 1).padStart(2, "0")}</i><span>{label}</span></button>)}</nav>
+      <nav className="how-progress" aria-label="How Lodestone Works">{pages.map((label, index) => <button type="button" className={index === page ? "active" : ""} onClick={() => move(index)} aria-current={index === page ? "step" : undefined} key={label}><i>{String(index + 1).padStart(2, "0")}</i><span>{label}</span></button>)}</nav>
       <button className="header-request" type="button" onClick={onBack}>Back to Home</button>
     </header>
-    <main className="how-viewport"><div className="how-track" style={{ transform: `translateX(-${page * 100}vw)` }}>
+    <main className="how-viewport"><div className="how-track" style={{ transform: `translate3d(-${page * 100}vw,0,0)` }}>
       <section className="how-screen motivation-screen">
         <div className="how-heading"><span className="eyebrow">01 · Motivation</span><h1>Good games should not disappear quietly.</h1><p>Discovery should work for more than the games already at the top of a storefront.</p></div>
         <div className="motivation-cards" aria-label="People Lodestone serves">
