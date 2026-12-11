@@ -2,9 +2,9 @@ import { useEffect, useRef, useState } from "react";
 import { searchGames } from "../services/api";
 import type { GameSummary } from "../types/game";
 
-interface Props { selected: GameSummary[]; onSelect: (game: GameSummary) => void; onRequest: (title: string) => void; }
+interface Props { selected: GameSummary[]; onSelect: (game: GameSummary) => void; onRequest: (title: string) => void; disabled?: boolean; }
 
-export function GameSearch({ selected, onSelect, onRequest }: Props) {
+export function GameSearch({ selected, onSelect, onRequest, disabled = false }: Props) {
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<GameSummary[]>([]);
   const [loading, setLoading] = useState(false);
@@ -14,6 +14,7 @@ export function GameSearch({ selected, onSelect, onRequest }: Props) {
 
   useEffect(() => {
     let active = true;
+    if (disabled) { setResults([]); setLoading(false); setOpen(false); return; }
     if (query.trim().length >= 2) {
       setLoading(true);
       setSearchError(false);
@@ -25,7 +26,7 @@ export function GameSearch({ selected, onSelect, onRequest }: Props) {
       finally { if (active) setLoading(false); }
     }, 180);
     return () => { active = false; window.clearTimeout(timer); };
-  }, [query]);
+  }, [query, disabled]);
 
   const available = results.filter((game) => !selected.some((item) => item.steam_app_id === game.steam_app_id));
   const choose = (game: GameSummary) => { onSelect(game); setQuery(""); setOpen(false); inputRef.current?.focus(); };
@@ -33,8 +34,8 @@ export function GameSearch({ selected, onSelect, onRequest }: Props) {
     <label htmlFor="game-search">Games you already like</label>
     <div className="search-field">
       <span aria-hidden="true">⌕</span>
-      <input ref={inputRef} id="game-search" value={query} disabled={selected.length >= 5}
-        placeholder={selected.length >= 5 ? "Five games selected" : "Search by game title"}
+      <input ref={inputRef} id="game-search" value={query} disabled={disabled || selected.length >= 5}
+        placeholder={disabled ? "Demo lineup locked" : selected.length >= 5 ? "Five games selected" : "Search by game title"}
         autoComplete="off" role="combobox" aria-expanded={open && query.length >= 2}
         aria-controls="game-results" onFocus={() => setOpen(true)}
         onChange={(event) => { setQuery(event.target.value); setOpen(true); }} />

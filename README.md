@@ -1,8 +1,48 @@
 # Lodestone
 
-Lodestone recommends overlooked Steam games from titles a player already
-enjoys. A TF-IDF content model retrieves similar games, and the API reranks
-them against the player's preferred level of obscurity.
+Lodestone is a niche Steam game finder. A player chooses up to five favorites
+and one of five discovery depths; Lodestone finds related games and adjusts the
+ranking toward that level of obscurity.
+
+## How recommendations work
+
+The cleaned catalog contains 1,614 Steam games keyed by Steam app ID. Each row
+includes combined metadata features, tags, positive-review ratio, review count,
+and a niche percentile. The preprocessing work lives in
+`notebooks/data_prep.ipynb`. A separate experiment on the `screenshotData`
+branch joins screenshot URLs from the FronkonGames dataset by app ID.
+
+`model/knn_model.py` tokenizes comma-separated metadata and creates normalized
+TF-IDF vectors. For a player's selections, it averages cosine similarity to
+each selected game, excludes those games, and returns the nearest 200
+candidates. This is a content-based nearest-neighbor search; it does not train
+on user histories.
+
+`backend/ranking.py` combines similarity with proximity to the requested niche
+percentile:
+
+```text
+final score = 0.65 × similarity + 0.35 × (1 - |game niche - target niche|)
+```
+
+The FastAPI service validates requests, exposes catalog search and
+recommendations, retrieves optional Steam metadata, and handles moderated game
+addition requests. Supabase stores requests as pending; only approved rows are
+returned publicly. The React/Vite frontend is deployed separately.
+
+The frontend also includes a deterministic presentation demo. Its five
+roguelike favorites, five sets of nine recommendations, and detail metadata
+were captured from the real model and Steam metadata endpoint, so the demo does
+not depend on the recommendation or detail APIs at runtime.
+
+## Research extension
+
+The `research/gameplay-analysis-v04` branch investigates supplementing sparse
+Steam metadata with screenshots or sampled gameplay frames encoded by CLIP.
+That work compares visual representations, supervised probes, metadata fusion,
+and recommendation benchmarks. It is research rather than a deployed feature:
+it requires more compute, careful annotation, game-level holdouts, provenance
+checks, and explicit treatment of missing visual evidence.
 
 ## Local setup
 
@@ -25,7 +65,7 @@ Set-Location frontend
 npm run dev
 ```
 
-The frontend defaults to `http://localhost:8000`. Copy
+The frontend sends API requests to `http://localhost:8000` by default. Copy
 `frontend/.env.example` to `frontend/.env` and change `VITE_API_URL` when the
 API is hosted elsewhere.
 

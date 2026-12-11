@@ -1,9 +1,11 @@
 import { useState } from "react";
 import { AdditionPanel } from "./components/AdditionPanel";
 import { GameSearch } from "./components/GameSearch";
+import { HowItWorks } from "./components/HowItWorks";
 import { levels, NicheScale } from "./components/NicheScale";
 import { RecommendationCard, steamHeaderUrl } from "./components/RecommendationCard";
 import { getGameDetails, getRecommendations } from "./services/api";
+import { demoDetails, demoGames, demoRecommendations } from "./data/demoData";
 import type { GameDetails, GameSummary, Recommendation } from "./types/game";
 
 const displayMatchStrength = (score: number) => Math.min(99, Math.round(50 + 50 * Math.sqrt(Math.max(0, score))));
@@ -22,12 +24,21 @@ export default function App() {
   const [error, setError] = useState("");
   const [requestOpen, setRequestOpen] = useState(false);
   const [requestTitle, setRequestTitle] = useState("");
+  const [demoMode, setDemoMode] = useState(false);
+  const [demoNotice, setDemoNotice] = useState(false);
+  const [showHow, setShowHow] = useState(false);
+
+  const startReal = () => { setDemoMode(false); setDemoNotice(false); setSelected([]); setRecommendations([]); setActiveGame(null); setStep(1); setShowHow(false); };
+  const startDemo = () => { setDemoMode(true); setDemoNotice(false); setSelected(demoGames); setRecommendations([]); setActiveGame(null); setStep(1); };
+  const blockDemoEdit = () => { setDemoNotice(true); };
 
   const addGame = (game: GameSummary) => {
+    if (demoMode) { blockDemoEdit(); return; }
     if (selected.length < 5 && !selected.some((item) => item.steam_app_id === game.steam_app_id)) setSelected([...selected, game]);
   };
   const openRequest = (title = "") => { setRequestTitle(title); setRequestOpen(true); };
   const removeGame = (steamAppId: number) => {
+    if (demoMode) { blockDemoEdit(); return; }
     if (removingGameId !== null) return;
     setRemovingGameId(steamAppId);
     window.setTimeout(() => {
@@ -37,6 +48,7 @@ export default function App() {
   };
   const generate = async () => {
     if (!selected.length) { setError("Choose at least one game before continuing."); setStep(1); return; }
+    if (demoMode) { setRecommendations(demoRecommendations[depth]); setStep(3); return; }
     setLoading(true); setError("");
     try {
       const result = await getRecommendations({ steam_app_ids: selected.map((game) => game.steam_app_id), niche_preference: levels[depth].value, limit: 9 });
@@ -47,6 +59,7 @@ export default function App() {
   };
   const inspectGame = async (game: Recommendation) => {
     setActiveGame(game); setGameDetails(null); setDetailsError(""); setStep(4); setDetailsLoading(true);
+    if (demoMode) { setGameDetails(demoDetails[game.steam_app_id] ?? null); setDetailsLoading(false); return; }
     try { setGameDetails(await getGameDetails(game.steam_app_id)); }
     catch (error) {
       setGameDetails(null);
@@ -56,21 +69,25 @@ export default function App() {
     finally { setDetailsLoading(false); }
   };
 
-  return <div className={`app depth-${depth} wizard-app`}>
+  if (showHow) return <HowItWorks onBack={() => setShowHow(false)} onStart={startReal} />;
+
+  return <div className={`app depth-${depth} wizard-app ${demoMode ? "demo-mode" : ""}`}>
+    <div className="ambient-particles" aria-hidden="true">{Array.from({ length: 18 }, (_, index) => <i key={index} />)}</div>
     <header>
       <button className="wordmark wordmark-button" type="button" onClick={() => setStep(0)}>LODESTONE<span /></button>
       <div className="step-status" aria-label={`Step ${Math.min(step + 1, 4)} of 4`}><span className={step >= 0 ? "active" : ""} /><span className={step >= 1 ? "active" : ""} /><span className={step >= 2 ? "active" : ""} /><span className={step >= 3 ? "active" : ""} /></div>
+      {demoMode && <span className="demo-badge">Offline demo</span>}
       <button className="header-request" type="button" onClick={() => openRequest()} aria-haspopup="dialog">Request a game</button>
     </header>
 
     <main className="slide-viewport">
       <div className="slide-track" style={{ transform: `translateX(-${step * 100}vw)` }}>
         <section className="slide landing-slide" aria-hidden={step !== 0}>
-          <div className="slide-inner landing-inner"><span className="eyebrow">Independent game discovery</span><h1>Find games<br />between the cracks.</h1><p>Pick your current favorites and find your next ones.</p><button className="primary slide-cta" type="button" onClick={() => setStep(1)}>Start exploring</button></div>
+          <div className="slide-inner landing-inner"><span className="eyebrow">Independent game discovery</span><h1><strong>Lodestone</strong><small>Niche Game Finder</small></h1><p>Pick your current favorites and find your next ones.</p><div className="landing-actions"><button className="primary slide-cta" type="button" onClick={startReal}>Start exploring</button><button className="secondary-button" type="button" onClick={startDemo}>Try the demo</button><button className="secondary-button how-button" type="button" onClick={() => setShowHow(true)}>How this works</button></div></div>
         </section>
 
         <section className="slide selection-slide" aria-hidden={step !== 1}>
-          <div className="slide-inner stage-layout"><div className="stage-copy"><span className="eyebrow">01 · Your games</span><h2>Top 5 all-timers<br />(on Steam)</h2><p>Choose up to five games. We use them as the starting point for your search.</p></div><div className="stage-control"><GameSearch selected={selected} onSelect={addGame} onRequest={openRequest} /><div className="favorite-slots" aria-live="polite">{Array.from({ length: 5 }, (_, index) => { const game = selected[index]; return game ? <div className={`favorite-slot filled ${removingGameId === game.steam_app_id ? "removing" : ""}`} key={game.steam_app_id}><img src={steamHeaderUrl(game.steam_app_id)} alt="" onError={(event) => { event.currentTarget.style.display = "none"; }} /><span className="selected-shade" aria-hidden="true" /><strong>{game.name}</strong><button type="button" disabled={removingGameId !== null} aria-label={`Remove ${game.name}`} onClick={() => removeGame(game.steam_app_id)}>×</button></div> : <div className="favorite-slot empty" key={`empty-${index}`} aria-label={`Empty favorite slot ${index + 1}`}><span>{String(index + 1).padStart(2, "0")}</span><small>Empty slot</small></div>; })}</div>{error && <p className="error" role="alert">{error}</p>}<div className="slide-actions"><button className="text-button" type="button" onClick={() => setStep(0)}>Back</button><button className="primary" type="button" disabled={!selected.length} onClick={() => { setError(""); setStep(2); }}>Choose depth</button></div></div></div>
+          <div className="slide-inner stage-layout"><div className="stage-copy"><span className="eyebrow">01 · Your games</span><h2>Top 5 all-timers<br />(on Steam)</h2><p>{demoMode ? "This fixed roguelike lineup keeps the presentation demo consistent and completely offline." : "Choose up to five games. We use them as the starting point for your search."}</p>{demoMode && <span className="demo-label">Demo lineup</span>}</div><div className="stage-control"><div className="demo-search-wrap"><GameSearch selected={selected} onSelect={addGame} onRequest={openRequest} disabled={demoMode} />{demoMode && <button className="demo-search-lock" type="button" onClick={blockDemoEdit} aria-label="Demo games are locked. Show full experience option." />}</div><div className="favorite-slots" aria-live="polite">{Array.from({ length: 5 }, (_, index) => { const game = selected[index]; return game ? <div className={`favorite-slot filled ${removingGameId === game.steam_app_id ? "removing" : ""}`} key={game.steam_app_id}><img src={steamHeaderUrl(game.steam_app_id)} alt="" onError={(event) => { event.currentTarget.style.display = "none"; }} /><span className="selected-shade" aria-hidden="true" /><strong>{game.name}</strong><button type="button" disabled={removingGameId !== null} aria-label={`Remove ${game.name}`} onClick={() => removeGame(game.steam_app_id)}>×</button></div> : <div className="favorite-slot empty" key={`empty-${index}`} aria-label={`Empty favorite slot ${index + 1}`}><span>{String(index + 1).padStart(2, "0")}</span><small>Empty slot</small></div>; })}</div>{demoNotice && <div className="demo-notice" role="status"><span>This lineup is fixed for the offline demo. Interested in choosing your own games?</span><button className="text-button" type="button" onClick={startReal}>Try the real thing</button></div>}{error && <p className="error" role="alert">{error}</p>}<div className="slide-actions"><button className="text-button" type="button" onClick={() => setStep(0)}>Back</button><button className="primary" type="button" disabled={!selected.length} onClick={() => { setError(""); setStep(2); }}>Choose depth</button></div></div></div>
         </section>
 
         <section className="slide depth-slide" aria-hidden={step !== 2}>
