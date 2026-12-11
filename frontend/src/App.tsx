@@ -176,7 +176,7 @@ export default function App() {
       <button className="wordmark wordmark-button" type="button" onClick={() => navigateToStep(0)}>LODESTONE<span /></button>
       <div className="step-status" aria-label={`Step ${Math.min(step + 1, 4)} of 4`}><span className={step >= 0 ? "active" : ""} /><span className={step >= 1 ? "active" : ""} /><span className={step >= 2 ? "active" : ""} /><span className={step >= 3 ? "active" : ""} /></div>
       {demoMode && <span className="demo-badge">Offline demo</span>}
-      <button className="header-request" type="button" onClick={() => openRequest()} aria-haspopup="dialog">Request a game</button>
+      <div className="header-links"><a className="research-entry" href="/research">Research</a><button className="header-request" type="button" onClick={() => openRequest()} aria-haspopup="dialog">Request a game</button></div>
     </header>
 
     <main className="slide-viewport">

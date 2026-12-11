@@ -45,3 +45,6 @@ pnpm-debug.log*
 .DS_Store
 Thumbs.db
 
+
+# Private research demo screenshots and generated bundles
+/frontend/research-local/
