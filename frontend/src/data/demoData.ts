@@ -1,105 +1,77 @@
 import type { GameDetails, GameSummary, Recommendation } from "../types/game";
 
 export const demoGames: GameSummary[] = [
-  { steam_app_id: 1145360, name: "Hades", niche_score: .052, positive_ratio: .9824, review_count: 279741, tags: "Action Roguelike,Indie,Rogue-lite,Action,Rogue-like" },
-  { steam_app_id: 113200, name: "The Binding of Isaac", niche_score: .12, positive_ratio: .949, review_count: 60379, tags: "Action Roguelike,Rogue-like,Indie,Replay Value,Difficult" },
-  { steam_app_id: 588650, name: "Dead Cells", niche_score: .08, positive_ratio: .9708, review_count: 168464, tags: "Rogue-lite,Pixel Graphics,Rogue-like,Souls-like,Metroidvania" },
-  { steam_app_id: 632360, name: "Risk of Rain 2", niche_score: .046, positive_ratio: .9348, review_count: 313577, tags: "Third-Person Shooter,Action Roguelike,Multiplayer,Rogue-lite,Co-op" },
-  { steam_app_id: 646570, name: "Slay the Spire", niche_score: .073, positive_ratio: .9779, review_count: 182277, tags: "Roguelike Deckbuilder,Card Game,Rogue-like,Deckbuilding,Strategy" },
+  { steam_app_id: 3240220, name: "Grand Theft Auto V", niche_score: .01, positive_ratio: .8474, review_count: 263029, tags: "Open World,Action,Multiplayer,Crime,Shooter,Third Person,Adventure,Racing,Sandbox,Co-op,PvP" },
+  { steam_app_id: 730, name: "Counter-Strike 2", niche_score: .005, positive_ratio: .85, review_count: 2659722, tags: "FPS,Shooter,Multiplayer,Competitive,Action,Team-Based,eSports,Tactical,First-Person,PvP" },
+  { steam_app_id: 2767030, name: "Marvel Rivals", niche_score: .015, positive_ratio: .75, review_count: 310723, tags: "Free to Play,Multiplayer,Hero Shooter,Third-Person Shooter,Superhero,PvP,Action,Team-Based,Competitive,Co-op" },
 ];
 
-const rec = (steam_app_id:number,name:string,niche_score:number,positive_ratio:number,review_count:number,similarity_score:number,niche_match:number,score:number,tags:string):Recommendation => ({steam_app_id,name,niche_score,positive_ratio,review_count,similarity_score,niche_match,score,tags});
+type DemoCandidate = Omit<Recommendation, "niche_match" | "score">;
+const candidate = (steam_app_id:number,name:string,niche_score:number,positive_ratio:number,review_count:number,similarity_score:number,tags:string):DemoCandidate => ({
+  steam_app_id, name, niche_score, positive_ratio, review_count, similarity_score, tags,
+});
 
-export const demoRecommendations: Record<number, Recommendation[]> = {
-  0: [
-    rec(311690,"Enter the Gungeon",.0771,.9545,85562,.3226,.9771,.551675,"Bullet Hell,Action Roguelike,Rogue-like,Pixel Graphics,Dungeon Crawler"),
-    rec(418530,"Spelunky 2",.1456,.9305,20485,.3327,.9544,.550295,"Platformer,Perma Death,Action Roguelike,Co-op,Procedural Generation"),
-    rec(1253920,"Rogue Legacy 2",.1505,.9084,14469,.3182,.9495,.539155,"Rogue-lite,Metroidvania,Action,Platformer,Rogue-like"),
-    rec(1147560,"Skul: The Hero Slayer",.0672,.9329,54901,.2983,.9672,.532415,"Action Roguelike,Pixel Graphics,Rogue-lite,Platformer"),
-    rec(247080,"Crypt of the NecroDancer",.1968,.9577,25116,.328,.9032,.52932,"Rhythm,Perma Death,Rogue-like,Dungeon Crawler"),
-    rec(212680,"FTL: Faster Than Light",.1024,.9535,75052,.2703,.9976,.524855,"Rogue-like,Space,Strategy,Sci-fi,Perma Death"),
-    rec(239350,"Spelunky",.2542,.9209,16293,.3365,.8458,.514755,"Action Roguelike,Rogue-like,Platformer,Procedural Generation"),
-    rec(960690,"One Step From Eden",.2677,.9334,7435,.3261,.8323,.50327,"Action Roguelike,Card Battler,Deckbuilding,Bullet Hell"),
-    rec(219740,"Don't Starve",.0759,.9663,109816,.2473,.9759,.50231,"Survival,Crafting,Adventure,Perma Death,Rogue-like"),
-  ],
-  1: [
-    rec(1037020,"ScourgeBringer",.3831,.8728,2995,.3618,.9169,.556085,"Rogue-lite,Pixel Graphics,Action Roguelike,Roguevania"),
-    rec(239350,"Spelunky",.2542,.9209,16293,.3365,.9542,.552695,"Action Roguelike,Rogue-like,Platformer,Procedural Generation"),
-    rec(960690,"One Step From Eden",.2677,.9334,7435,.3261,.9677,.55066,"Action Roguelike,Card Battler,Deckbuilding,Bullet Hell"),
-    rec(456670,"Hand of Fate 2",.3455,.8442,5680,.3124,.9545,.537135,"RPG,Roguelike Deckbuilder,Card Game,Action"),
-    rec(247080,"Crypt of the NecroDancer",.1968,.9577,25116,.328,.8968,.52708,"Rhythm,Perma Death,Rogue-like,Dungeon Crawler"),
-    rec(418530,"Spelunky 2",.1456,.9305,20485,.3327,.8456,.512215,"Platformer,Perma Death,Action Roguelike,Co-op"),
-    rec(1755830,"Astrea: Six-Sided Oracles",.2492,.9186,4129,.2749,.9492,.510905,"Roguelike Deckbuilder,Card Battler,Turn-Based,Strategy"),
-    rec(241600,"Rogue Legacy",.2418,.9268,18477,.2727,.9418,.506885,"Roguevania,Platformer,Rogue-like,Action Roguelike"),
-    rec(861540,"Dicey Dungeons",.2295,.8955,11114,.2787,.9295,.50648,"Roguelike Deckbuilder,Card Battler,Deckbuilding,Turn-Based"),
-  ],
-  2: [
-    rec(1037020,"ScourgeBringer",.3831,.8728,2995,.3618,.8831,.544255,"Rogue-lite,Pixel Graphics,Action Roguelike,Roguevania"),
-    rec(1323470,"GetsuFumaDen: Undying Moon",.4806,.7681,1091,.2891,.9806,.531125,"Rogue-like,Hack and Slash,Action Roguelike,Dark Fantasy"),
-    rec(574090,"MOTHERGUNSHIP",.5096,.7611,1557,.2773,.9904,.526885,"Action Roguelike,FPS,Bullet Hell,Gun Customization"),
-    rec(255070,"Abyss Odyssey",.4985,.6271,2513,.2602,.9985,.518605,"Action Roguelike,Roguevania,Platformer,Co-op"),
-    rec(252630,"Eldritch",.5262,.8782,2200,.2673,.9738,.514575,"Action Roguelike,Lovecraftian,First-Person,Horror"),
-    rec(718590,"Dark Devotion",.4491,.7517,2344,.2751,.9491,.511,"Souls-like,Pixel Graphics,Metroidvania,Action Roguelike"),
-    rec(1061880,"Conan Chop Chop",.5361,.6051,747,.2496,.9639,.499605,"Rogue-lite,Action Roguelike,Co-op,Hack and Slash"),
-    rec(456670,"Hand of Fate 2",.3455,.8442,5680,.3124,.8455,.498985,"RPG,Roguelike Deckbuilder,Card Game,Action"),
-    rec(841600,"Aura of Worlds",.6804,.932,103,.3203,.8196,.495055,"Roguevania,Action Roguelike,Platformer,Procedural Generation"),
-  ],
-  3: [
-    rec(841600,"Aura of Worlds",.6804,.932,103,.3203,.9804,.551335,"Roguevania,Action Roguelike,Platformer,Procedural Generation"),
-    rec(327880,"Sublevel Zero Redux",.6866,.8711,512,.2625,.9866,.515935,"Rogue-lite,Action Roguelike,6DOF,First-Person"),
-    rec(595790,"Hell is Other Demons",.694,.9279,319,.2497,.994,.510205,"Bullet Hell,Action Roguelike,Platformer,Pixel Graphics"),
-    rec(1542390,"Monolith",.6218,.8024,253,.2794,.9218,.50424,"Rogue-lite,Action Roguelike,Bullet Hell,Pixel Graphics"),
-    rec(209330,"A Valley Without Wind",.7101,.6031,509,.2168,.9899,.487385,"Platformer,Procedural Generation,Metroidvania,Roguevania"),
-    rec(1037020,"ScourgeBringer",.3831,.8728,2995,.3618,.6831,.474255,"Rogue-lite,Pixel Graphics,Action Roguelike,Roguevania"),
-    rec(905690,"Monster Slayers",.6835,.6347,386,.1914,.9835,.468635,"Strategy,RPG,Card Game,Rogue-like,Deckbuilding"),
-    rec(1635800,"Dungeon Warriors",.8667,.52,25,.266,.8333,.464555,"Action,Rogue-like,Roguevania,Action Roguelike"),
-    rec(574090,"MOTHERGUNSHIP",.5096,.7611,1557,.2773,.8096,.463605,"Action Roguelike,FPS,Bullet Hell,Gun Customization"),
-  ],
-  4: [
-    rec(1635800,"Dungeon Warriors",.8667,.52,25,.266,.9667,.511245,"Action,Rogue-like,Roguevania,Action Roguelike"),
-    rec(1361020,"Living the Nightmare",.8988,.95,20,.2259,.9988,.496415,"Horror,Traditional Roguelike,Survival Horror,Perma Death"),
-    rec(1530130,"Billiards Dungeon",.9395,.8889,9,.2285,.9605,.4847,"Pool,Rogue-lite,Dungeon Crawler,Action Roguelike"),
-    rec(841600,"Aura of Worlds",.6804,.932,103,.3203,.7804,.481335,"Roguevania,Action Roguelike,Platformer,Procedural Generation"),
-    rec(1076480,"Dream Flash",.8544,1,47,.2111,.9544,.471255,"Action Roguelike,Bullet Hell,Boss Rush,Top-Down Shooter"),
-    rec(1366520,"Dungeon Limbus",.8877,.5714,21,.1553,.9877,.44664,"Mystery Dungeon,Rogue-like,Turn-Based Combat,Deckbuilding"),
-    rec(327880,"Sublevel Zero Redux",.6866,.8711,512,.2625,.7866,.445935,"Rogue-lite,Action Roguelike,6DOF,First-Person"),
-    rec(595790,"Hell is Other Demons",.694,.9279,319,.2497,.794,.440205,"Bullet Hell,Action Roguelike,Platformer,Pixel Graphics"),
-    rec(1863170,"From Dusk To Dawn",.9414,.625,8,.1598,.9586,.43938,"Roguelike Deckbuilder,Strategy,Deckbuilding,Procedural Generation"),
-  ],
+// Similarities come from the production TF-IDF space using the three Steam tag
+// profiles above. The browser applies the same 65% similarity / 35% niche-fit rerank.
+const shooterCandidates: DemoCandidate[] = [
+  candidate(218230,"PlanetSide 2",.103,.8087,73694,.329233,"Free to Play,Massively Multiplayer,FPS,Shooter,Action,Open World,Multiplayer,Team-Based,Sci-fi,Tactical,War,First-Person,PvP,Co-op"),
+  candidate(1922560,"Plants vs. Zombies™ Garden Warfare 2: Deluxe Edition",.0802,.9029,34295,.323528,"Hero Shooter,Third-Person Shooter,Zombies,PvP,Funny,Action,Shooter,Character Customization,Team-Based,Multiplayer,Co-op"),
+  candidate(240,"Counter-Strike: Source",.0746,.9626,182234,.298868,"Shooter,Action,FPS,Multiplayer,Team-Based,First-Person,Tactical,Competitive,PvP,e-sports,Military"),
+  candidate(552990,"World of Warships",.0419,.7703,146552,.302852,"Naval Combat,Free to Play,World War II,Multiplayer,Tactical,PvP,Military,Online Co-Op,Team-Based,Shooter"),
+  candidate(10,"Counter-Strike",.066,.9743,250245,.285644,"Action,FPS,Multiplayer,Shooter,Classic,Team-Based,First-Person,Competitive,Tactical,e-sports,PvP"),
+  candidate(1407200,"World of Tanks",.0438,.8262,87836,.295319,"Tanks,Free to Play,Action,Vehicular Combat,Military,PvP,Multiplayer,Team-Based,War,Tactical,Shooter"),
+  candidate(10180,"Call of Duty®: Modern Warfare® 2 (2009)",.1431,.9316,58118,.285458,"Action,FPS,Multiplayer,Shooter,First-Person,Singleplayer,War,Military,Co-op,Online Co-Op,PvP"),
+  candidate(33930,"Arma 2: Operation Arrowhead",.2455,.9241,22090,.340185,"Simulation,Military,Action,Multiplayer,Tactical,Realistic,Strategy,Shooter,FPS,Open World,War,Co-op,Team-Based"),
+  candidate(444090,"Paladins®",.0167,.8498,346404,.302036,"Hero Shooter,Free to Play,Multiplayer,FPS,Shooter,Action,Team-Based,First-Person,PvP,Online Co-Op"),
+  candidate(17080,"Tribes: Ascend",.3529,.8091,8585,.320363,"Free to Play,FPS,Action,Multiplayer,Shooter,Fast-Paced,Sci-fi,First-Person,Co-op,Competitive,Team-Based"),
+  candidate(1238820,"Battlefield 3™",.1857,.6997,15360,.298845,"Action,Shooter,Singleplayer,FPS,Multiplayer,PvP,First-Person,Team-Based,Tactical,Destruction,Co-op,War"),
+  candidate(433530,"Heliborne Collection",.4028,.7382,3869,.287828,"Military,Flight,Multiplayer,Co-op,Simulation,Realistic,War,Action,Tactical,Team-Based,Open World,Shooter"),
+  candidate(728740,"Sniper Elite V2 Remastered",.3917,.7756,3387,.27349,"Sniper,Action,World War II,Stealth,Multiplayer,Co-op,Singleplayer,Shooter,FPS,Third-Person Shooter,Tactical"),
+  candidate(1262600,"Need for Speed™ Rivals",.2437,.7494,8851,.253456,"Racing,Driving,Open World,Combat Racing,PvP,Multiplayer,Arcade,Third Person,Action,Co-op,Destruction"),
+  candidate(209870,"Blacklight: Retribution",.2665,.7615,16411,.238816,"Free to Play,FPS,Multiplayer,Action,Shooter,Gun Customization,First-Person,Futuristic,Co-op,Sci-fi,Competitive"),
+  candidate(22350,"BRINK",.3782,.6286,7953,.260351,"FPS,Action,Multiplayer,Parkour,Shooter,Character Customization,Free to Play,Class-Based,Co-op,Team-Based"),
+  candidate(13560,"Tom Clancy's Splinter Cell®",.5157,.8772,3364,.251593,"Stealth,Action,Third Person,Singleplayer,Classic,Shooter,Adventure,Third-Person Shooter,Multiplayer,Tactical,Co-op"),
+  candidate(1342790,"GangV | VR & PC Battle Royale",.6015,.6233,523,.29479,"Battle Royale,Open World,Multiplayer,Shooter,PvP,Action,Co-op,FPS,Third-Person Shooter,Crime,Heist,Racing"),
+  candidate(3700,"Sniper Elite",.4892,.7655,3796,.243916,"Action,Sniper,Stealth,World War II,Third-Person Shooter,Singleplayer,Shooter,Multiplayer,War,FPS,Co-op,Tactical"),
+  candidate(505740,"Eximius: Seize the Frontline",.5651,.7385,719,.272252,"Co-op,First-Person,Futuristic,Multiplayer,Online Co-Op,RTS,Sci-fi,Action,FPS,Strategy,Competitive,PvP,Hero Shooter"),
+  candidate(1200,"Red Orchestra: Ostfront 41-45",.5725,.8718,2473,.265189,"World War II,Action,FPS,Realistic,Multiplayer,Singleplayer,Shooter,War,Tactical,Military,Team-Based"),
+  candidate(212630,"Tom Clancy's Ghost Recon: Future Soldier™",.4152,.6968,5614,.263699,"Action,Stealth,Third-Person Shooter,Co-op,Tactical,Shooter,Multiplayer,Singleplayer,Futuristic,Military"),
+  candidate(703970,"Protoball",.7569,.6818,110,.239166,"Sports,Action,e-sports,FPS,Competitive,Fast-Paced,Shooter,Arena Shooter,Hero Shooter,Third-Person Shooter,Futuristic"),
+  candidate(15190,"Brothers in Arms: Road to Hill 30™",.5904,.8763,1916,.235127,"FPS,Action,Shooter,War,World War II,First-Person,Tactical,Singleplayer,Military,Multiplayer,Historical,Strategy"),
+  candidate(761910,"Worbital",.6558,.8921,454,.185617,"Action RTS,PvP,Multiplayer,Singleplayer,Co-op,Space,Online Co-Op,RTS,Sci-fi,Action,Destruction,Strategy"),
+  candidate(41300,"Altitude",.5799,.9192,1907,.223591,"Multiplayer,Flight,Side Scroller,Shooter,Strategy,PvP,Competitive,Arcade,Team-Based,Action"),
+  candidate(970840,"OVERPASS™",.6996,.4148,229,.158149,"Offroad,Simulation,Automobile Sim,Sports,Physics,Racing,Realistic,Driving,Third Person,Competitive"),
+  candidate(1639530,"Bitten! Someone has to be a villain",.9328,.5,10,.196007,"Party Game,Multiplayer,Social Deduction,Survival,Online Co-Op,Team-Based,Strategy,PvP,Zombies,Co-op"),
+  candidate(1553480,"The Architect's Game",.9914,1,1,.215932,"Social Deduction,Casual,Co-op,First-Person,Multiplayer,Singleplayer,Puzzle,PvP,Stealth,Team-Based,Sci-fi"),
+  candidate(384100,"Slybots: Frantic Zone",.8927,.8108,37,.17058,"Action,Local Multiplayer,Stealth,Top-Down Shooter,Robots,Singleplayer,Competitive,Shooter,Team-Based,Arena Shooter"),
+  candidate(1332220,"Mightyy's FPS Aim Trainer",.8415,.8947,19,.197794,"FPS,Shooter,First-Person,Simulation,e-sports,Fast-Paced,Score Attack,Action,Difficult,Competitive"),
+  candidate(1537540,"DICHOTOMY",.934,.9,10,.184226,"Multiplayer,Local Co-Op,Space,Survival,Social Deduction,Co-op,Team-Based,PvE,PvP,First-Person,Action,Sci-fi,Arena Shooter"),
+  candidate(1941400,"Tonikk Tycoon",.8859,.8235,17,.147105,"Simulation,Casual,Strategy,Arcade,Automobile Sim,Puzzle,Sandbox,Shooter,FPS,First-Person"),
+  candidate(47889,"Battlefield: Bad Company 2 Vietnam",.7952,.9854,205,.19523,"Action,FPS,Multiplayer,War,Singleplayer,Shooter,Co-op,First-Person,Historical,Destruction"),
+];
+
+const rankForDepth = (depth:number):Recommendation[] => {
+  const target = .1 + .2 * depth;
+  return shooterCandidates
+    .map((game) => {
+      const niche_match = 1 - Math.abs(game.niche_score - target);
+      return { ...game, niche_match, score: .65 * game.similarity_score + .35 * niche_match };
+    })
+    .sort((a, b) => b.score - a.score || b.similarity_score - a.similarity_score)
+    .slice(0, 9);
 };
 
-const detail = (steam_app_id:number,description:string,developers:string[],publishers:string[],genres:string[],release_date:string):GameDetails => ({steam_app_id,description,developers,publishers,genres,release_date});
-export const demoDetails: Record<number,GameDetails> = Object.fromEntries([
-  detail(311690,"Enter the Gungeon is a bullet hell dungeon crawler about a band of misfits seeking the legendary gun that can kill the past.",["Dodge Roll"],["Devolver Digital"],["Action","Adventure","Indie"],"Apr 5, 2016"),
-  detail(418530,"Spelunky 2 expands the original's randomized challenges into a huge adventure on the Moon, built for new and returning explorers.",["Mossmouth","BlitWorks"],["Mossmouth"],["Action","Indie"],"Sep 29, 2020"),
-  detail(1253920,"Every time you die, your children succeed you, and every heir has a unique combination of traits and abilities.",["Cellar Door Games"],["Cellar Door Games"],["Action","Adventure","Indie","RPG"],"Apr 28, 2022"),
-  detail(1147560,"Guide Skul against the Imperial Army and rescue his king in an action-packed rogue-lite platformer.",["SOUTHPAW GAMES"],["NEOWIZ"],["Action","Indie"],"Jan 20, 2021"),
-  detail(247080,"A hardcore rhythm roguelike where movement and combat follow the beat, with music by Danny Baranowsky.",["Brace Yourself Games"],["Brace Yourself Games","Klei Entertainment"],["Action","Indie","RPG"],"Apr 23, 2015"),
-  detail(212680,"A spaceship simulation roguelike-like about guiding a ship and crew through a randomly generated galaxy.",["Subset Games"],["Subset Games"],["Indie","Simulation","Strategy"],"Sep 14, 2012"),
-  detail(239350,"A platformer with randomized levels, monsters, traps, and treasure that creates a new challenge on every run.",["Mossmouth"],["Mossmouth"],["Indie"],"Aug 8, 2013"),
-  detail(960690,"Build a deck, cast spells in real time, battle evolving enemies, and assemble powerful synergies on the way to Eden.",["Thomas Moon Kang"],["Balor Games","Maple Whispering Limited"],["Action","Adventure","Indie","Strategy"],"Mar 26, 2020"),
-  detail(219740,"An uncompromising wilderness survival game about gathering resources and crafting in a strange, dangerous world.",["Klei Entertainment"],["Klei Entertainment"],["Adventure","Indie","Simulation"],"Apr 23, 2013"),
-  detail(1037020,"A fast free-moving roguelite platformer about exploring the unknown and cutting through ancient machines.",["Flying Oak Games","E-Studio"],["Dear Villagers"],["Action","Adventure","Indie"],"Oct 21, 2020"),
-  detail(456670,"Master a living board game of replayable quests, build an adventure from cards, and fight its encounters in real time.",["Defiant Development"],["Defiant Development"],["Action","Indie","RPG"],"Nov 7, 2017"),
-  detail(1755830,"A dice-deck-building roguelike built around Purification and Corruption, where players construct a changing dice pool.",["Little Leo Games"],["Akupara Games"],["Casual","Indie","Strategy"],"Sep 21, 2023"),
-  detail(241600,"A genealogical rogue-lite where each death passes the quest to a uniquely talented—or uniquely impaired—heir.",["Cellar Door Games"],["Cellar Door Games"],["Action","Adventure","Indie","RPG"],"Jun 27, 2013"),
-  detail(861540,"Become a walking die, explore dungeons, and challenge Lady Luck in a dice-powered roguelike.",["Terry Cavanagh"],["Terry Cavanagh"],["Indie","Strategy"],"Aug 13, 2019"),
-  detail(1323470,"Defeat infernal foes, die, and carry the fight forward through an eternal soul in a new body.",["KONAMI","GuruGuru"],["KONAMI"],["Action","Indie"],"Feb 16, 2022"),
-  detail(574090,"A bullet-hell FPS about building absurd custom guns and fighting a robotic alien armada.",["Terrible Posture Games","Grip Digital"],["Terrible Posture Games"],["Action","Indie"],"Jul 17, 2018"),
-  detail(255070,"A side-scrolling action adventure with a complex fighting engine and procedurally generated levels.",["ACE Team"],["SEGA"],["Action","Adventure","Indie"],"Jul 15, 2014"),
-  detail(252630,"A first-person action game inspired by roguelikes, immersive simulations, and H. P. Lovecraft.",["Minor Key Games"],["Minor Key Games"],["Action","Adventure","Indie","RPG"],"Oct 21, 2013"),
-  detail(718590,"Explore a fallen temple and test a Templar's faith in an unforgiving dark action adventure.",["Hibernian Workshop"],["The Arcade Crew","Dotemu"],["Action","Adventure","Indie","RPG"],"Apr 25, 2019"),
-  detail(1061880,"A party roguelite for one to four players, filled with loot, mayhem, and a comic take on Conan the Barbarian.",["Mighty Kingdom"],["Funcom"],["Action","Adventure","Indie"],"Mar 1, 2022"),
-  detail(841600,"A creative tactics rogue-lite platformer built around using abilities and the environment to outwit changing labyrinths.",["Cognitive Forge"],["indie.io"],["Action","Adventure","Indie"],"Sep 24, 2024"),
-  detail(327880,"A six-degree-of-freedom roguelite shooter set in a universe where reality is falling apart.",["Sigtrap"],["Sigtrap"],["Action","Adventure","Indie"],"Oct 8, 2015"),
-  detail(595790,"An action-platform shooter with roguelite elements, over-the-top bosses, and a synthwave soundtrack.",["Cuddle Monster Games"],["Cuddle Monster Games"],["Action","Indie"],"May 20, 2019"),
-  detail(1542390,"A science-fiction point-and-click adventure following Tessa Carter and her robot through puzzles and a survival mystery.",["Animation Arts"],["Animation Arts","Assemble Entertainment"],["Adventure","Indie"],"Oct 11, 2023"),
-  detail(209330,"An experimental action adventure in a world that adapts around how the player chooses to play.",["Arcen Games"],["Arcen Games"],["Action","Adventure","Indie"],"Apr 24, 2012"),
-  detail(905690,"A card-driven RPG dungeon adventure with numerous classes, randomized events, and roguelike progression.",["Nerdook Productions"],["Surefire.Games"],["Action","Adventure","Indie","RPG","Strategy"],"Aug 15, 2018"),
-  detail(1635800,"A 3D idle RPG with skill, achievement, and equipment systems.",["FireStone Studio"],["FireStone Studio"],["Action","Adventure","Casual","Indie","RPG"],"Sep 13, 2021"),
-  detail(1361020,"A fast-paced turn-based horror roguelike about a slain slasher fighting through a dark purgatorial realm.",["Reanimate Games"],["Reanimate Games"],["Action","Indie","RPG","Strategy"],"Sep 8, 2020"),
-  detail(1530130,"A pool-based procedural rogue-lite where players propel themselves through changing dungeons and enemy hordes.",["Mauve Gaming"],["Mauve Gaming"],["Action","Adventure","Indie","Sports"],"Jul 30, 2021"),
-  detail(1076480,"A fast bullet-hell rogue-lite with hundreds of items, dream synergies, and increasingly difficult bosses.",["Ramaf Party"],["Ramaf Party"],["Action","Adventure","Indie"],"May 15, 2019"),
-  detail(1366520,"A turn-based rogue-like and deck-building hybrid about growing villages and weapons through repeated deaths.",["GameIn"],["GameIn"],["Indie","RPG"],"Feb 14, 2021"),
-  detail(1863170,"A compact strategy game about constructing symbol combinations to resist waves of zombies.",["3P Studios"],["3P Studios"],["Indie","Simulation","Strategy"],"Jan 21, 2022"),
-].map(item => [item.steam_app_id,item]));
+export const demoRecommendations: Record<number, Recommendation[]> = Object.fromEntries(
+  Array.from({ length: 5 }, (_, depth) => [depth, rankForDepth(depth)]),
+);
+
+export const demoDetails: Record<number, GameDetails> = Object.fromEntries(
+  shooterCandidates.map((game) => [game.steam_app_id, {
+    steam_app_id: game.steam_app_id,
+    description: `${game.name} surfaced because its Steam tags overlap with the demo's shooter, multiplayer, competitive, and open-world profile.`,
+    developers: [],
+    publishers: [],
+    genres: game.tags.split(",").slice(0, 6),
+    release_date: "",
+  }]),
+);
